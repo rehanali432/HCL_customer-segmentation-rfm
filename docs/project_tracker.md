@@ -8,7 +8,7 @@
 | **P1** | Choose & Define | `Completed` | `.gitignore`, `docs/project_scope.md`, `docs/project_tracker.md` | `P1: Define RFM project scope, KPIs, and repo setup` |
 | **P2** | Project Synopsis | `Completed` | `docs/project_synopsis.md` | `P2: Add RFM project synopsis and 6-week plan` |
 | **P3** | Software Requirements Specification | `Completed` | `docs/SRS.md` | `P3: Author Software Requirements Specification (SRS)` |
-| **P4** | Dataset Generation & Verification | `Pending` | `src/generate_dataset.py`, `data/raw/*` | — |
+| **P4** | Dataset Generation & Verification | `Completed` | `requirements.txt`, `src/generate_dataset.py`, `docs/dataset_design.md`, `data/raw/*` | `P4: Generate seeded synthetic online retail dataset` |
 | **P5** | Data Dictionary | `Pending` | `docs/data_dictionary.md` | — |
 | **P6** | Data Cleaning Pipeline | `Pending` | `src/data_cleaning.py`, `data/processed/*`, `data/outputs/data_quality_log.csv`, `docs/data_quality_report.md` | — |
 | **P7** | Star Schema & Data Model | `Pending` | `sql/schema.sql`, `sql/schema_sqlite.sql`, `docs/star_schema.md`, `docs/methodology.md` | — |

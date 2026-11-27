@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "generated_at": "2026-01-02T10:00:00",
+  "date_window": {
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "currency": "INR",
+  "total_raw_rows": 12325,
+  "base_valid_and_refund_rows": 11685,
+  "unique_seeded_customers": 1200,
+  "injected_issues": {
+    "exact_duplicate_rows": 180,
+    "missing_customer_id": 300,
+    "invalid_customer_id_format": 35,
+    "invalid_or_out_of_window_dates": 40,
+    "zero_or_negative_unit_price": 55,
+    "non_refund_non_positive_quantity": 30,
+    "missing_description": 65,
+    "inconsistent_text_formatting": 450,
+    "refund_invoice_lines": 373,
+    "single_order_customers_seeded": 160,
+    "full_refund_net_zero_customers_seeded": 5
+  }
+}
