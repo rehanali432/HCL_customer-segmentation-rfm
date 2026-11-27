@@ -1,0 +1,37 @@
+stock_code,description,category,standard_unit_price
+BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,599.0
+BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,299.0
+BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,449.0
+BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,399.0
+BP405,Electric Beard Trimmer,Beauty & Personal Care,1299.0
+BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,349.0
+BS501,Hardcover Dotted Bullet Journal,Books & Stationery,399.0
+BS502,Fine Liner Gel Pen Set,Books & Stationery,249.0
+BS503,Data Analytics Handbook,Books & Stationery,799.0
+BS504,Acrylic Desk Calendar,Books & Stationery,449.0
+BS505,Sticky Note & Tab Combo,Books & Stationery,199.0
+BS506,Python & SQL Interview Guide,Books & Stationery,699.0
+EL101,Wireless Bluetooth Earbuds,Electronics,1499.0
+EL102,USB-C Fast Charging Cable,Electronics,349.0
+EL103,Mechanical Gaming Keyboard,Electronics,2899.0
+EL104,Ergonomic Wireless Mouse,Electronics,899.0
+EL105,Laptop Aluminum Stand,Electronics,1199.0
+EL106,1080p Webcam HD Pro,Electronics,2199.0
+EL107,Portable Power Bank 20000mAh,Electronics,1699.0
+EL108,Smart LED Desk Lamp,Electronics,1099.0
+FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,499.0
+FA302,Slim Fit Denim Jeans,Fashion & Apparel,1599.0
+FA303,Lightweight Running Sneakers,Fashion & Apparel,2499.0
+FA304,Canvas Everyday Backpack,Fashion & Apparel,1349.0
+FA305,Polarized UV Sunglasses,Fashion & Apparel,799.0
+FA306,Leather Minimalist Wallet,Fashion & Apparel,899.0
+FA307,Cotton Pullover Hoodie,Fashion & Apparel,1449.0
+FA308,Sports Ankle Socks Pack,Fashion & Apparel,349.0
+HL201,Stainless Steel Insulated Flask,Home & Living,699.0
+HL202,Ceramic Coffee Mug Set,Home & Living,549.0
+HL203,Cotton Bed Sheet Queen,Home & Living,1299.0
+HL204,Aroma Diffuser Essential Oil Set,Home & Living,849.0
+HL205,Memory Foam Neck Pillow,Home & Living,999.0
+HL206,Glass Food Storage Containers,Home & Living,1149.0
+HL207,Non-Stick Frying Pan 26cm,Home & Living,1399.0
+HL208,Bamboo Desk Organizer,Home & Living,649.0

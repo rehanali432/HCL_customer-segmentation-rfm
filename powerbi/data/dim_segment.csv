@@ -1,0 +1,8 @@
+segment_id,segment_name,segment_description,action_strategy,sort_order
+1,Champions,"Recent, frequent, high-spending loyal customers","Reward with VIP early access, referral perks, and exclusive bundles",1
+2,Can't Lose Them,Historically top-frequent and high-spend buyers now dormant (R=1),High-priority personal win-back outreach and exclusive retention credit,2
+3,Loyal Customers,Consistent repeat buyers with strong frequency and spend,Upsell premium tiers and enroll in points-based loyalty program,3
+4,Potential Loyalists,Recent multi-order buyers developing purchase habit,Offer curated cross-category recommendations and free-shipping thresholds,4
+5,New Customers,Recent first-time buyers (Frequency = 1),Send onboarding sequence and time-bound second-order incentive,5
+6,At Risk & Hibernating,Infrequent or older buyers with declining recency,Launch targeted reactivation discounts and seasonal reminders,6
+7,Refunded / Zero-Spend,Customers whose refunds equal or exceed purchases (Monetary <= 0),Audit product return reasons before including in promotional spend,7

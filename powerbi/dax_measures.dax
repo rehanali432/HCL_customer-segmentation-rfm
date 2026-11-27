@@ -1,0 +1,92 @@
+-- ============================================================================
+-- Power BI DAX Measures for Customer Segmentation Using RFM (P12)
+-- All measures reconcile directly with Python (reports/kpis.json) & SQL.
+-- Recommended: Store these inside a dedicated `_Measures` table in Power BI.
+-- ============================================================================
+
+-- 1. Core Customer & Revenue KPIs (from fact_customer_rfm)
+Total Customers =
+COALESCE(COUNTROWS(fact_customer_rfm), 0)
+// Total distinct valid customers in the selected segment/filter context (0 for empty segments).
+
+Active Positive Customers =
+COALESCE(
+    CALCULATE(COUNTROWS(fact_customer_rfm), fact_customer_rfm[monetary_net] > 0),
+    0
+)
+// Customers with net positive spend after refunds (1,195 overall).
+
+Total Net Revenue =
+COALESCE(SUM(fact_customer_rfm[monetary_net]), 0)
+// Total net revenue in INR after deducting refunds (33,629,658.00 overall).
+
+-- 2. RFM Average Benchmarks
+Avg Recency (Days) =
+IF(COUNTROWS(fact_customer_rfm) = 0, 0, AVERAGE(fact_customer_rfm[recency_days]))
+// Average calendar days since last purchase (100.84 days overall).
+
+Avg Frequency (Orders) =
+IF(COUNTROWS(fact_customer_rfm) = 0, 0, AVERAGE(fact_customer_rfm[frequency_orders]))
+// Average distinct valid orders per customer (3.84 overall).
+
+Avg Monetary Value (INR) =
+IF(COUNTROWS(fact_customer_rfm) = 0, 0, AVERAGE(fact_customer_rfm[monetary_net]))
+// Average net spend per customer in INR (28,024.72 overall).
+
+-- 3. Segment Contribution & Share % (Empty-Segment Safe)
+Customer Share % =
+DIVIDE(
+    [Total Customers],
+    CALCULATE([Total Customers], ALL(dim_segment)),
+    0
+)
+// Percentage of all customers belonging to the current segment.
+
+Revenue Share % =
+DIVIDE(
+    [Total Net Revenue],
+    CALCULATE([Total Net Revenue], ALL(dim_segment)),
+    0
+)
+// Percentage of total net revenue contributed by the current segment.
+
+-- 4. Single-Order & Transaction-Level Measures (from fact_transactions)
+Single-Order Customers =
+COALESCE(
+    CALCULATE(COUNTROWS(fact_customer_rfm), fact_customer_rfm[frequency_orders] = 1),
+    0
+)
+// Count of customers with exactly one valid purchase order (348 overall).
+
+Single-Order Customer % =
+DIVIDE([Single-Order Customers], [Total Customers], 0)
+// Share of single-order customers within the current filter context (29.00% overall).
+
+Gross Sales (Tx) =
+COALESCE(
+    CALCULATE(SUM(fact_transactions[line_total]), fact_transactions[is_refund] = 0),
+    0
+)
+// Gross purchase revenue from transaction lines before refund deductions (34,236,061.00 overall).
+
+Refund Amount (Tx) =
+COALESCE(
+    ABS(CALCULATE(SUM(fact_transactions[line_total]), fact_transactions[is_refund] = 1)),
+    0
+)
+// Absolute INR value of returned/cancelled lines (606,403.00 overall).
+
+Net Revenue (Tx) =
+COALESCE(SUM(fact_transactions[line_total]), 0)
+// Transaction-grain net revenue (reconciles identically to Total Net Revenue when unfiltered by product/date).
+
+Refund Rate % =
+DIVIDE([Refund Amount (Tx)], [Gross Sales (Tx)], 0)
+// Percentage of gross purchase revenue offset by refunds (1.77% overall).
+
+Valid Order Count =
+COALESCE(
+    CALCULATE(DISTINCTCOUNT(fact_transactions[invoice_no]), fact_transactions[is_refund] = 0),
+    0
+)
+// Distinct valid purchase invoices (4,606 overall; excludes 'C' cancellation invoices).
