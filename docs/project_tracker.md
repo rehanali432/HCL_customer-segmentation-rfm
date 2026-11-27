@@ -11,7 +11,7 @@
 | **P4** | Dataset Generation & Verification | `Completed` | `requirements.txt`, `src/generate_dataset.py`, `docs/dataset_design.md`, `data/raw/*` | `P4: Generate seeded synthetic online retail dataset` |
 | **P5** | Data Dictionary | `Completed` | `docs/data_dictionary.md` | `P5: Create complete raw and RFM data dictionary` |
 | **P6** | Data Cleaning Pipeline | `Completed` | `src/data_cleaning.py`, `data/processed/*`, `data/outputs/data_quality_log.csv`, `docs/data_quality_report.md` | `P6: Implement Python data cleaning pipeline and quality log` |
-| **P7** | Star Schema & Data Model | `Pending` | `sql/schema.sql`, `sql/schema_sqlite.sql`, `docs/star_schema.md`, `docs/methodology.md` | — |
+| **P7** | Star Schema & Data Model | `Completed` | `sql/schema.sql`, `sql/schema_sqlite.sql`, `src/draw_er_diagram.py`, `docs/images/star_schema_er.png`, `docs/star_schema.md`, `docs/methodology.md` | `P7: Design star schema, ER diagram, and SQL DDL` |
 | **P8** | SQL Loader & Analytical Queries | `Pending` | `src/sql_runner.py`, `sql/data_quality.sql`, `sql/analysis_queries.sql`, `data/outputs/sql_*.csv` | — |
 | **P9** | RFM Scoring, Segmentation & EDA | `Pending` | `src/rfm_calculation.py`, `src/segmentation.py`, `src/eda_and_kpis.py`, `reports/kpis.json`, charts | — |
 | **P10** | Executed Jupyter Notebook | `Pending` | `notebooks/customer_segmentation_rfm.ipynb` | — |
