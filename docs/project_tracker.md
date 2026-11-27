@@ -1,0 +1,27 @@
+# Project Progress Tracker — Customer Segmentation Using RFM
+
+**Repository:** https://github.com/rehanali432/HCL_customer-segmentation-rfm  
+**Workflow Rule:** Validate -> Commit -> Push -> Verify Remote after every completed prompt (P1–P20).
+
+| Prompt | Stage Name | Status | Primary Deliverable(s) | Commit Message / Status |
+|---|---|---|---|---|
+| **P1** | Choose & Define | `Completed` | `.gitignore`, `docs/project_scope.md`, `docs/project_tracker.md` | `P1: Define RFM project scope, KPIs, and repo setup` |
+| **P2** | Project Synopsis | `Pending` | `docs/project_synopsis.md` | — |
+| **P3** | Software Requirements Specification | `Pending` | `docs/SRS.md` | — |
+| **P4** | Dataset Generation & Verification | `Pending` | `src/generate_dataset.py`, `data/raw/*` | — |
+| **P5** | Data Dictionary | `Pending` | `docs/data_dictionary.md` | — |
+| **P6** | Data Cleaning Pipeline | `Pending` | `src/data_cleaning.py`, `data/processed/*`, `data/outputs/data_quality_log.csv`, `docs/data_quality_report.md` | — |
+| **P7** | Star Schema & Data Model | `Pending` | `sql/schema.sql`, `sql/schema_sqlite.sql`, `docs/star_schema.md`, `docs/methodology.md` | — |
+| **P8** | SQL Loader & Analytical Queries | `Pending` | `src/sql_runner.py`, `sql/data_quality.sql`, `sql/analysis_queries.sql`, `data/outputs/sql_*.csv` | — |
+| **P9** | RFM Scoring, Segmentation & EDA | `Pending` | `src/rfm_calculation.py`, `src/segmentation.py`, `src/eda_and_kpis.py`, `reports/kpis.json`, charts | — |
+| **P10** | Executed Jupyter Notebook | `Pending` | `notebooks/customer_segmentation_rfm.ipynb` | — |
+| **P11** | Streamlit Decision (Excluded) | `Pending` | `docs/p11_scope_decision.md` | — |
+| **P12** | Power BI Model & DAX (Pause Gate) | `Pending` | `powerbi/data/*`, `powerbi/dax_measures.dax`, `powerbi/documentation/powerbi_model_guide.md` | — |
+| **P13** | Power BI Report UX & `.pbix` | `Pending` | `powerbi/rfm_theme.json`, `powerbi/documentation/powerbi_report_guide.md`, `powerbi/dashboard.pbix` | — |
+| **P14** | Excel Analysis Workbook | `Pending` | `excel/rfm_analysis.xlsx`, `docs/excel_guide.md` | — |
+| **P15** | QA Test Suite & 20-Customer Verification | `Pending` | `tests/test_rfm.py`, `reports/test_results.csv`, `docs/test_report.md` | — |
+| **P16** | Project README | `Pending` | `README.md` | — |
+| **P17** | Final Report, SRS PDF & Presentation | `Pending` | `reports/SRS.pdf`, `reports/final_report.pdf`, `presentation/project_presentation.pptx`, `reports/presentation.pdf` | — |
+| **P18** | Code Documentation PDF & Viva Prep | `Pending` | `reports/code_documentation.pdf`, `docs/viva_qa.md` | — |
+| **P19** | Reproducibility Audit & Troubleshooting | `Pending` | `docs/troubleshooting_log.md` | — |
+| **P20** | Strict Final Review & Checklist | `Pending` | `docs/submission_checklist.md` | — |
