@@ -15,7 +15,7 @@
 | **P8** | SQL Loader & Analytical Queries | `Completed` | `src/sql_runner.py`, `sql/data_quality.sql`, `sql/analysis_queries.sql`, `sql/*_sqlite.sql`, `docs/sql_guide.md`, `data/outputs/sql_*.csv` | `P8: Implement Oracle/SQLite analytics queries and DB loader` |
 | **P9** | RFM Scoring, Segmentation & EDA | `Completed` | `src/rfm_calculation.py`, `src/segmentation.py`, `src/eda_and_kpis.py`, `data/outputs/rfm_customers.csv`, `data/outputs/segment_summary.csv`, `reports/kpis.json`, `reports/charts/*` | `P9: Implement RFM scoring, segmentation, KPIs, and charts` |
 | **P10** | Executed Jupyter Notebook | `Completed` | `notebooks/customer_segmentation_rfm.ipynb` | `P10: Create and execute end-to-end RFM Jupyter notebook` |
-| **P11** | Streamlit Decision (Excluded) | `Pending` | `docs/p11_scope_decision.md` | — |
+| **P11** | Streamlit Decision (Excluded) | `Completed` | `docs/p11_scope_decision.md` | `P11: Document Streamlit exclusion per project guidelines` |
 | **P12** | Power BI Model & DAX (Pause Gate) | `Pending` | `powerbi/data/*`, `powerbi/dax_measures.dax`, `powerbi/documentation/powerbi_model_guide.md` | — |
 | **P13** | Power BI Report UX & `.pbix` | `Pending` | `powerbi/rfm_theme.json`, `powerbi/documentation/powerbi_report_guide.md`, `powerbi/dashboard.pbix` | — |
 | **P14** | Excel Analysis Workbook | `Pending` | `excel/rfm_analysis.xlsx`, `docs/excel_guide.md` | — |
