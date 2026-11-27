@@ -1,0 +1,119 @@
+{
+  "analysis_reference_date": "2026-01-01",
+  "currency": "INR",
+  "total_customers": 1200,
+  "active_positive_customers": 1195,
+  "refunded_zero_customers": 5,
+  "total_clean_transactions": 11685,
+  "valid_purchase_orders": 4606,
+  "refund_invoice_count": 365,
+  "gross_sales_inr": 34236061.0,
+  "refund_amount_inr": 606403.0,
+  "refund_rate_pct": 1.77,
+  "total_net_revenue_inr": 33629658.0,
+  "avg_recency_days": 100.84,
+  "avg_frequency_orders": 3.84,
+  "avg_monetary_inr": 28024.72,
+  "single_order_customers": 348,
+  "single_order_customer_pct": 29.0,
+  "single_order_revenue_inr": 1037577.0,
+  "populated_segments_count": 6,
+  "defined_segments_count": 7,
+  "empty_segments": [
+    "Can't Lose Them"
+  ],
+  "top_country_by_revenue": "India",
+  "top_category_by_revenue": "Electronics",
+  "python_sql_reconciliation": {
+    "sql_file_checked": true,
+    "customers_compared": 1200,
+    "mismatch_count": 0,
+    "exact_match": true
+  },
+  "charts_generated": [
+    "reports\\charts\\01_monthly_revenue_trend.png",
+    "reports\\charts\\02_revenue_by_country.png",
+    "reports\\charts\\03_revenue_by_category.png",
+    "reports\\charts\\04_segment_size_and_revenue.png",
+    "reports\\charts\\05_problem_area_churn_and_retention.png"
+  ],
+  "segment_summary": [
+    {
+      "segment_id": 1,
+      "segment_name": "Champions",
+      "customer_count": 315,
+      "customer_pct": 26.25,
+      "total_revenue": 20422173.0,
+      "revenue_pct": 60.73,
+      "avg_recency": 13.39,
+      "avg_frequency": 7.59,
+      "avg_monetary": 64832.3
+    },
+    {
+      "segment_id": 2,
+      "segment_name": "Can't Lose Them",
+      "customer_count": 0,
+      "customer_pct": 0.0,
+      "total_revenue": 0.0,
+      "revenue_pct": 0.0,
+      "avg_recency": 0.0,
+      "avg_frequency": 0.0,
+      "avg_monetary": 0.0
+    },
+    {
+      "segment_id": 3,
+      "segment_name": "Loyal Customers",
+      "customer_count": 384,
+      "customer_pct": 32.0,
+      "total_revenue": 11261139.0,
+      "revenue_pct": 33.49,
+      "avg_recency": 88.55,
+      "avg_frequency": 4.02,
+      "avg_monetary": 29325.88
+    },
+    {
+      "segment_id": 4,
+      "segment_name": "Potential Loyalists",
+      "customer_count": 45,
+      "customer_pct": 3.75,
+      "total_revenue": 276391.0,
+      "revenue_pct": 0.82,
+      "avg_recency": 29.04,
+      "avg_frequency": 2.31,
+      "avg_monetary": 6142.02
+    },
+    {
+      "segment_id": 5,
+      "segment_name": "New Customers",
+      "customer_count": 71,
+      "customer_pct": 5.92,
+      "total_revenue": 78995.0,
+      "revenue_pct": 0.23,
+      "avg_recency": 14.7,
+      "avg_frequency": 1.0,
+      "avg_monetary": 1112.61
+    },
+    {
+      "segment_id": 6,
+      "segment_name": "At Risk & Hibernating",
+      "customer_count": 380,
+      "customer_pct": 31.67,
+      "total_revenue": 1590960.0,
+      "revenue_pct": 4.73,
+      "avg_recency": 209.13,
+      "avg_frequency": 1.29,
+      "avg_monetary": 4186.74
+    },
+    {
+      "segment_id": 7,
+      "segment_name": "Refunded / Zero-Spend",
+      "customer_count": 5,
+      "customer_pct": 0.42,
+      "total_revenue": 0.0,
+      "revenue_pct": 0.0,
+      "avg_recency": 193.2,
+      "avg_frequency": 1.0,
+      "avg_monetary": 0.0
+    }
+  ]
+}

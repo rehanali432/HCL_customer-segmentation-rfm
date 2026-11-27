@@ -1,0 +1,8 @@
+segment_id,segment_name,sort_order,customer_count,customer_pct,total_revenue,revenue_pct,gross_sales,refund_amount,avg_recency,avg_frequency,avg_monetary,segment_description,action_strategy
+1,Champions,1,315,26.25,20422173.0,60.73,20800528.0,378355.0,13.39,7.59,64832.3,"Recent, frequent, high-spending loyal customers","Reward with VIP early access, referral perks, and exclusive bundles"
+2,Can't Lose Them,2,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Historically top-frequent and high-spend buyers now dormant (R=1),High-priority personal win-back outreach and exclusive retention credit
+3,Loyal Customers,3,384,32.0,11261139.0,33.49,11422962.0,161823.0,88.55,4.02,29325.88,Consistent repeat buyers with strong frequency and spend,Upsell premium tiers and enroll in points-based loyalty program
+4,Potential Loyalists,4,45,3.75,276391.0,0.82,291123.0,14732.0,29.04,2.31,6142.02,Recent multi-order buyers developing purchase habit,Offer curated cross-category recommendations and free-shipping thresholds
+5,New Customers,5,71,5.92,78995.0,0.23,78995.0,0.0,14.7,1.0,1112.61,Recent first-time buyers (Frequency = 1),Send onboarding sequence and time-bound second-order incentive
+6,At Risk & Hibernating,6,380,31.67,1590960.0,4.73,1618429.0,27469.0,209.13,1.29,4186.74,Infrequent or older buyers with declining recency,Launch targeted reactivation discounts and seasonal reminders
+7,Refunded / Zero-Spend,7,5,0.42,0.0,0.0,24024.0,24024.0,193.2,1.0,0.0,Customers whose refunds equal or exceed purchases (Monetary <= 0),Audit product return reasons before including in promotional spend
