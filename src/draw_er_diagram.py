@@ -138,10 +138,10 @@ def main() -> None:
     ax.annotate("", xy=(7.0, 3.3), xytext=(7.0, 2.35), arrowprops=arrow_kw)
     ax.text(7.15, 2.82, "1 : *", fontsize=9, fontweight="bold", color="#334155")
 
-    # dim_customer -> fact_customer_rfm
-    ax.annotate("", xy=(10.4, 3.4), xytext=(8.9, 1.5),
-                arrowprops=dict(arrowstyle="-|>", color="#475569", lw=1.6, connectionstyle="angle,angleA=0,angleB=90,rad=6"))
-    ax.text(9.35, 2.55, "1 : 1", fontsize=9, fontweight="bold", color="#334155")
+    # dim_customer -> fact_customer_rfm (orthogonal elbow through open gap x=9.4)
+    ax.plot([8.92, 9.4, 9.4], [1.65, 1.65, 4.05], color="#475569", lw=1.6, zorder=1)
+    ax.annotate("", xy=(9.9, 4.05), xytext=(9.38, 4.05), arrowprops=arrow_kw)
+    ax.text(9.04, 2.95, "1 : 1", fontsize=9, fontweight="bold", color="#334155")
 
     # dim_segment -> fact_customer_rfm
     ax.annotate("", xy=(11.75, 3.4), xytext=(11.75, 2.55), arrowprops=arrow_kw)
