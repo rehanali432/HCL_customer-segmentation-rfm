@@ -14,7 +14,7 @@
 | **P7** | Star Schema & Data Model | `Completed` | `sql/schema.sql`, `sql/schema_sqlite.sql`, `src/draw_er_diagram.py`, `docs/images/star_schema_er.png`, `docs/star_schema.md`, `docs/methodology.md` | `P7: Design star schema, ER diagram, and SQL DDL` |
 | **P8** | SQL Loader & Analytical Queries | `Completed` | `src/sql_runner.py`, `sql/data_quality.sql`, `sql/analysis_queries.sql`, `sql/*_sqlite.sql`, `docs/sql_guide.md`, `data/outputs/sql_*.csv` | `P8: Implement Oracle/SQLite analytics queries and DB loader` |
 | **P9** | RFM Scoring, Segmentation & EDA | `Completed` | `src/rfm_calculation.py`, `src/segmentation.py`, `src/eda_and_kpis.py`, `data/outputs/rfm_customers.csv`, `data/outputs/segment_summary.csv`, `reports/kpis.json`, `reports/charts/*` | `P9: Implement RFM scoring, segmentation, KPIs, and charts` |
-| **P10** | Executed Jupyter Notebook | `Pending` | `notebooks/customer_segmentation_rfm.ipynb` | — |
+| **P10** | Executed Jupyter Notebook | `Completed` | `notebooks/customer_segmentation_rfm.ipynb` | `P10: Create and execute end-to-end RFM Jupyter notebook` |
 | **P11** | Streamlit Decision (Excluded) | `Pending` | `docs/p11_scope_decision.md` | — |
 | **P12** | Power BI Model & DAX (Pause Gate) | `Pending` | `powerbi/data/*`, `powerbi/dax_measures.dax`, `powerbi/documentation/powerbi_model_guide.md` | — |
 | **P13** | Power BI Report UX & `.pbix` | `Pending` | `powerbi/rfm_theme.json`, `powerbi/documentation/powerbi_report_guide.md`, `powerbi/dashboard.pbix` | — |
