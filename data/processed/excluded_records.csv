@@ -1,0 +1,641 @@
+InvoiceNo,StockCode,Description,Category,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,exclusion_reason
+INV502112,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,1,2025-04-08 19:38:00,399.0,10233,Germany,Exact duplicate row
+INV502108,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,1,2025-10-29 21:31:00,349.0,10232,India,Exact duplicate row
+INV500953,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,5,2025-05-26 08:07:00,299.0,10094,India,Exact duplicate row
+C900295,HL205,  memory foam neck pillow ,Home & Living,-1,2025-04-08 13:53:00,999.0, 11074 ,  india  ,Exact duplicate row
+INV501421,BS506,Python & SQL Interview Guide,Books & Stationery,4,2025-12-10 15:08:00,699.0,10139,India,Exact duplicate row
+INV502188,BS504,Acrylic Desk Calendar,Books & Stationery,3,2025-01-20 17:54:00,449.0,10246,Germany,Exact duplicate row
+INV502160,FA302,Slim Fit Denim Jeans,Fashion & Apparel,5,2025-05-28 12:09:00,1599.0,10241,United Arab Emirates,Exact duplicate row
+INV504162,BS506,Python & SQL Interview Guide,Books & Stationery,2,2025-01-29 09:29:00,699.0,10896,United Kingdom,Exact duplicate row
+INV501833,EL101,Wireless Bluetooth Earbuds,Electronics,2,2025-10-08 16:46:00,1499.0,10180,Singapore,Exact duplicate row
+INV500578,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,3,2025-06-06 08:18:00,499.0,10058,United Kingdom,Exact duplicate row
+INV502637,FA304,Canvas Everyday Backpack,Fashion & Apparel,3,2025-03-03 10:21:00,1349.0,10326,India,Exact duplicate row
+INV500544,BS503,Data Analytics Handbook,Books & Stationery,2,2025-10-25 08:57:00,799.0,10055,United Arab Emirates,Exact duplicate row
+INV502371,HL201,Stainless Steel Insulated Flask,Home & Living,2,2025-04-11 22:55:00,699.0,10279,United Arab Emirates,Exact duplicate row
+INV503942,HL203,Cotton Bed Sheet Queen,Home & Living,3,2025-09-03 15:59:00,1299.0,10695,India,Exact duplicate row
+INV500635,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,3,2025-10-27 21:08:00,599.0,10064,United Kingdom,Exact duplicate row
+C900265,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-2,2025-12-29 16:54:00,299.0,10206,United Kingdom,Exact duplicate row
+INV500707,BS502,Fine Liner Gel Pen Set,Books & Stationery,5,2025-10-24 14:16:00,249.0,10071,India,Exact duplicate row
+INV500722,EL104,Ergonomic Wireless Mouse,Electronics,4,2025-08-07 11:32:00,899.0,10073,India,Exact duplicate row
+INV504101,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,2,2025-12-11 16:43:00,399.0,10847,India,Exact duplicate row
+INV500918,FA306,Leather Minimalist Wallet,Fashion & Apparel,3,2025-05-01 18:29:00,899.0,10091,India,Exact duplicate row
+INV502448,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,2,2025-11-15 22:36:00,399.0,10293,India,Exact duplicate row
+INV501730,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,2,2025-09-04 12:10:00,399.0,10168,India,Exact duplicate row
+INV501763,HL205,Memory Foam Neck Pillow,Home & Living,6,2025-03-31 15:55:00,999.0,10172,Germany,Exact duplicate row
+INV503692,HL202,Ceramic Coffee Mug Set,Home & Living,3,2025-11-22 10:06:00,549.0,10596,India,Exact duplicate row
+INV501382,FA305,Polarized UV Sunglasses,Fashion & Apparel,5,2025-09-07 16:28:00,799.0,10135,India,Exact duplicate row
+INV503148,BS502,Fine Liner Gel Pen Set,Books & Stationery,1,2025-05-18 17:12:00,249.0,10419,India,Exact duplicate row
+INV503388,FA306,  leather minimalist wallet ,Fashion & Apparel,3,2025-11-10 11:06:00,899.0, 10473 ,INDIA ,Exact duplicate row
+INV501262,FA308,Sports Ankle Socks Pack,Fashion & Apparel,6,2025-06-05 16:44:00,349.0,10123,Singapore,Exact duplicate row
+INV503796,FA303,,Fashion & Apparel,2,2025-10-18 17:00:00,2499.0,10639,India,Exact duplicate row
+INV502770,FA305,Polarized UV Sunglasses,Fashion & Apparel,1,2025-02-24 09:03:00,799.0,10351,United Arab Emirates,Exact duplicate row
+INV501151,HL206,Glass Food Storage Containers,Home & Living,4,2025-04-27 22:37:00,1149.0,10112,Singapore,Exact duplicate row
+INV503745,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,3,2025-10-20 21:27:00,349.0,10619,India,Exact duplicate row
+INV502864,FA303,Lightweight Running Sneakers,Fashion & Apparel,3,2025-12-15 21:16:00,2499.0,10368,India,Exact duplicate row
+INV503635,HL201,Stainless Steel Insulated Flask,Home & Living,1,2025-08-31 10:02:00,699.0,10574,Germany,Exact duplicate row
+INV500177,BS503,Data Analytics Handbook,Books & Stationery,3,2025-12-15 08:12:00,799.0,10016,Singapore,Exact duplicate row
+INV503894,FA302,Slim Fit Denim Jeans,Fashion & Apparel,1,2025-11-19 17:53:00,1599.0,10677,United Arab Emirates,Exact duplicate row
+INV503773,BP405,Electric Beard Trimmer,Beauty & Personal Care,1,2025-10-12 16:46:00,1299.0,10630,Singapore,Exact duplicate row
+INV503843,HL204,Aroma Diffuser Essential Oil Set,Home & Living,1,2025-07-18 14:26:00,849.0,10656,India,Exact duplicate row
+INV504405,HL205,Memory Foam Neck Pillow,Home & Living,3,2025-05-21 16:03:00,999.0,11059,United Kingdom,Exact duplicate row
+INV504495,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,3,2025-05-05 13:07:00,399.0,11121,India,Exact duplicate row
+INV504568,BS503,Data Analytics Handbook,Books & Stationery,3,2025-04-27 12:01:00,799.0,11174,Germany,Exact duplicate row
+INV501630,BS506,Python & SQL Interview Guide,Books & Stationery,4,2025-11-13 10:19:00,699.0,10159,United Kingdom,Exact duplicate row
+INV503279,FA308,Sports Ankle Socks Pack,Fashion & Apparel,4,2025-08-27 14:04:00,349.0,10442,United Kingdom,Exact duplicate row
+INV503245,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,3,2025-03-06 15:10:00,399.0,10437,India,Exact duplicate row
+INV503648,BS505,Sticky Note & Tab Combo,Books & Stationery,3,2025-10-14 14:10:00,199.0,10579,India,Exact duplicate row
+INV500590,BS504,Acrylic Desk Calendar,Books & Stationery,6,2025-11-30 10:34:00,449.0,10059,India,Exact duplicate row
+INV503762,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,3,2025-09-05 17:33:00,499.0,10625,India,Exact duplicate row
+INV502917,HL205,Memory Foam Neck Pillow,Home & Living,4,2025-02-26 18:23:00,999.0,10377,United Kingdom,Exact duplicate row
+INV500073,EL105,Laptop Aluminum Stand,Electronics,5,2025-05-17 12:09:00,1199.0,10007,India,Exact duplicate row
+INV501527,BS504,Acrylic Desk Calendar,Books & Stationery,3,2025-12-30 12:21:00,449.0,10149,Singapore,Exact duplicate row
+INV501134,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-03-05 14:38:00,599.0,10110,India,Exact duplicate row
+INV501590,BS506,,Books & Stationery,5,2025-10-13 08:12:00,699.0,10155,India,Exact duplicate row
+INV500073,FA304,Canvas Everyday Backpack,Fashion & Apparel,2,2025-05-17 12:09:00,1349.0,10007,India,Exact duplicate row
+C900312,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-4,2025-08-07 14:57:00,449.0,10083,India,Exact duplicate row
+INV502681,BP405,Electric Beard Trimmer,Beauty & Personal Care,5,2025-05-21 16:59:00,1299.0,10334,Germany,Exact duplicate row
+INV504555,EL101,Wireless Bluetooth Earbuds,Electronics,1,2025-05-15 11:10:00,1499.0,11164,United Arab Emirates,Exact duplicate row
+INV503088,BS504,Acrylic Desk Calendar,Books & Stationery,1,2025-05-02 09:24:00,449.0,10408,India,Exact duplicate row
+INV501423,BS505,Sticky Note & Tab Combo,Books & Stationery,6,2025-05-28 15:03:00,199.0,10139,India,Exact duplicate row
+INV500923,FA307,Cotton Pullover Hoodie,Fashion & Apparel,3,2025-12-05 13:50:00,1449.0,10092,India,Exact duplicate row
+INV500588,EL105,Laptop Aluminum Stand,Electronics,5,2025-02-20 22:04:00,1199.0,10059,India,Exact duplicate row
+INV501642,EL107,Portable Power Bank 20000mAh,Electronics,6,2025-10-03 16:23:00,1699.0,10160,India,Exact duplicate row
+INV500262,FA305,Polarized UV Sunglasses,Fashion & Apparel,4,2025-07-31 20:07:00,799.0,10025,Singapore,Exact duplicate row
+INV501142,FA301,  classic cotton crew t-shirt , fashion & apparel ,3,2025-03-08 14:28:00,499.0, 10111 ,India,Exact duplicate row
+INV500512,EL104,Ergonomic Wireless Mouse,Electronics,2,2025-08-21 13:39:00,899.0,10051,India,Exact duplicate row
+INV500357,BS504,Acrylic Desk Calendar,Books & Stationery,5,2025-12-02 22:57:00,449.0,10034,India,Exact duplicate row
+INV503422,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,3,2025-07-13 12:50:00,399.0,10489,United Kingdom,Exact duplicate row
+INV503342,EL103,Mechanical Gaming Keyboard,Electronics,3,2025-12-25 08:11:00,2899.0,10454,India,Exact duplicate row
+INV500854,EL105,Laptop Aluminum Stand,Electronics,4,2025-10-27 14:07:00,1199.0,10085,India,Exact duplicate row
+INV504479,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,1,2025-04-23 11:35:00,499.0,11109,India,Exact duplicate row
+INV503411,EL104,Ergonomic Wireless Mouse,Electronics,2,2025-12-15 19:32:00,899.0,10484,India,Exact duplicate row
+INV500361,FA303,Lightweight Running Sneakers,Fashion & Apparel,6,2025-12-07 14:12:00,2499.0,10035,India,Exact duplicate row
+INV502641,HL204,Aroma Diffuser Essential Oil Set,Home & Living,2,2025-08-05 21:41:00,849.0,10327,India,Exact duplicate row
+INV503766,HL205,Memory Foam Neck Pillow,Home & Living,2,2025-12-02 20:40:00,999.0,10627,India,Exact duplicate row
+INV501955,HL206,Glass Food Storage Containers,Home & Living,5,2025-03-12 19:34:00,1149.0,10204,India,Exact duplicate row
+INV501534,HL201,Stainless Steel Insulated Flask,Home & Living,5,2025-03-21 14:23:00,699.0,10150,United Kingdom,Exact duplicate row
+INV500666,FA305,Polarized UV Sunglasses,Fashion & Apparel,4,2025-09-08 13:19:00,799.0,10067,United Kingdom,Exact duplicate row
+INV503920,HL202,Ceramic Coffee Mug Set,Home & Living,3,2025-10-11 09:18:00,549.0,10687,India,Exact duplicate row
+INV504234,FA307,Cotton Pullover Hoodie,Fashion & Apparel,3,2025-03-04 13:21:00,1449.0,10946,India,Exact duplicate row
+INV500081,BP406,  charcoal peel-off face mask ,Beauty & Personal Care,3,2025-09-12 20:58:00,349.0, 10008 ,UNITED ARAB EMIRATES ,Exact duplicate row
+INV503001,EL104,Ergonomic Wireless Mouse,Electronics,2,2025-10-15 21:44:00,899.0,10392,India,Exact duplicate row
+INV502283,EL102,USB-C Fast Charging Cable,Electronics,2,2025-12-04 12:59:00,349.0,10263,India,Exact duplicate row
+INV500831,HL207,Non-Stick Frying Pan 26cm,Home & Living,5,2025-08-01 14:57:00,1399.0,10083,India,Exact duplicate row
+INV501758,EL103,Mechanical Gaming Keyboard,Electronics,3,2025-10-09 22:15:00,2899.0,10171,India,Exact duplicate row
+INV502575,EL101,Wireless Bluetooth Earbuds,Electronics,1,2025-01-20 08:25:00,1499.0,10316,United Kingdom,Exact duplicate row
+INV501720,EL103,Mechanical Gaming Keyboard,Electronics,6,2025-04-05 09:36:00,2899.0,10167,India,Exact duplicate row
+INV501449,EL105,Laptop Aluminum Stand,Electronics,4,2025-11-13 12:56:00,1199.0,10141,United Kingdom,Exact duplicate row
+INV502484,HL203,Cotton Bed Sheet Queen,Home & Living,2,2025-03-05 15:25:00,1299.0,10300,India,Exact duplicate row
+INV502877,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,2,2025-06-14 21:43:00,299.0,10370,United Arab Emirates,Exact duplicate row
+INV502006,HL201,Stainless Steel Insulated Flask,Home & Living,4,2025-12-10 21:07:00,699.0,10212,India,Exact duplicate row
+INV502875,FA308,  sports ankle socks pack ,Fashion & Apparel,3,2025-04-30 16:44:00,349.0, 10370 ,  united arab emirates  ,Exact duplicate row
+INV500494,BP402,  hydrating aloe vera gel ,Beauty & Personal Care,3,2025-03-13 15:47:00,299.0, 10049 ,  singapore  ,Exact duplicate row
+INV502252,EL106,1080p Webcam HD Pro,Electronics,2,2025-05-29 14:14:00,2199.0,10258,India,Exact duplicate row
+INV501442,HL203,  cotton bed sheet queen ,Home & Living,5,2025-12-12 22:44:00,1299.0, 10140 ,  singapore  ,Exact duplicate row
+INV500717,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,4,2025-07-23 18:31:00,399.0,10072,India,Exact duplicate row
+INV502261,BS502,Fine Liner Gel Pen Set,Books & Stationery,1,2025-08-31 14:31:00,249.0,10259,Singapore,Exact duplicate row
+INV500789,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,6,2025-05-11 18:49:00,299.0,10079,India,Exact duplicate row
+INV500676,BP405,Electric Beard Trimmer,Beauty & Personal Care,2,2025-05-27 21:47:00,1299.0,10068,India,Exact duplicate row
+INV500061,HL202,Ceramic Coffee Mug Set,Home & Living,4,2025-10-20 13:41:00,549.0,10006,India,Exact duplicate row
+INV501343,BS502,Fine Liner Gel Pen Set,Books & Stationery,3,2025-02-17 12:26:00,249.0,10131,India,Exact duplicate row
+INV501165,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,6,2025-08-23 16:22:00,399.0,10113,Germany,Exact duplicate row
+INV504446,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,2,2025-03-04 17:54:00,299.0,11086,United Kingdom,Exact duplicate row
+INV503802,EL103,Mechanical Gaming Keyboard,Electronics,2,2025-08-03 12:15:00,2899.0,10641,India,Exact duplicate row
+INV502986,EL103,Mechanical Gaming Keyboard,Electronics,1,2025-10-08 18:42:00,2899.0,10390,Singapore,Exact duplicate row
+INV502576,BS506,Python & SQL Interview Guide,Books & Stationery,2,2025-10-18 22:54:00,699.0,10316,United Kingdom,Exact duplicate row
+INV504598,BS502,Fine Liner Gel Pen Set,Books & Stationery,3,2025-05-02 14:09:00,249.0,11194,India,Exact duplicate row
+INV504460,BS502,Fine Liner Gel Pen Set,Books & Stationery,2,2025-02-07 14:00:00,249.0,11097,India,Exact duplicate row
+INV502008,HL201,Stainless Steel Insulated Flask,Home & Living,5,2025-07-15 21:13:00,699.0,10213,Singapore,Exact duplicate row
+INV503279,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,3,2025-08-27 14:04:00,399.0,10442,United Kingdom,Exact duplicate row
+INV504385,BP405,Electric Beard Trimmer,Beauty & Personal Care,1,2025-04-22 09:57:00,1299.0,11045,India,Exact duplicate row
+INV502330,HL202,Ceramic Coffee Mug Set,Home & Living,4,2025-12-01 14:31:00,549.0,10271,India,Exact duplicate row
+INV501438,FA304,Canvas Everyday Backpack,Fashion & Apparel,6,2025-10-21 18:34:00,1349.0,10140,Singapore,Exact duplicate row
+INV500450,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,6,2025-10-01 09:04:00,599.0,10044,India,Exact duplicate row
+INV501466,BS505,Sticky Note & Tab Combo,Books & Stationery,6,2025-02-25 19:57:00,199.0,10143,India,Exact duplicate row
+INV503525,HL203,Cotton Bed Sheet Queen,Home & Living,1,2025-07-03 22:51:00,1299.0,10531,India,Exact duplicate row
+INV500850,FA303,  lightweight running sneakers , fashion & apparel ,2,2025-05-03 10:26:00,2499.0, 10084 ,Germany,Exact duplicate row
+INV502446,EL106,1080p Webcam HD Pro,Electronics,2,2025-03-25 09:30:00,2199.0,10293,India,Exact duplicate row
+INV503795,HL206,Glass Food Storage Containers,Home & Living,2,2025-11-10 09:27:00,1149.0,10638,India,Exact duplicate row
+INV504189,FA307,Cotton Pullover Hoodie,Fashion & Apparel,2,2025-04-07 15:06:00,1449.0,10914,India,Exact duplicate row
+INV500987,BP405,Electric Beard Trimmer,Beauty & Personal Care,4,2025-07-11 21:25:00,1299.0,10097,India,Exact duplicate row
+INV500411,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-12-14 13:18:00,599.0,10040,India,Exact duplicate row
+INV503148,HL202,Ceramic Coffee Mug Set,Home & Living,2,2025-05-18 17:12:00,549.0,10419,India,Exact duplicate row
+INV502981,HL208,Bamboo Desk Organizer,Home & Living,2,2025-07-14 10:49:00,649.0,10389,United Kingdom,Exact duplicate row
+INV503893,HL202,Ceramic Coffee Mug Set,Home & Living,3,2025-12-29 19:24:00,549.0,10676,United Kingdom,Exact duplicate row
+INV503979,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,1,2025-11-01 16:10:00,599.0,10725,India,Exact duplicate row
+INV502394,HL204,Aroma Diffuser Essential Oil Set,Home & Living,1,2025-12-13 21:36:00,849.0,10283,Singapore,Exact duplicate row
+INV501485,EL103,Mechanical Gaming Keyboard,Electronics,4,2025-05-15 22:33:00,2899.0,10145,India,Exact duplicate row
+INV503698,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,1,2025-07-14 11:31:00,399.0,10599,India,Exact duplicate row
+INV501058,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,2025-06-17 22:02:00,449.0,10104,India,Exact duplicate row
+INV500011,BS506,Python & SQL Interview Guide,Books & Stationery,4,2025-10-27 08:47:00,699.0,10001,United Arab Emirates,Exact duplicate row
+INV504564,BP403,  matte sunscreen spf 50 ,Beauty & Personal Care,2,2025-01-05 10:57:00,449.0, 11171 ,  india  ,Exact duplicate row
+INV500605,HL207,Non-Stick Frying Pan 26cm,Home & Living,4,2025-11-08 17:01:00,1399.0,10061,United Kingdom,Exact duplicate row
+INV500554,FA305,Polarized UV Sunglasses,Fashion & Apparel,3,2025-03-01 13:46:00,799.0,10056,India,Exact duplicate row
+INV504455,FA308,Sports Ankle Socks Pack,Fashion & Apparel,2,2025-04-20 17:02:00,349.0,11093,India,Exact duplicate row
+INV500551,FA302,Slim Fit Denim Jeans,Fashion & Apparel,2,2025-08-22 10:03:00,1599.0,10056,India,Exact duplicate row
+INV500316,FA306,Leather Minimalist Wallet,Fashion & Apparel,4,2025-12-27 11:05:00,899.0,10031,India,Exact duplicate row
+INV502625,FA304,Canvas Everyday Backpack,Fashion & Apparel,3,2025-03-23 13:49:00,1349.0,10324,United Arab Emirates,Exact duplicate row
+INV503289,EL104,Ergonomic Wireless Mouse,Electronics,1,2025-10-30 15:14:00,899.0,10444,Singapore,Exact duplicate row
+INV504427,FA306,Leather Minimalist Wallet,Fashion & Apparel,2,2025-01-22 14:24:00,899.0,11073,Singapore,Exact duplicate row
+INV502142,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,1,2025-11-16 13:56:00,399.0,10238,Singapore,Exact duplicate row
+INV501594,BS502,Fine Liner Gel Pen Set,Books & Stationery,5,2025-10-12 16:23:00,249.0,10155,India,Exact duplicate row
+INV504463,EL104,Ergonomic Wireless Mouse,Electronics,1,2025-03-20 14:36:00,899.0,11099,Germany,Exact duplicate row
+INV502442,EL106,1080p Webcam HD Pro,Electronics,3,2025-03-11 18:17:00,2199.0,10292,Germany,Exact duplicate row
+INV504360,EL106,1080p Webcam HD Pro,Electronics,3,2025-05-27 22:08:00,2199.0,11030,India,Exact duplicate row
+INV500956,HL203,Cotton Bed Sheet Queen,Home & Living,3,2025-04-27 18:10:00,1299.0,10095,Germany,Exact duplicate row
+INV503699,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,2,2025-07-27 13:56:00,599.0,10599,India,Exact duplicate row
+INV500067,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,6,2025-10-01 16:05:00,299.0,10007,India,Exact duplicate row
+INV503122,BS506,Python & SQL Interview Guide,Books & Stationery,4,2025-06-01 13:27:00,699.0,10415,India,Exact duplicate row
+INV500270,EL107,Portable Power Bank 20000mAh,Electronics,5,2025-07-30 17:37:00,1699.0,10026,Singapore,Exact duplicate row
+INV502201,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,2025-09-22 11:37:00,449.0,10249,India,Exact duplicate row
+INV502020,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,2,2025-12-04 21:07:00,399.0,10215,Germany,Exact duplicate row
+INV501854,EL106,1080p Webcam HD Pro,Electronics,2,2025-01-22 12:43:00,2199.0,10184,United Arab Emirates,Exact duplicate row
+INV503296,FA302,Slim Fit Denim Jeans,Fashion & Apparel,2,2025-10-04 19:24:00,1599.0,10445,Singapore,Exact duplicate row
+INV502156,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,3,2025-06-12 19:31:00,399.0,10241,United Arab Emirates,Exact duplicate row
+INV500927,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,6,2025-04-24 10:59:00,349.0,10092,India,Exact duplicate row
+INV501211,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-03-12 15:56:00,599.0,10118,India,Exact duplicate row
+INV501084,BS504,Acrylic Desk Calendar,Books & Stationery,2,2025-03-25 19:50:00,449.0,10106,India,Exact duplicate row
+INV504248,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,3,2025-06-03 08:43:00,399.0,10954,India,Exact duplicate row
+INV500305,HL207,Non-Stick Frying Pan 26cm,Home & Living,4,2025-10-02 09:45:00,1399.0,10029,India,Exact duplicate row
+C900326,HL207,Non-Stick Frying Pan 26cm,Home & Living,-2,2025-01-21 20:11:00,1399.0,10289,United Kingdom,Exact duplicate row
+INV502900,FA303,Lightweight Running Sneakers,Fashion & Apparel,4,2025-12-31 15:08:00,2499.0,10374,India,Exact duplicate row
+INV501296,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,2025-07-23 16:11:00,449.0,10126,India,Exact duplicate row
+INV501568,FA302,Slim Fit Denim Jeans,Fashion & Apparel,4,2025-11-14 20:13:00,1599.0,10152,United Arab Emirates,Exact duplicate row
+INV504133,FA303,Lightweight Running Sneakers,Fashion & Apparel,1,2025-02-04 19:30:00,2499.0,10872,United Kingdom,Exact duplicate row
+INV500948,FA305,  polarized uv sunglasses , fashion & apparel ,4,2025-02-02 14:19:00,799.0, 10094 ,India,Exact duplicate row
+INV500080,BS505,Sticky Note & Tab Combo,Books & Stationery,3,2025-03-25 08:49:00,199.0,10008,United Arab Emirates,Exact duplicate row
+INV504552,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,3,2025-04-13 21:20:00,299.0,11162,Singapore,Exact duplicate row
+INV504501,FA308,Sports Ankle Socks Pack,Fashion & Apparel,1,2025-04-10 18:31:00,349.0,11125,United Kingdom,Exact duplicate row
+INV501133,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,5,2025-11-07 11:16:00,399.0,10110,India,Exact duplicate row
+INV500235,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,5,2025-11-12 22:45:00,349.0,10023,India,Exact duplicate row
+C900134,HL208,Bamboo Desk Organizer,Home & Living,-2,2025-12-26 15:44:00,649.0,10168,India,Exact duplicate row
+INV502849,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,4,2025-06-09 10:17:00,299.0,10366,Singapore,Exact duplicate row
+C900064,BS502,Fine Liner Gel Pen Set,Books & Stationery,-1,2025-09-01 15:17:00,249.0,10414,India,Exact duplicate row
+INV502389,HL201,Stainless Steel Insulated Flask,Home & Living,3,2025-02-27 10:54:00,699.0,10283,Singapore,Exact duplicate row
+INV502231,EL106,1080p Webcam HD Pro,Electronics,3,2025-11-12 21:10:00,2199.0,10253,Singapore,Exact duplicate row
+INV501794,EL101,Wireless Bluetooth Earbuds,Electronics,2,2025-10-01 20:29:00,1499.0,10175,United Kingdom,Exact duplicate row
+INV504512,EL101,Wireless Bluetooth Earbuds,Electronics,1,2025-06-09 09:04:00,1499.0,11132,India,Exact duplicate row
+INV504269,BS502,Fine Liner Gel Pen Set,Books & Stationery,1,2025-04-15 13:39:00,249.0,10968,India,Exact duplicate row
+INV501338,BP405,Electric Beard Trimmer,Beauty & Personal Care,6,2025-04-21 12:51:00,1299.0,10130,India,Exact duplicate row
+C900197,HL204,  aroma diffuser essential oil set , home & living ,-3,2025-12-06 17:58:00,849.0, 10325 ,India,Exact duplicate row
+INV501554,FA308,Sports Ankle Socks Pack,Fashion & Apparel,5,2025-08-08 14:35:00,349.0,10151,United Arab Emirates,Exact duplicate row
+INV504777,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,4,2025-10-23 11:16:00,399.0,,India,Missing CustomerID
+INV504742,BS504,Acrylic Desk Calendar,Books & Stationery,5,2025-06-15 16:02:00,449.0,,Singapore,Missing CustomerID
+INV504675,FA307,Cotton Pullover Hoodie,Fashion & Apparel,4,2025-08-18 10:13:00,1449.0,,United Kingdom,Missing CustomerID
+INV504863,FA304,Canvas Everyday Backpack,Fashion & Apparel,4,2025-11-22 11:02:00,1349.0,,India,Missing CustomerID
+INV504842,BP405,Electric Beard Trimmer,Beauty & Personal Care,5,2025-03-22 08:16:00,1299.0,,United Arab Emirates,Missing CustomerID
+INV504666,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,4,2025-12-03 08:12:00,299.0,,United Arab Emirates,Missing CustomerID
+INV504731,BS502,Fine Liner Gel Pen Set,Books & Stationery,2,2025-09-21 19:05:00,249.0,,United Kingdom,Missing CustomerID
+INV504853,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,3,2025-04-18 10:58:00,599.0,,Singapore,Missing CustomerID
+INV504763,HL201,Stainless Steel Insulated Flask,Home & Living,1,2025-05-04 13:46:00,699.0,,United Kingdom,Missing CustomerID
+INV504699,HL202,Ceramic Coffee Mug Set,Home & Living,2,2025-06-28 08:35:00,549.0,,United Kingdom,Missing CustomerID
+INV504805,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,3,2025-04-25 22:39:00,599.0,,India,Missing CustomerID
+INV504889,HL201,Stainless Steel Insulated Flask,Home & Living,2,2025-11-02 12:24:00,699.0,,United Kingdom,Missing CustomerID
+INV504813,BS502,Fine Liner Gel Pen Set,Books & Stationery,4,2025-12-06 19:21:00,249.0,,United Arab Emirates,Missing CustomerID
+INV504627,EL101,Wireless Bluetooth Earbuds,Electronics,1,2025-08-10 22:56:00,1499.0,,India,Missing CustomerID
+INV504825,EL101,Wireless Bluetooth Earbuds,Electronics,2,2025-03-26 12:12:00,1499.0,,United Arab Emirates,Missing CustomerID
+INV504680,BS502,Fine Liner Gel Pen Set,Books & Stationery,4,2025-12-01 08:37:00,249.0,,Singapore,Missing CustomerID
+INV504615,BS504,Acrylic Desk Calendar,Books & Stationery,4,2025-09-09 12:46:00,449.0,,India,Missing CustomerID
+INV504788,EL101,Wireless Bluetooth Earbuds,Electronics,3,2025-12-23 19:53:00,1499.0,,United Kingdom,Missing CustomerID
+INV504890,BP405,Electric Beard Trimmer,Beauty & Personal Care,4,2025-02-08 17:22:00,1299.0,,India,Missing CustomerID
+INV504667,FA303,Lightweight Running Sneakers,Fashion & Apparel,5,2025-04-01 19:36:00,2499.0,,India,Missing CustomerID
+INV504885,FA305,Polarized UV Sunglasses,Fashion & Apparel,2,2025-06-25 18:15:00,799.0,,India,Missing CustomerID
+INV504769,EL106,1080p Webcam HD Pro,Electronics,6,2025-04-27 18:10:00,2199.0,,Germany,Missing CustomerID
+INV504644,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,2025-11-18 16:37:00,449.0,,India,Missing CustomerID
+INV504818,BS506,Python & SQL Interview Guide,Books & Stationery,4,2025-11-01 19:47:00,699.0,,United Kingdom,Missing CustomerID
+INV504847,EL104,Ergonomic Wireless Mouse,Electronics,1,2025-02-18 11:50:00,899.0,,India,Missing CustomerID
+INV504888,HL208,Bamboo Desk Organizer,Home & Living,4,2025-06-19 20:02:00,649.0,,Germany,Missing CustomerID
+INV504899,FA305,Polarized UV Sunglasses,Fashion & Apparel,3,2025-04-04 20:38:00,799.0,,United Arab Emirates,Missing CustomerID
+INV504734,EL106,1080p Webcam HD Pro,Electronics,4,2025-08-22 19:04:00,2199.0,,India,Missing CustomerID
+INV504776,EL104,Ergonomic Wireless Mouse,Electronics,4,2025-12-12 12:13:00,899.0,,Singapore,Missing CustomerID
+INV504867,EL102,USB-C Fast Charging Cable,Electronics,5,2025-06-12 22:22:00,349.0,,India,Missing CustomerID
+INV504834,FA308,Sports Ankle Socks Pack,Fashion & Apparel,2,2025-10-07 14:43:00,349.0,,India,Missing CustomerID
+INV504720,FA308,Sports Ankle Socks Pack,Fashion & Apparel,1,2025-11-05 16:14:00,349.0,,Singapore,Missing CustomerID
+INV504849,HL201,Stainless Steel Insulated Flask,Home & Living,1,2025-12-12 08:06:00,699.0,,India,Missing CustomerID
+INV504723,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-06-10 21:38:00,599.0,,India,Missing CustomerID
+INV504745,FA303,Lightweight Running Sneakers,Fashion & Apparel,3,2025-12-25 22:18:00,2499.0,,India,Missing CustomerID
+INV504626,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-08-18 09:53:00,1599.0,,India,Missing CustomerID
+INV504713,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,3,2025-10-20 21:37:00,299.0,,United Kingdom,Missing CustomerID
+INV504829,HL208,Bamboo Desk Organizer,Home & Living,2,2025-05-14 18:42:00,649.0,,India,Missing CustomerID
+INV504617,EL105,Laptop Aluminum Stand,Electronics,1,2025-12-25 09:21:00,1199.0,,India,Missing CustomerID
+INV504639,FA305,Polarized UV Sunglasses,Fashion & Apparel,2,2025-12-14 19:52:00,799.0,,United Kingdom,Missing CustomerID
+INV504771,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-05-27 12:16:00,549.0,,India,Missing CustomerID
+INV504836,HL208,Bamboo Desk Organizer,Home & Living,4,2025-12-21 14:04:00,649.0,,United Arab Emirates,Missing CustomerID
+INV504827,BS505,Sticky Note & Tab Combo,Books & Stationery,1,2025-07-28 10:29:00,199.0,,India,Missing CustomerID
+INV504801,EL105,Laptop Aluminum Stand,Electronics,3,2025-12-22 17:33:00,1199.0,,India,Missing CustomerID
+INV504870,FA303,Lightweight Running Sneakers,Fashion & Apparel,4,2025-09-09 18:59:00,2499.0,,United Kingdom,Missing CustomerID
+INV504702,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,3,2025-03-18 08:50:00,349.0,,India,Missing CustomerID
+INV504802,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,1,2025-05-12 13:06:00,499.0,,India,Missing CustomerID
+INV504719,FA305,Polarized UV Sunglasses,Fashion & Apparel,6,2025-10-03 16:23:00,799.0,,India,Missing CustomerID
+INV504750,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,1,2025-09-09 09:30:00,449.0,,United Kingdom,Missing CustomerID
+INV504791,BS506,Python & SQL Interview Guide,Books & Stationery,3,2025-05-15 08:01:00,699.0,,India,Missing CustomerID
+INV504887,HL208,Bamboo Desk Organizer,Home & Living,3,2025-12-23 22:55:00,649.0,,India,Missing CustomerID
+INV504848,EL103,Mechanical Gaming Keyboard,Electronics,1,2025-10-07 13:24:00,2899.0,,Singapore,Missing CustomerID
+INV504635,EL101,Wireless Bluetooth Earbuds,Electronics,4,2025-09-02 15:35:00,1499.0,,United Arab Emirates,Missing CustomerID
+INV504874,HL208,Bamboo Desk Organizer,Home & Living,5,2025-07-25 09:37:00,649.0,,India,Missing CustomerID
+INV504655,EL105,Laptop Aluminum Stand,Electronics,2,2025-11-17 14:14:00,1199.0,,India,Missing CustomerID
+INV504701,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,2025-09-09 17:01:00,449.0,,Germany,Missing CustomerID
+INV504624,HL205,Memory Foam Neck Pillow,Home & Living,1,2025-09-07 14:03:00,999.0,,United Kingdom,Missing CustomerID
+INV504697,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,2025-05-11 17:54:00,449.0,,India,Missing CustomerID
+INV504708,FA302,Slim Fit Denim Jeans,Fashion & Apparel,3,2025-09-09 20:27:00,1599.0,,Germany,Missing CustomerID
+INV504768,EL103,Mechanical Gaming Keyboard,Electronics,1,2025-05-11 17:54:00,2899.0,,India,Missing CustomerID
+INV504664,FA306,Leather Minimalist Wallet,Fashion & Apparel,1,2025-08-12 16:40:00,899.0,,India,Missing CustomerID
+INV504681,FA308,Sports Ankle Socks Pack,Fashion & Apparel,4,2025-05-11 21:32:00,349.0,,United Arab Emirates,Missing CustomerID
+INV504616,EL108,Smart LED Desk Lamp,Electronics,3,2025-09-24 19:13:00,1099.0,,United Kingdom,Missing CustomerID
+INV504846,FA307,Cotton Pullover Hoodie,Fashion & Apparel,3,2025-12-05 09:24:00,1449.0,,India,Missing CustomerID
+INV504728,HL207,Non-Stick Frying Pan 26cm,Home & Living,3,2025-12-20 08:26:00,1399.0,,India,Missing CustomerID
+INV504778,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,2025-04-17 16:14:00,449.0,,India,Missing CustomerID
+INV504855,HL204,Aroma Diffuser Essential Oil Set,Home & Living,3,2025-10-26 19:38:00,849.0,,India,Missing CustomerID
+INV504789,HL207,Non-Stick Frying Pan 26cm,Home & Living,2,2025-11-29 11:45:00,1399.0,,United Kingdom,Missing CustomerID
+INV504633,EL104,Ergonomic Wireless Mouse,Electronics,2,2025-10-10 08:46:00,899.0,,United Kingdom,Missing CustomerID
+INV504755,BS503,Data Analytics Handbook,Books & Stationery,5,2025-02-17 19:43:00,799.0,,India,Missing CustomerID
+INV504709,BP405,Electric Beard Trimmer,Beauty & Personal Care,1,2025-04-22 09:57:00,1299.0,,India,Missing CustomerID
+INV504648,BS503,Data Analytics Handbook,Books & Stationery,2,2025-02-07 22:01:00,799.0,,India,Missing CustomerID
+INV504876,FA303,Lightweight Running Sneakers,Fashion & Apparel,1,2025-08-02 21:59:00,2499.0,,India,Missing CustomerID
+INV504690,HL201,Stainless Steel Insulated Flask,Home & Living,4,2025-09-03 16:05:00,699.0,,United Kingdom,Missing CustomerID
+INV504689,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,3,2025-09-22 10:44:00,599.0,,United Arab Emirates,Missing CustomerID
+INV504751,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,2,2025-10-02 10:50:00,299.0,,India,Missing CustomerID
+INV504729,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,4,2025-11-26 12:00:00,299.0,,India,Missing CustomerID
+INV504663,HL203,Cotton Bed Sheet Queen,Home & Living,1,2025-08-09 17:59:00,1299.0,,United Kingdom,Missing CustomerID
+INV504792,EL107,Portable Power Bank 20000mAh,Electronics,6,2025-05-25 08:41:00,1699.0,,Germany,Missing CustomerID
+INV504735,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,4,2025-09-03 16:05:00,449.0,,United Kingdom,Missing CustomerID
+INV504670,EL107,Portable Power Bank 20000mAh,Electronics,1,2025-09-16 18:17:00,1699.0,,Germany,Missing CustomerID
+INV504798,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,4,2025-04-09 12:14:00,399.0,,Germany,Missing CustomerID
+INV504647,HL204,Aroma Diffuser Essential Oil Set,Home & Living,2,2025-11-12 12:24:00,849.0,,United Arab Emirates,Missing CustomerID
+INV504638,EL104,Ergonomic Wireless Mouse,Electronics,1,2025-10-27 15:21:00,899.0,,India,Missing CustomerID
+INV504646,HL206,Glass Food Storage Containers,Home & Living,2,2025-11-10 11:06:00,1149.0,,India,Missing CustomerID
+INV504691,HL208,Bamboo Desk Organizer,Home & Living,2,2025-11-29 12:42:00,649.0,,India,Missing CustomerID
+INV504748,BS502,Fine Liner Gel Pen Set,Books & Stationery,3,2025-09-17 14:15:00,249.0,,Germany,Missing CustomerID
+INV504765,FA307,Cotton Pullover Hoodie,Fashion & Apparel,1,2025-10-30 10:45:00,1449.0,,United Kingdom,Missing CustomerID
+INV504795,EL103,Mechanical Gaming Keyboard,Electronics,3,2025-11-29 17:23:00,2899.0,,India,Missing CustomerID
+INV504722,FA308,Sports Ankle Socks Pack,Fashion & Apparel,1,2025-03-27 10:03:00,349.0,,India,Missing CustomerID
+INV504823,FA307,Cotton Pullover Hoodie,Fashion & Apparel,2,2025-04-07 15:06:00,1449.0,,India,Missing CustomerID
+INV504881,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,4,2025-10-28 11:47:00,399.0,,Germany,Missing CustomerID
+INV504700,FA303,Lightweight Running Sneakers,Fashion & Apparel,3,2025-12-25 08:28:00,2499.0,,India,Missing CustomerID
+INV504873,FA304,Canvas Everyday Backpack,Fashion & Apparel,3,2025-03-13 13:40:00,1349.0,,United Kingdom,Missing CustomerID
+INV504816,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,3,2025-09-12 20:58:00,349.0,,United Arab Emirates,Missing CustomerID
+INV504628,BS504,Acrylic Desk Calendar,Books & Stationery,3,2025-09-17 14:15:00,449.0,,Germany,Missing CustomerID
+INV504637,FA308,Sports Ankle Socks Pack,Fashion & Apparel,2,2025-11-22 12:43:00,349.0,,India,Missing CustomerID
+INV504780,FA302,Slim Fit Denim Jeans,Fashion & Apparel,2,2025-08-18 15:56:00,1599.0,,United Kingdom,Missing CustomerID
+INV504854,FA302,Slim Fit Denim Jeans,Fashion & Apparel,1,2025-12-20 21:20:00,1599.0,,India,Missing CustomerID
+INV504862,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,2,2025-06-07 15:55:00,299.0,,United Arab Emirates,Missing CustomerID
+INV504904,FA305,Polarized UV Sunglasses,Fashion & Apparel,-2,2025-06-08 09:12:00,799.0,,India,Missing CustomerID
+INV504716,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-06-10 21:44:00,599.0,,India,Missing CustomerID
+INV504640,HL206,Glass Food Storage Containers,Home & Living,-1,2025-11-13 16:13:00,1149.0,,India,Missing CustomerID
+INV504650,FA305,Polarized UV Sunglasses,Fashion & Apparel,2,2025-12-06 17:53:00,799.0,,India,Missing CustomerID
+INV504831,BS505,Sticky Note & Tab Combo,Books & Stationery,1,2025-12-24 18:50:00,199.0,,India,Missing CustomerID
+INV504783,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,5,2025-12-15 09:21:00,299.0,,United Kingdom,Missing CustomerID
+INV504740,HL202,Ceramic Coffee Mug Set,Home & Living,1,2025-06-03 16:13:00,549.0,,United Arab Emirates,Missing CustomerID
+INV504677,HL207,Non-Stick Frying Pan 26cm,Home & Living,6,2025-12-07 14:29:00,1399.0,,India,Missing CustomerID
+INV504623,HL201,Stainless Steel Insulated Flask,Home & Living,1,2025-10-20 17:18:00,699.0,,India,Missing CustomerID
+INV504760,HL208,Bamboo Desk Organizer,Home & Living,2,2025-09-30 12:24:00,649.0,,India,Missing CustomerID
+INV504782,BS504,Acrylic Desk Calendar,Books & Stationery,3,2025-01-09 16:12:00,449.0,,India,Missing CustomerID
+INV504774,FA302,Slim Fit Denim Jeans,Fashion & Apparel,5,2025-08-27 18:43:00,1599.0,,United Kingdom,Missing CustomerID
+INV504673,HL205,Memory Foam Neck Pillow,Home & Living,4,2025-08-27 21:06:00,999.0,,India,Missing CustomerID
+INV504856,HL203,Cotton Bed Sheet Queen,Home & Living,1,2025-05-12 16:34:00,1299.0,,United Arab Emirates,Missing CustomerID
+INV504879,BS503,Data Analytics Handbook,Books & Stationery,3,2025-11-18 17:35:00,799.0,,United Arab Emirates,Missing CustomerID
+INV504893,HL202,Ceramic Coffee Mug Set,Home & Living,5,2025-07-08 19:27:00,549.0,,United Kingdom,Missing CustomerID
+INV504703,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,2,2025-11-06 19:52:00,499.0,,India,Missing CustomerID
+INV504858,FA305,Polarized UV Sunglasses,Fashion & Apparel,5,2025-07-07 18:32:00,799.0,,United Kingdom,Missing CustomerID
+INV504764,HL206,Glass Food Storage Containers,Home & Living,1,2025-11-10 09:19:00,1149.0,,India,Missing CustomerID
+INV504741,EL101,Wireless Bluetooth Earbuds,Electronics,1,2025-09-05 17:33:00,1499.0,,India,Missing CustomerID
+INV504726,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,1,2025-07-29 11:53:00,499.0,,United Kingdom,Missing CustomerID
+INV504775,BS503,Data Analytics Handbook,Books & Stationery,5,2025-10-09 17:47:00,799.0,,United Kingdom,Missing CustomerID
+INV504692,FA308,Sports Ankle Socks Pack,Fashion & Apparel,3,2025-06-12 21:39:00,349.0,,United Kingdom,Missing CustomerID
+INV504852,EL102,USB-C Fast Charging Cable,Electronics,3,2025-05-27 16:43:00,349.0,,Singapore,Missing CustomerID
+INV504682,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,3,2025-07-19 17:57:00,399.0,,India,Missing CustomerID
+INV504725,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,2,2025-11-23 12:10:00,299.0,,United Kingdom,Missing CustomerID
+INV504724,FA307,Cotton Pullover Hoodie,Fashion & Apparel,6,2025-04-26 12:42:00,1449.0,,India,Missing CustomerID
+INV504790,BS505,Sticky Note & Tab Combo,Books & Stationery,3,2025-11-19 22:49:00,199.0,,United Arab Emirates,Missing CustomerID
+INV504611,EL104,Ergonomic Wireless Mouse,Electronics,3,2025-07-08 14:03:00,899.0,,India,Missing CustomerID
+INV504672,EL106,1080p Webcam HD Pro,Electronics,1,2025-10-13 21:16:00,2199.0,,United Kingdom,Missing CustomerID
+INV504766,HL203,Cotton Bed Sheet Queen,Home & Living,3,2025-02-11 09:40:00,1299.0,,India,Missing CustomerID
+INV504807,FA304,Canvas Everyday Backpack,Fashion & Apparel,6,2025-07-08 17:57:00,1349.0,,United Kingdom,Missing CustomerID
+INV504671,HL207,Non-Stick Frying Pan 26cm,Home & Living,1,2025-08-24 15:20:00,1399.0,,India,Missing CustomerID
+INV504712,EL103,Mechanical Gaming Keyboard,Electronics,2,2025-03-23 18:36:00,2899.0,,India,Missing CustomerID
+INV504717,FA304,Canvas Everyday Backpack,Fashion & Apparel,5,2025-02-05 08:57:00,1349.0,,India,Missing CustomerID
+INV504877,HL208,Bamboo Desk Organizer,Home & Living,4,2025-06-19 17:27:00,649.0,,India,Missing CustomerID
+INV504659,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,1,2025-03-19 22:44:00,299.0,,India,Missing CustomerID
+INV504668,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-01-20 08:25:00,599.0,,United Kingdom,Missing CustomerID
+INV504902,HL202,Ceramic Coffee Mug Set,Home & Living,2,2025-03-21 17:15:00,549.0,,India,Missing CustomerID
+INV504832,EL107,Portable Power Bank 20000mAh,Electronics,5,2025-06-13 22:52:00,1699.0,,United Arab Emirates,Missing CustomerID
+INV504688,FA308,Sports Ankle Socks Pack,Fashion & Apparel,3,2025-12-31 20:01:00,349.0,,India,Missing CustomerID
+INV504884,EL108,Smart LED Desk Lamp,Electronics,3,2025-02-24 08:28:00,1099.0,,United Kingdom,Missing CustomerID
+INV504865,BP405,Electric Beard Trimmer,Beauty & Personal Care,4,2025-02-08 16:10:00,1299.0,,India,Missing CustomerID
+INV504715,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,5,2025-08-23 16:33:00,349.0,,Germany,Missing CustomerID
+INV504785,HL203,Cotton Bed Sheet Queen,Home & Living,3,2025-08-17 10:31:00,1299.0,,India,Missing CustomerID
+INV504758,EL105,Laptop Aluminum Stand,Electronics,4,2025-05-16 16:10:00,1199.0,,United Arab Emirates,Missing CustomerID
+INV504903,HL204,Aroma Diffuser Essential Oil Set,Home & Living,1,2025-05-11 17:54:00,849.0,,India,Missing CustomerID
+INV504761,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-07-29 13:43:00,549.0,,Germany,Missing CustomerID
+INV504808,BS503,Data Analytics Handbook,Books & Stationery,5,2025-02-25 22:06:00,799.0,,Germany,Missing CustomerID
+INV504641,FA303,Lightweight Running Sneakers,Fashion & Apparel,5,2025-06-19 11:06:00,2499.0,,India,Missing CustomerID
+INV504799,EL108,Smart LED Desk Lamp,Electronics,1,2025-09-20 12:51:00,1099.0,,India,Missing CustomerID
+INV504781,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,3,2025-12-24 17:36:00,349.0,,India,Missing CustomerID
+INV504901,HL207,Non-Stick Frying Pan 26cm,Home & Living,3,2025-10-31 18:50:00,1399.0,,India,Missing CustomerID
+INV504841,EL103,Mechanical Gaming Keyboard,Electronics,3,2025-09-14 11:23:00,2899.0,,United Kingdom,Missing CustomerID
+INV504643,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,1,2025-06-02 17:40:00,399.0,,United Kingdom,Missing CustomerID
+INV504864,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,2,2025-07-06 17:21:00,399.0,,United Arab Emirates,Missing CustomerID
+INV504704,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,5,2025-11-22 14:08:00,499.0,,Germany,Missing CustomerID
+INV504746,FA308,Sports Ankle Socks Pack,Fashion & Apparel,6,2025-08-20 21:21:00,349.0,,India,Missing CustomerID
+INV504739,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-10-22 22:54:00,699.0,,United Kingdom,Missing CustomerID
+INV504838,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,3,2025-06-14 17:25:00,499.0,,United Kingdom,Missing CustomerID
+INV504810,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,2,2025-10-08 12:56:00,349.0,,Germany,Missing CustomerID
+INV504892,HL202,Ceramic Coffee Mug Set,Home & Living,2,2025-09-16 17:28:00,549.0,,India,Missing CustomerID
+INV504654,FA305,Polarized UV Sunglasses,Fashion & Apparel,-1,2025-03-29 09:30:00,799.0,,India,Missing CustomerID
+INV504845,HL205,Memory Foam Neck Pillow,Home & Living,3,2025-03-31 14:03:00,999.0,,India,Missing CustomerID
+INV504814,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,4,2025-09-21 10:08:00,449.0,,India,Missing CustomerID
+INV504684,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,3,2025-06-06 19:25:00,399.0,,India,Missing CustomerID
+INV504625,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,6,2025-04-17 10:37:00,399.0,,United Arab Emirates,Missing CustomerID
+INV504779,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,4,2025-12-29 16:11:00,349.0,,India,Missing CustomerID
+INV504737,EL108,Smart LED Desk Lamp,Electronics,3,2025-04-23 15:38:00,1099.0,,Germany,Missing CustomerID
+INV504811,EL105,Laptop Aluminum Stand,Electronics,1,2025-09-14 11:23:00,1199.0,,United Kingdom,Missing CustomerID
+INV504830,EL105,Laptop Aluminum Stand,Electronics,2,2025-04-01 15:24:00,1199.0,,United Kingdom,Missing CustomerID
+INV504773,HL207,Non-Stick Frying Pan 26cm,Home & Living,2,2025-03-12 13:37:00,1399.0,,United Arab Emirates,Missing CustomerID
+INV504711,FA304,Canvas Everyday Backpack,Fashion & Apparel,3,2025-11-11 20:19:00,1349.0,,United Arab Emirates,Missing CustomerID
+INV504844,FA307,Cotton Pullover Hoodie,Fashion & Apparel,3,2025-07-01 08:08:00,1449.0,,United Kingdom,Missing CustomerID
+INV504695,BS505,Sticky Note & Tab Combo,Books & Stationery,2,2025-03-12 13:37:00,199.0,,United Arab Emirates,Missing CustomerID
+INV504882,FA305,Polarized UV Sunglasses,Fashion & Apparel,3,2025-04-24 22:32:00,799.0,,India,Missing CustomerID
+INV504754,FA307,Cotton Pullover Hoodie,Fashion & Apparel,1,2025-10-16 08:59:00,1449.0,,United Arab Emirates,Missing CustomerID
+INV504895,HL207,Non-Stick Frying Pan 26cm,Home & Living,6,2025-04-25 22:39:00,1399.0,,India,Missing CustomerID
+INV504652,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,1,2025-11-12 22:03:00,399.0,,Germany,Missing CustomerID
+INV504651,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,5,2025-02-27 21:41:00,449.0,,India,Missing CustomerID
+INV504618,EL106,1080p Webcam HD Pro,Electronics,3,2025-01-13 08:37:00,2199.0,,India,Missing CustomerID
+INV504752,FA303,Lightweight Running Sneakers,Fashion & Apparel,3,2025-04-12 09:15:00,2499.0,,India,Missing CustomerID
+INV504630,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,1,2025-09-04 08:50:00,399.0,,India,Missing CustomerID
+INV504767,EL105,Laptop Aluminum Stand,Electronics,2,2025-02-14 13:27:00,1199.0,,India,Missing CustomerID
+INV504658,BS505,Sticky Note & Tab Combo,Books & Stationery,4,2025-08-13 20:25:00,199.0,,India,Missing CustomerID
+INV504866,HL202,Ceramic Coffee Mug Set,Home & Living,5,2025-06-01 19:17:00,549.0,,India,Missing CustomerID
+INV504894,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,5,2025-03-20 08:06:00,299.0,,India,Missing CustomerID
+INV504878,HL208,Bamboo Desk Organizer,Home & Living,4,2025-06-17 14:09:00,649.0,,India,Missing CustomerID
+INV504620,BS502,Fine Liner Gel Pen Set,Books & Stationery,4,2025-03-26 14:48:00,249.0,,India,Missing CustomerID
+INV504642,HL205,Memory Foam Neck Pillow,Home & Living,5,2025-02-09 16:32:00,999.0,,Germany,Missing CustomerID
+INV504683,BS503,Data Analytics Handbook,Books & Stationery,4,2025-04-29 21:55:00,799.0,,United Kingdom,Missing CustomerID
+INV504662,EL103,Mechanical Gaming Keyboard,Electronics,2,2025-04-01 20:24:00,2899.0,,United Kingdom,Missing CustomerID
+INV504803,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,3,2025-04-23 08:16:00,449.0,,Germany,Missing CustomerID
+INV504661,FA303,Lightweight Running Sneakers,Fashion & Apparel,3,2025-12-22 15:20:00,2499.0,,Singapore,Missing CustomerID
+INV504859,FA302,Slim Fit Denim Jeans,Fashion & Apparel,2,2025-05-26 16:56:00,1599.0,,Singapore,Missing CustomerID
+INV504747,FA305,Polarized UV Sunglasses,Fashion & Apparel,-2,2025-09-01 08:12:00,799.0,,India,Missing CustomerID
+INV504770,FA305,Polarized UV Sunglasses,Fashion & Apparel,6,2025-05-25 20:42:00,799.0,,India,Missing CustomerID
+INV504875,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,3,2025-01-13 17:28:00,399.0,,India,Missing CustomerID
+INV504622,HL203,Cotton Bed Sheet Queen,Home & Living,3,2025-08-03 16:58:00,1299.0,,India,Missing CustomerID
+INV504674,HL202,Ceramic Coffee Mug Set,Home & Living,2,2025-05-12 15:07:00,549.0,,India,Missing CustomerID
+INV504656,EL106,1080p Webcam HD Pro,Electronics,3,2025-02-11 20:52:00,2199.0,,India,Missing CustomerID
+INV504822,FA307,Cotton Pullover Hoodie,Fashion & Apparel,1,2025-12-19 11:31:00,1449.0,,India,Missing CustomerID
+INV504753,EL108,Smart LED Desk Lamp,Electronics,4,2025-06-18 20:29:00,1099.0,,India,Missing CustomerID
+INV504733,HL204,Aroma Diffuser Essential Oil Set,Home & Living,1,2025-07-11 14:59:00,849.0,,India,Missing CustomerID
+INV504800,HL206,Glass Food Storage Containers,Home & Living,4,2025-07-30 12:45:00,1149.0,,United Kingdom,Missing CustomerID
+INV504621,FA308,Sports Ankle Socks Pack,Fashion & Apparel,2,2025-12-29 15:19:00,349.0,,India,Missing CustomerID
+INV504762,BS506,Python & SQL Interview Guide,Books & Stationery,4,2025-10-30 15:51:00,699.0,,India,Missing CustomerID
+INV504860,EL106,1080p Webcam HD Pro,Electronics,3,2025-04-30 21:09:00,2199.0,,United Arab Emirates,Missing CustomerID
+INV504721,EL102,USB-C Fast Charging Cable,Electronics,3,2025-11-13 18:42:00,349.0,,United Arab Emirates,Missing CustomerID
+INV504619,FA307,Cotton Pullover Hoodie,Fashion & Apparel,1,2025-04-06 16:21:00,1449.0,,India,Missing CustomerID
+INV504796,HL204,Aroma Diffuser Essential Oil Set,Home & Living,3,2025-05-28 12:00:00,849.0,,India,Missing CustomerID
+INV504840,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,5,2025-08-29 13:10:00,399.0,,India,Missing CustomerID
+INV504749,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,5,2025-05-06 12:40:00,399.0,,India,Missing CustomerID
+INV504868,EL102,USB-C Fast Charging Cable,Electronics,3,2025-03-15 16:31:00,349.0,,United Kingdom,Missing CustomerID
+INV504861,BP405,Electric Beard Trimmer,Beauty & Personal Care,2,2025-11-13 21:02:00,1299.0,,Germany,Missing CustomerID
+INV504812,BS506,Python & SQL Interview Guide,Books & Stationery,5,2025-09-23 16:58:00,699.0,,Germany,Missing CustomerID
+INV504714,EL105,Laptop Aluminum Stand,Electronics,3,2025-02-05 13:08:00,1199.0,,India,Missing CustomerID
+INV504636,BS504,Acrylic Desk Calendar,Books & Stationery,3,2025-09-19 21:47:00,449.0,,India,Missing CustomerID
+INV504609,FA302,Slim Fit Denim Jeans,Fashion & Apparel,3,2025-06-28 18:14:00,1599.0,,United Kingdom,Missing CustomerID
+INV504872,HL203,Cotton Bed Sheet Queen,Home & Living,-1,2025-02-21 12:51:00,1299.0,,United Kingdom,Missing CustomerID
+INV504851,EL103,Mechanical Gaming Keyboard,Electronics,2,2025-10-27 10:26:00,2899.0,,India,Missing CustomerID
+INV504826,HL203,Cotton Bed Sheet Queen,Home & Living,5,2025-08-31 21:07:00,1299.0,,Germany,Missing CustomerID
+INV504718,HL201,Stainless Steel Insulated Flask,Home & Living,1,2025-09-16 20:55:00,699.0,,India,Missing CustomerID
+INV504869,HL206,Glass Food Storage Containers,Home & Living,1,2025-03-19 17:13:00,1149.0,,India,Missing CustomerID
+INV504665,FA304,Canvas Everyday Backpack,Fashion & Apparel,3,2025-01-02 11:06:00,1349.0,,United Arab Emirates,Missing CustomerID
+INV504631,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,1,2025-02-20 19:11:00,399.0,,Germany,Missing CustomerID
+INV504676,HL203,Cotton Bed Sheet Queen,Home & Living,3,2025-09-11 15:50:00,1299.0,,Germany,Missing CustomerID
+INV504730,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,1,2025-11-24 19:02:00,399.0,,India,Missing CustomerID
+INV504744,EL104,Ergonomic Wireless Mouse,Electronics,4,2025-11-23 21:37:00,899.0,,India,Missing CustomerID
+INV504607,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,5,2025-04-23 22:56:00,349.0,,India,Missing CustomerID
+INV504634,FA308,Sports Ankle Socks Pack,Fashion & Apparel,4,2025-07-13 13:48:00,349.0,,United Arab Emirates,Missing CustomerID
+INV504707,EL105,Laptop Aluminum Stand,Electronics,5,2025-08-21 22:13:00,1199.0,,United Arab Emirates,Missing CustomerID
+INV504649,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,3,2025-11-18 13:41:00,299.0,,Germany,Missing CustomerID
+INV504653,EL108,Smart LED Desk Lamp,Electronics,2,2025-07-11 14:59:00,1099.0,,India,Missing CustomerID
+INV504824,FA305,Polarized UV Sunglasses,Fashion & Apparel,2,2025-12-06 08:46:00,799.0,,India,Missing CustomerID
+INV504787,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,1,2025-10-20 16:05:00,599.0,,United Kingdom,Missing CustomerID
+INV504710,HL208,Bamboo Desk Organizer,Home & Living,4,2025-12-17 19:03:00,649.0,,India,Missing CustomerID
+INV504897,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,1,2025-09-12 13:49:00,349.0,,Singapore,Missing CustomerID
+INV504736,HL206,Glass Food Storage Containers,Home & Living,3,2025-09-07 14:03:00,1149.0,,United Kingdom,Missing CustomerID
+INV504756,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,3,2025-01-07 21:42:00,399.0,,United Arab Emirates,Missing CustomerID
+INV504772,HL205,Memory Foam Neck Pillow,Home & Living,4,2025-11-16 16:37:00,999.0,,Germany,Missing CustomerID
+INV504686,EL107,Portable Power Bank 20000mAh,Electronics,1,2025-06-05 15:49:00,1699.0,,United Arab Emirates,Missing CustomerID
+INV504871,EL102,USB-C Fast Charging Cable,Electronics,2,2025-09-20 12:14:00,349.0,,United Kingdom,Missing CustomerID
+INV504706,BS505,Sticky Note & Tab Combo,Books & Stationery,6,2025-02-25 19:57:00,199.0,,India,Missing CustomerID
+INV504843,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-3,2025-05-27 12:16:00,449.0,,India,Missing CustomerID
+INV504898,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,2,2025-01-20 08:25:00,399.0,,United Kingdom,Missing CustomerID
+INV504815,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,1,2025-04-14 09:53:00,399.0,,India,Missing CustomerID
+INV504679,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,2,2025-08-01 12:40:00,349.0,,India,Missing CustomerID
+INV504669,FA303,Lightweight Running Sneakers,Fashion & Apparel,5,2025-09-27 18:27:00,2499.0,,United Arab Emirates,Missing CustomerID
+INV504819,BS506,Python & SQL Interview Guide,Books & Stationery,3,2025-11-24 14:40:00,699.0,,India,Missing CustomerID
+INV504743,EL104,Ergonomic Wireless Mouse,Electronics,4,2025-11-21 19:16:00,899.0,,United Arab Emirates,Missing CustomerID
+INV504727,HL206,Glass Food Storage Containers,Home & Living,3,2025-12-15 13:54:00,1149.0,,Singapore,Missing CustomerID
+INV504804,BS502,Fine Liner Gel Pen Set,Books & Stationery,3,2025-04-01 09:31:00,249.0,,India,Missing CustomerID
+INV504793,FA303,Lightweight Running Sneakers,Fashion & Apparel,3,2025-11-24 14:06:00,2499.0,,India,Missing CustomerID
+INV504906,HL206,Glass Food Storage Containers,Home & Living,4,2025-02-25 19:01:00,1149.0,,United Kingdom,Missing CustomerID
+INV504850,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,3,2025-01-27 12:28:00,399.0,,United Arab Emirates,Missing CustomerID
+INV504784,BS502,Fine Liner Gel Pen Set,Books & Stationery,4,2025-12-03 09:48:00,249.0,,India,Missing CustomerID
+INV504833,HL201,Stainless Steel Insulated Flask,Home & Living,2,2025-07-06 08:13:00,699.0,,India,Missing CustomerID
+INV504693,FA305,Polarized UV Sunglasses,Fashion & Apparel,2,2025-04-01 18:53:00,799.0,,Germany,Missing CustomerID
+INV504896,FA305,Polarized UV Sunglasses,Fashion & Apparel,1,2025-08-06 08:13:00,799.0,,Germany,Missing CustomerID
+INV504685,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-2,2025-12-24 18:54:00,449.0,,India,Missing CustomerID
+INV504657,FA305,Polarized UV Sunglasses,Fashion & Apparel,3,2025-09-23 13:34:00,799.0,,United Kingdom,Missing CustomerID
+INV504883,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,3,2025-04-06 19:12:00,399.0,,India,Missing CustomerID
+INV504821,EL106,1080p Webcam HD Pro,Electronics,-2,2025-05-11 21:09:00,2199.0,,United Arab Emirates,Missing CustomerID
+INV504817,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,3,2025-10-25 11:34:00,299.0,,India,Missing CustomerID
+INV504828,HL206,Glass Food Storage Containers,Home & Living,2,2025-11-28 10:09:00,1149.0,,India,Missing CustomerID
+INV504613,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,2,2025-05-15 21:08:00,399.0,,United Kingdom,Missing CustomerID
+INV504839,BS502,Fine Liner Gel Pen Set,Books & Stationery,5,2025-06-10 17:23:00,249.0,,India,Missing CustomerID
+INV504645,FA308,Sports Ankle Socks Pack,Fashion & Apparel,3,2025-10-20 18:48:00,349.0,,India,Missing CustomerID
+INV504678,EL101,Wireless Bluetooth Earbuds,Electronics,2,2025-12-17 15:17:00,1499.0,,United Kingdom,Missing CustomerID
+INV504629,EL101,Wireless Bluetooth Earbuds,Electronics,4,2025-11-19 21:45:00,1499.0,,Singapore,Missing CustomerID
+INV504610,HL204,Aroma Diffuser Essential Oil Set,Home & Living,6,2025-07-06 14:00:00,849.0,,India,Missing CustomerID
+INV504687,EL108,Smart LED Desk Lamp,Electronics,1,2025-08-06 08:13:00,1099.0,,Germany,Missing CustomerID
+INV504694,EL108,Smart LED Desk Lamp,Electronics,4,2025-10-02 10:43:00,1099.0,,United Arab Emirates,Missing CustomerID
+INV504806,EL102,USB-C Fast Charging Cable,Electronics,3,2025-10-08 19:40:00,349.0,,United Kingdom,Missing CustomerID
+INV504732,EL107,Portable Power Bank 20000mAh,Electronics,5,2025-04-28 21:09:00,1699.0,,India,Missing CustomerID
+INV504786,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,5,2025-09-25 17:28:00,399.0,,India,Missing CustomerID
+INV504794,EL106,1080p Webcam HD Pro,Electronics,4,2025-10-22 18:33:00,2199.0,,India,Missing CustomerID
+INV504797,BS506,Python & SQL Interview Guide,Books & Stationery,3,2025-03-02 21:06:00,699.0,,Germany,Missing CustomerID
+INV504820,FA304,Canvas Everyday Backpack,Fashion & Apparel,3,2025-09-20 12:14:00,1349.0,,United Kingdom,Missing CustomerID
+INV504608,FA308,Sports Ankle Socks Pack,Fashion & Apparel,2,2025-04-09 09:55:00,349.0,,Singapore,Missing CustomerID
+INV504614,EL105,Laptop Aluminum Stand,Electronics,2,2025-12-30 18:28:00,1199.0,,Singapore,Missing CustomerID
+INV504698,HL203,Cotton Bed Sheet Queen,Home & Living,5,2025-08-17 18:50:00,1299.0,,India,Missing CustomerID
+INV504738,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,5,2025-02-04 19:04:00,499.0,,India,Missing CustomerID
+INV504632,BP405,Electric Beard Trimmer,Beauty & Personal Care,3,2025-07-30 17:37:00,1299.0,,Singapore,Missing CustomerID
+INV504705,BS505,Sticky Note & Tab Combo,Books & Stationery,4,2025-11-02 21:57:00,199.0,,United Arab Emirates,Missing CustomerID
+INV504809,EL103,Mechanical Gaming Keyboard,Electronics,2,2025-09-05 17:21:00,2899.0,,India,Missing CustomerID
+INV504612,FA307,Cotton Pullover Hoodie,Fashion & Apparel,3,2025-10-02 17:40:00,1449.0,,India,Missing CustomerID
+INV504660,HL207,Non-Stick Frying Pan 26cm,Home & Living,4,2025-05-05 12:52:00,1399.0,,United Kingdom,Missing CustomerID
+INV504880,HL206,Glass Food Storage Containers,Home & Living,5,2025-03-27 13:25:00,1149.0,,India,Missing CustomerID
+INV504835,EL101,Wireless Bluetooth Earbuds,Electronics,5,2025-10-24 14:32:00,1499.0,,United Arab Emirates,Missing CustomerID
+INV504900,HL203,Cotton Bed Sheet Queen,Home & Living,5,2025-05-15 21:23:00,1299.0,,United Arab Emirates,Missing CustomerID
+INV504905,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,2,2025-05-16 18:34:00,599.0,,Singapore,Missing CustomerID
+INV504891,HL203,Cotton Bed Sheet Queen,Home & Living,1,2025-03-11 09:36:00,1299.0,,India,Missing CustomerID
+INV504837,EL101,Wireless Bluetooth Earbuds,Electronics,1,2025-12-25 13:16:00,1499.0,,India,Missing CustomerID
+INV504757,HL202,Ceramic Coffee Mug Set,Home & Living,1,2025-03-05 15:25:00,549.0,,India,Missing CustomerID
+INV504696,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,5,2025-06-02 08:55:00,399.0,,India,Missing CustomerID
+INV504857,EL102,USB-C Fast Charging Cable,Electronics,2,2025-03-21 12:19:00,349.0,,India,Missing CustomerID
+INV504759,EL101,Wireless Bluetooth Earbuds,Electronics,2,2025-11-05 12:25:00,1499.0,,India,Missing CustomerID
+INV504886,HL202,Ceramic Coffee Mug Set,Home & Living,1,2025-02-19 18:07:00,549.0,,United Arab Emirates,Missing CustomerID
+INV504939,BS503,Data Analytics Handbook,Books & Stationery,4,2025-05-04 17:16:00,799.0,00000,India,Invalid CustomerID format
+INV504927,FA305,Polarized UV Sunglasses,Fashion & Apparel,1,2025-07-04 15:00:00,799.0,INVALID,India,Invalid CustomerID format
+INV504925,HL201,Stainless Steel Insulated Flask,Home & Living,2,2025-11-16 18:35:00,699.0,-99,India,Invalid CustomerID format
+INV504907,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-12-25 21:18:00,599.0,INVALID,India,Invalid CustomerID format
+INV504929,FA308,Sports Ankle Socks Pack,Fashion & Apparel,3,2025-02-08 10:58:00,349.0,00000,Singapore,Invalid CustomerID format
+INV504914,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,2,2025-11-14 17:45:00,399.0,00000,India,Invalid CustomerID format
+INV504910,FA302,Slim Fit Denim Jeans,Fashion & Apparel,1,2025-10-24 12:24:00,1599.0,-99,India,Invalid CustomerID format
+INV504932,EL102,USB-C Fast Charging Cable,Electronics,2,2025-01-15 22:42:00,349.0,INVALID,India,Invalid CustomerID format
+INV504936,FA307,Cotton Pullover Hoodie,Fashion & Apparel,1,2025-11-20 08:49:00,1449.0,UNKNOWN,India,Invalid CustomerID format
+INV504938,FA302,Slim Fit Denim Jeans,Fashion & Apparel,6,2025-07-09 13:20:00,1599.0,CUST-ERR,Germany,Invalid CustomerID format
+INV504933,FA303,Lightweight Running Sneakers,Fashion & Apparel,2,2025-12-28 15:59:00,2499.0,CUST-ERR,India,Invalid CustomerID format
+INV504908,FA306,Leather Minimalist Wallet,Fashion & Apparel,2,2025-03-17 11:51:00,899.0,CUST-ERR,India,Invalid CustomerID format
+INV504918,EL102,USB-C Fast Charging Cable,Electronics,4,2025-10-15 14:58:00,349.0,CUST-ERR,United Kingdom,Invalid CustomerID format
+INV504926,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,5,2025-11-14 19:02:00,499.0,UNKNOWN,United Arab Emirates,Invalid CustomerID format
+INV504915,EL105,Laptop Aluminum Stand,Electronics,4,2025-01-17 12:21:00,1199.0,-99,United Kingdom,Invalid CustomerID format
+INV504924,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,1,2025-10-28 21:17:00,599.0,00000,United Arab Emirates,Invalid CustomerID format
+INV504930,EL102,USB-C Fast Charging Cable,Electronics,6,2025-10-04 16:05:00,349.0,-99,United Arab Emirates,Invalid CustomerID format
+INV504916,BS503,Data Analytics Handbook,Books & Stationery,1,2025-08-12 16:40:00,799.0,UNKNOWN,India,Invalid CustomerID format
+INV504920,BS502,Fine Liner Gel Pen Set,Books & Stationery,3,2025-01-02 11:45:00,249.0,-99,India,Invalid CustomerID format
+INV504913,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,1,2025-06-11 08:31:00,599.0,CUST-ERR,United Kingdom,Invalid CustomerID format
+INV504941,FA304,Canvas Everyday Backpack,Fashion & Apparel,4,2025-11-22 11:02:00,1349.0,UNKNOWN,India,Invalid CustomerID format
+INV504909,HL205,Memory Foam Neck Pillow,Home & Living,5,2025-11-28 21:19:00,999.0,00000,India,Invalid CustomerID format
+INV504928,BS502,Fine Liner Gel Pen Set,Books & Stationery,3,2025-07-17 21:56:00,249.0,CUST-ERR,India,Invalid CustomerID format
+INV504935,HL206,Glass Food Storage Containers,Home & Living,2,2025-03-10 11:38:00,1149.0,-99,Germany,Invalid CustomerID format
+INV504934,BS503,Data Analytics Handbook,Books & Stationery,1,2025-10-08 20:51:00,799.0,00000,United Kingdom,Invalid CustomerID format
+INV504917,FA307,Cotton Pullover Hoodie,Fashion & Apparel,1,2025-12-21 17:39:00,1449.0,INVALID,United Kingdom,Invalid CustomerID format
+INV504940,BS504,Acrylic Desk Calendar,Books & Stationery,5,2025-05-28 14:39:00,449.0,-99,United Kingdom,Invalid CustomerID format
+INV504919,FA306,Leather Minimalist Wallet,Fashion & Apparel,2,2025-03-12 11:10:00,899.0,00000,India,Invalid CustomerID format
+INV504937,BS504,Acrylic Desk Calendar,Books & Stationery,1,2025-09-03 08:36:00,449.0,INVALID,Singapore,Invalid CustomerID format
+INV504931,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,1,2025-07-07 18:59:00,499.0,UNKNOWN,India,Invalid CustomerID format
+INV504921,EL104,Ergonomic Wireless Mouse,Electronics,5,2025-12-08 11:21:00,899.0,UNKNOWN,United Kingdom,Invalid CustomerID format
+INV504911,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,1,2025-11-21 09:29:00,449.0,UNKNOWN,India,Invalid CustomerID format
+INV504922,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-12-15 20:37:00,1449.0,INVALID,India,Invalid CustomerID format
+INV504923,FA307,Cotton Pullover Hoodie,Fashion & Apparel,2,2025-12-18 19:47:00,1449.0,CUST-ERR,United Kingdom,Invalid CustomerID format
+INV504912,HL201,Stainless Steel Insulated Flask,Home & Living,3,2025-10-21 08:37:00,699.0,INVALID,India,Invalid CustomerID format
+INV504952,BS503,Data Analytics Handbook,Books & Stationery,1,,799.0,10489,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504949,EL101,Wireless Bluetooth Earbuds,Electronics,2,2099-01-01 00:00:00,1499.0,10015,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504963,HL204,Aroma Diffuser Essential Oil Set,Home & Living,5,,849.0,10019,India,Invalid or out-of-window InvoiceDate
+INV504955,HL202,Ceramic Coffee Mug Set,Home & Living,2,,549.0,11011,India,Invalid or out-of-window InvoiceDate
+INV504943,HL207,Non-Stick Frying Pan 26cm,Home & Living,4,,1399.0,10219,India,Invalid or out-of-window InvoiceDate
+INV504980,FA306,Leather Minimalist Wallet,Fashion & Apparel,2,,899.0,10134,India,Invalid or out-of-window InvoiceDate
+INV504964,EL107,Portable Power Bank 20000mAh,Electronics,1,,1699.0,10334,Germany,Invalid or out-of-window InvoiceDate
+INV504976,BP405,Electric Beard Trimmer,Beauty & Personal Care,6,,1299.0,10130,India,Invalid or out-of-window InvoiceDate
+INV504944,FA305,Polarized UV Sunglasses,Fashion & Apparel,6,,799.0,10134,India,Invalid or out-of-window InvoiceDate
+INV504971,FA308,Sports Ankle Socks Pack,Fashion & Apparel,6,,349.0,10067,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504977,FA305,Polarized UV Sunglasses,Fashion & Apparel,1,2099-01-01 00:00:00,799.0,10209,India,Invalid or out-of-window InvoiceDate
+INV504950,HL204,Aroma Diffuser Essential Oil Set,Home & Living,1,,849.0,10491,India,Invalid or out-of-window InvoiceDate
+INV504962,EL106,1080p Webcam HD Pro,Electronics,3,,2199.0,10341,United Arab Emirates,Invalid or out-of-window InvoiceDate
+INV504961,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,3,2099-01-01 00:00:00,399.0,10159,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504951,EL102,USB-C Fast Charging Cable,Electronics,-3,,349.0,10064,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504974,BS504,Acrylic Desk Calendar,Books & Stationery,5,,449.0,10358,Germany,Invalid or out-of-window InvoiceDate
+INV504968,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,2,,449.0,10252,India,Invalid or out-of-window InvoiceDate
+INV504978,HL204,Aroma Diffuser Essential Oil Set,Home & Living,3,,849.0,10086,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504972,HL201,Stainless Steel Insulated Flask,Home & Living,6,,699.0,10069,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504958,EL104,Ergonomic Wireless Mouse,Electronics,6,,899.0,10108,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504973,EL103,Mechanical Gaming Keyboard,Electronics,5,2099-01-01 00:00:00,2899.0,10149,Singapore,Invalid or out-of-window InvoiceDate
+INV504979,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,4,,399.0,10251,India,Invalid or out-of-window InvoiceDate
+INV504959,EL103,Mechanical Gaming Keyboard,Electronics,2,,2899.0,10086,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504960,BP405,Electric Beard Trimmer,Beauty & Personal Care,4,,1299.0,10072,India,Invalid or out-of-window InvoiceDate
+INV504967,EL108,Smart LED Desk Lamp,Electronics,3,,1099.0,10596,India,Invalid or out-of-window InvoiceDate
+INV504981,FA303,Lightweight Running Sneakers,Fashion & Apparel,2,2099-01-01 00:00:00,2499.0,10322,India,Invalid or out-of-window InvoiceDate
+INV504956,FA305,Polarized UV Sunglasses,Fashion & Apparel,-3,,799.0,10164,India,Invalid or out-of-window InvoiceDate
+INV504966,EL102,USB-C Fast Charging Cable,Electronics,2,,349.0,10029,India,Invalid or out-of-window InvoiceDate
+INV504954,EL104,Ergonomic Wireless Mouse,Electronics,3,,899.0,10361,Germany,Invalid or out-of-window InvoiceDate
+INV504970,HL203,Cotton Bed Sheet Queen,Home & Living,1,,1299.0,10528,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504942,FA303,Lightweight Running Sneakers,Fashion & Apparel,2,,2499.0,10343,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504957,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,5,2099-01-01 00:00:00,449.0,10018,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504945,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,6,2099-01-01 00:00:00,449.0,10150,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504975,EL105,Laptop Aluminum Stand,Electronics,2,,1199.0,10009,India,Invalid or out-of-window InvoiceDate
+INV504953,FA307,Cotton Pullover Hoodie,Fashion & Apparel,3,2099-01-01 00:00:00,1449.0,10357,United Kingdom,Invalid or out-of-window InvoiceDate
+INV504969,FA304,Canvas Everyday Backpack,Fashion & Apparel,2,2099-01-01 00:00:00,1349.0,10073,India,Invalid or out-of-window InvoiceDate
+INV504965,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,1,2099-01-01 00:00:00,449.0,10207,Germany,Invalid or out-of-window InvoiceDate
+INV504948,HL207,Non-Stick Frying Pan 26cm,Home & Living,3,,1399.0,10092,India,Invalid or out-of-window InvoiceDate
+INV504946,EL105,Laptop Aluminum Stand,Electronics,4,,1199.0,10092,India,Invalid or out-of-window InvoiceDate
+INV504947,FA306,Leather Minimalist Wallet,Fashion & Apparel,2,,899.0,10888,India,Invalid or out-of-window InvoiceDate
+INV504991,HL203,Cotton Bed Sheet Queen,Home & Living,2,2025-11-21 17:25:00,-150.0,10174,India,Zero or negative UnitPrice
+INV505033,BP405,Electric Beard Trimmer,Beauty & Personal Care,3,2025-11-21 21:47:00,-150.0,10398,India,Zero or negative UnitPrice
+INV505014,HL204,Aroma Diffuser Essential Oil Set,Home & Living,6,2025-07-19 10:30:00,0.0,10152,United Arab Emirates,Zero or negative UnitPrice
+INV504985,EL104,Ergonomic Wireless Mouse,Electronics,6,2025-12-03 13:47:00,-150.0,10131,India,Zero or negative UnitPrice
+INV505015,HL203,Cotton Bed Sheet Queen,Home & Living,1,2025-11-12 14:35:00,-150.0,10338,India,Zero or negative UnitPrice
+INV505022,HL206,Glass Food Storage Containers,Home & Living,4,2025-08-26 22:46:00,0.0,10116,United Kingdom,Zero or negative UnitPrice
+INV505036,HL207,Non-Stick Frying Pan 26cm,Home & Living,6,2025-11-16 15:23:00,0.0,10088,United Kingdom,Zero or negative UnitPrice
+INV505024,EL105,Laptop Aluminum Stand,Electronics,-1,2025-10-31 15:02:00,0.0,10653,India,Zero or negative UnitPrice
+INV505018,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,6,2025-10-03 12:03:00,0.0,10010,India,Zero or negative UnitPrice
+INV505011,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,3,2025-06-27 10:16:00,-150.0,10063,Singapore,Zero or negative UnitPrice
+INV505034,HL203,Cotton Bed Sheet Queen,Home & Living,4,2025-12-14 17:38:00,0.0,10445,Singapore,Zero or negative UnitPrice
+INV504984,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,1,2025-11-09 11:02:00,0.0,10859,India,Zero or negative UnitPrice
+INV505020,HL204,Aroma Diffuser Essential Oil Set,Home & Living,2,2025-03-29 22:58:00,0.0,10240,India,Zero or negative UnitPrice
+INV505035,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,5,2025-06-16 19:42:00,-150.0,10095,Germany,Zero or negative UnitPrice
+INV505007,HL202,Ceramic Coffee Mug Set,Home & Living,3,2025-03-19 13:38:00,-150.0,10439,United Kingdom,Zero or negative UnitPrice
+INV505019,BS506,Python & SQL Interview Guide,Books & Stationery,5,2025-04-08 15:19:00,-150.0,10247,India,Zero or negative UnitPrice
+INV504996,FA307,Cotton Pullover Hoodie,Fashion & Apparel,4,2025-06-22 08:23:00,0.0,10112,Singapore,Zero or negative UnitPrice
+INV504983,BS502,Fine Liner Gel Pen Set,Books & Stationery,3,2025-08-23 22:26:00,-150.0,10147,United Kingdom,Zero or negative UnitPrice
+INV505013,HL207,Non-Stick Frying Pan 26cm,Home & Living,3,2025-03-28 19:34:00,-150.0,11180,India,Zero or negative UnitPrice
+INV504999,FA308,Sports Ankle Socks Pack,Fashion & Apparel,2,2025-11-28 19:28:00,-150.0,10161,United Kingdom,Zero or negative UnitPrice
+INV505010,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,5,2025-11-22 15:54:00,0.0,10191,India,Zero or negative UnitPrice
+INV505031,FA304,Canvas Everyday Backpack,Fashion & Apparel,5,2025-03-20 20:40:00,-150.0,10144,United Arab Emirates,Zero or negative UnitPrice
+INV505017,FA307,Cotton Pullover Hoodie,Fashion & Apparel,1,2025-11-09 20:12:00,-150.0,10353,India,Zero or negative UnitPrice
+INV504995,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,2,2025-05-15 08:16:00,-150.0,10277,India,Zero or negative UnitPrice
+INV504987,EL106,1080p Webcam HD Pro,Electronics,1,2025-02-14 11:47:00,-150.0,10410,Singapore,Zero or negative UnitPrice
+INV505003,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-3,2025-04-06 09:24:00,-150.0,10343,United Kingdom,Zero or negative UnitPrice
+INV505008,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,3,2025-01-12 14:10:00,0.0,11002,India,Zero or negative UnitPrice
+INV505005,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,3,2025-06-19 19:48:00,-150.0,10149,Singapore,Zero or negative UnitPrice
+INV504990,EL108,Smart LED Desk Lamp,Electronics,2,2025-04-27 15:47:00,0.0,10193,India,Zero or negative UnitPrice
+INV504997,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,4,2025-12-27 13:52:00,-150.0,10040,India,Zero or negative UnitPrice
+INV505000,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,1,2025-11-26 14:52:00,0.0,10702,United Kingdom,Zero or negative UnitPrice
+INV505030,BS506,Python & SQL Interview Guide,Books & Stationery,5,2025-09-06 09:29:00,0.0,10205,India,Zero or negative UnitPrice
+INV504988,EL107,Portable Power Bank 20000mAh,Electronics,5,2025-08-18 14:26:00,0.0,10088,United Kingdom,Zero or negative UnitPrice
+INV505021,EL103,Mechanical Gaming Keyboard,Electronics,3,2025-06-12 08:00:00,-150.0,11144,United Arab Emirates,Zero or negative UnitPrice
+INV505004,EL104,Ergonomic Wireless Mouse,Electronics,5,2025-10-05 15:05:00,0.0,10115,United Arab Emirates,Zero or negative UnitPrice
+INV505027,HL207,Non-Stick Frying Pan 26cm,Home & Living,2,2025-06-22 08:23:00,-150.0,10112,Singapore,Zero or negative UnitPrice
+INV505028,EL108,Smart LED Desk Lamp,Electronics,2,2025-07-26 10:59:00,0.0,10023,India,Zero or negative UnitPrice
+INV505029,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,3,2025-12-29 11:50:00,-150.0,10250,India,Zero or negative UnitPrice
+INV505026,EL102,USB-C Fast Charging Cable,Electronics,3,2025-02-23 14:19:00,0.0,10921,India,Zero or negative UnitPrice
+INV505009,BS504,Acrylic Desk Calendar,Books & Stationery,3,2025-04-28 09:50:00,-150.0,10118,India,Zero or negative UnitPrice
+INV505001,EL101,Wireless Bluetooth Earbuds,Electronics,1,2025-03-14 08:25:00,-150.0,10422,India,Zero or negative UnitPrice
+INV504986,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,3,2025-01-05 17:22:00,0.0,10911,Singapore,Zero or negative UnitPrice
+INV504989,HL203,Cotton Bed Sheet Queen,Home & Living,2,2025-10-02 11:05:00,-150.0,10452,India,Zero or negative UnitPrice
+INV505032,BS503,Data Analytics Handbook,Books & Stationery,3,2025-02-12 14:50:00,0.0,10163,India,Zero or negative UnitPrice
+INV504993,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,1,2025-01-29 15:31:00,-150.0,11123,India,Zero or negative UnitPrice
+INV505023,BS502,Fine Liner Gel Pen Set,Books & Stationery,2,2025-12-20 13:24:00,-150.0,10399,India,Zero or negative UnitPrice
+INV505016,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,2,2025-04-17 08:34:00,0.0,10072,India,Zero or negative UnitPrice
+INV505012,FA302,Slim Fit Denim Jeans,Fashion & Apparel,3,2025-01-17 15:25:00,0.0,10901,United Arab Emirates,Zero or negative UnitPrice
+INV504992,BS504,Acrylic Desk Calendar,Books & Stationery,3,2025-10-16 22:33:00,0.0,10613,India,Zero or negative UnitPrice
+INV505006,HL207,Non-Stick Frying Pan 26cm,Home & Living,1,2025-07-12 22:56:00,0.0,10420,United Arab Emirates,Zero or negative UnitPrice
+INV505025,HL203,Cotton Bed Sheet Queen,Home & Living,2,2025-11-01 18:48:00,-150.0,10591,Singapore,Zero or negative UnitPrice
+INV504982,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,5,2025-11-18 11:08:00,0.0,10095,Germany,Zero or negative UnitPrice
+INV505002,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,2,2025-12-31 09:44:00,0.0,10642,United Arab Emirates,Zero or negative UnitPrice
+INV504994,HL205,Memory Foam Neck Pillow,Home & Living,6,2025-05-09 20:39:00,0.0,10152,United Arab Emirates,Zero or negative UnitPrice
+INV504998,HL207,Non-Stick Frying Pan 26cm,Home & Living,1,2025-10-21 20:28:00,0.0,10305,India,Zero or negative UnitPrice
+INV505062,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-2,2025-03-04 17:54:00,499.0,11086,United Kingdom,Invalid Quantity for invoice type
+INV505055,HL208,Bamboo Desk Organizer,Home & Living,0,2025-12-20 16:15:00,649.0,10029,India,Invalid Quantity for invoice type
+INV505042,FA304,Canvas Everyday Backpack,Fashion & Apparel,-2,2025-12-08 14:59:00,1349.0,10445,Singapore,Invalid Quantity for invoice type
+INV505051,HL204,Aroma Diffuser Essential Oil Set,Home & Living,0,2025-10-07 12:55:00,849.0,10554,India,Invalid Quantity for invoice type
+INV505052,HL207,Non-Stick Frying Pan 26cm,Home & Living,-2,2025-12-21 13:00:00,1399.0,10111,India,Invalid Quantity for invoice type
+INV505066,EL108,Smart LED Desk Lamp,Electronics,-2,2025-05-28 12:34:00,1099.0,10085,India,Invalid Quantity for invoice type
+INV505063,EL103,Mechanical Gaming Keyboard,Electronics,0,2025-12-28 14:57:00,2899.0,10691,United Kingdom,Invalid Quantity for invoice type
+INV505040,BS504,Acrylic Desk Calendar,Books & Stationery,-2,2025-11-15 15:10:00,449.0,10180,Singapore,Invalid Quantity for invoice type
+INV505065,FA304,Canvas Everyday Backpack,Fashion & Apparel,0,2025-06-28 22:00:00,1349.0,10418,India,Invalid Quantity for invoice type
+INV505038,BS504,Acrylic Desk Calendar,Books & Stationery,-2,2025-12-07 12:48:00,449.0,10403,United Kingdom,Invalid Quantity for invoice type
+INV505047,BS506,Python & SQL Interview Guide,Books & Stationery,0,2025-12-10 15:08:00,699.0,10139,India,Invalid Quantity for invoice type
+INV505043,HL205,Memory Foam Neck Pillow,Home & Living,0,2025-06-01 19:01:00,999.0,10375,India,Invalid Quantity for invoice type
+INV505053,EL103,Mechanical Gaming Keyboard,Electronics,0,2025-04-04 21:39:00,2899.0,11132,India,Invalid Quantity for invoice type
+INV505058,BS503,Data Analytics Handbook,Books & Stationery,-2,2025-03-15 10:22:00,799.0,10251,India,Invalid Quantity for invoice type
+INV505039,EL106,1080p Webcam HD Pro,Electronics,0,2025-12-20 13:24:00,2199.0,10399,India,Invalid Quantity for invoice type
+INV505048,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-2,2025-08-18 14:04:00,849.0,10566,India,Invalid Quantity for invoice type
+INV505054,FA308,Sports Ankle Socks Pack,Fashion & Apparel,-2,2025-03-08 16:49:00,349.0,11062,India,Invalid Quantity for invoice type
+INV505056,EL105,Laptop Aluminum Stand,Electronics,-2,2025-04-23 09:53:00,1199.0,10112,Singapore,Invalid Quantity for invoice type
+INV505041,FA307,Cotton Pullover Hoodie,Fashion & Apparel,0,2025-01-18 22:08:00,1449.0,10334,Germany,Invalid Quantity for invoice type
+INV505046,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-2,2025-09-12 11:42:00,1449.0,10580,Germany,Invalid Quantity for invoice type
+INV505049,BS503,Data Analytics Handbook,Books & Stationery,0,2025-10-07 13:24:00,799.0,10390,Singapore,Invalid Quantity for invoice type
+INV505044,BS506,Python & SQL Interview Guide,Books & Stationery,-2,2025-05-11 22:59:00,699.0,10406,United Kingdom,Invalid Quantity for invoice type
+INV505059,EL102,USB-C Fast Charging Cable,Electronics,0,2025-05-22 10:18:00,349.0,10016,Singapore,Invalid Quantity for invoice type
+INV505045,HL205,Memory Foam Neck Pillow,Home & Living,0,2025-10-14 13:59:00,999.0,10693,United Arab Emirates,Invalid Quantity for invoice type
+INV505064,FA306,Leather Minimalist Wallet,Fashion & Apparel,-2,2025-05-28 08:59:00,899.0,10199,India,Invalid Quantity for invoice type
+INV505050,BS505,Sticky Note & Tab Combo,Books & Stationery,-2,2025-09-01 18:31:00,199.0,10219,India,Invalid Quantity for invoice type
+INV505037,HL207,Non-Stick Frying Pan 26cm,Home & Living,0,2025-12-15 08:12:00,1399.0,10016,Singapore,Invalid Quantity for invoice type
+INV505061,EL105,Laptop Aluminum Stand,Electronics,0,2025-01-03 19:49:00,1199.0,11045,India,Invalid Quantity for invoice type
+INV505060,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,-2,2025-01-20 13:27:00,599.0,10292,Germany,Invalid Quantity for invoice type
+INV505057,HL202,Ceramic Coffee Mug Set,Home & Living,0,2025-06-06 09:31:00,549.0,10190,United Kingdom,Invalid Quantity for invoice type

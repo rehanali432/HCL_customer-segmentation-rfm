@@ -1,0 +1,10 @@
+issue,rule_applied,rows_affected,disposition
+Exact duplicate transaction rows,Drop exact duplicate rows (keep='first') and archive copies to excluded_records.csv.,180,Segregated to excluded_records.csv
+Inconsistent whitespace and letter casing,"Trim whitespace, collapse internal spaces, standardize Category/Country/Description casing and map 'U.K.' to 'United Kingdom'.",450,Standardized in-place
+Missing product Description,Impute blank Description values using the canonical StockCode product name lookup.,65,Backfilled in-place
+Missing CustomerID (guest checkouts),Isolate rows without CustomerID because customer-level RFM cannot be attributed anonymously.,300,Segregated to excluded_records.csv
+Malformed or invalid CustomerID,Isolate rows whose CustomerID fails 5-digit positive identifier pattern ^[1-9][0-9]{4}$.,35,Segregated to excluded_records.csv
+Invalid or out-of-window InvoiceDate,Isolate unparseable dates or dates outside the 2025-01-01 to 2025-12-31 analysis window.,40,Segregated to excluded_records.csv
+Zero or negative UnitPrice,"Isolate rows with missing, zero, or negative UnitPrice (UnitPrice <= 0).",55,Segregated to excluded_records.csv
+Corrupted Quantity inconsistent with invoice type,Isolate non-refund invoices with Quantity <= 0 or 'C'-refund invoices with Quantity >= 0.,30,Segregated to excluded_records.csv
+Legitimate refund/cancellation invoices ('C' prefix),Retain valid 'C' refunds (IsRefund=1) in clean_transactions.csv to net Monetary spend without inflating Frequency; also export to refunds.csv.,373,Retained with IsRefund=1

@@ -1,0 +1,374 @@
+InvoiceNo,StockCode,Description,Category,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,IsRefund,LineTotal
+C900170,BS502,Fine Liner Gel Pen Set,Books & Stationery,-2,2025-01-13 11:45:00,249.0,10950,India,1,-498.0
+C900020,HL201,Stainless Steel Insulated Flask,Home & Living,-1,2025-01-15 09:43:00,699.0,11039,Singapore,1,-699.0
+C900150,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,-1,2025-01-17 08:37:00,599.0,11143,India,1,-599.0
+C900052,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-1,2025-01-17 08:42:00,449.0,10996,United Kingdom,1,-449.0
+C900347,EL106,1080p Webcam HD Pro,Electronics,-2,2025-01-20 12:06:00,2199.0,10410,Singapore,1,-4398.0
+C900326,HL207,Non-Stick Frying Pan 26cm,Home & Living,-2,2025-01-21 20:11:00,1399.0,10289,United Kingdom,1,-2798.0
+C900070,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-01-23 09:11:00,399.0,11082,India,1,-399.0
+C900323,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-01-29 12:45:00,299.0,10396,India,1,-299.0
+C900222,EL105,Laptop Aluminum Stand,Electronics,-2,2025-02-02 08:00:00,1199.0,10286,India,1,-2398.0
+C900307,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-02-04 11:41:00,699.0,10213,Singapore,1,-699.0
+C900164,HL202,Ceramic Coffee Mug Set,Home & Living,-2,2025-02-06 08:55:00,549.0,11074,India,1,-1098.0
+C900250,FA304,Canvas Everyday Backpack,Fashion & Apparel,-2,2025-02-11 12:53:00,1349.0,10167,India,1,-2698.0
+C900285,BS502,Fine Liner Gel Pen Set,Books & Stationery,-2,2025-02-11 20:13:00,249.0,10137,Singapore,1,-498.0
+C900205,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-2,2025-02-12 12:58:00,349.0,10303,Singapore,1,-698.0
+C900071,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-1,2025-02-13 13:27:00,849.0,10084,Germany,1,-849.0
+C900008,HL201,Stainless Steel Insulated Flask,Home & Living,-4,2025-02-14 13:11:00,699.0,10095,Germany,1,-2796.0
+C900025,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-02-15 12:19:00,199.0,10356,India,1,-199.0
+C900290,HL207,Non-Stick Frying Pan 26cm,Home & Living,-3,2025-02-15 14:07:00,1399.0,10165,United Kingdom,1,-4197.0
+C900048,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-02-15 18:27:00,499.0,10243,United Kingdom,1,-499.0
+C900035,FA308,Sports Ankle Socks Pack,Fashion & Apparel,-2,2025-02-16 10:58:00,349.0,10149,Singapore,1,-698.0
+C900155,FA305,Polarized UV Sunglasses,Fashion & Apparel,-4,2025-02-16 21:10:00,799.0,10130,India,1,-3196.0
+C900238,EL106,1080p Webcam HD Pro,Electronics,-1,2025-02-17 11:47:00,2199.0,10410,Singapore,1,-2199.0
+C900056,EL106,1080p Webcam HD Pro,Electronics,-2,2025-02-17 20:52:00,2199.0,11047,India,1,-4398.0
+C900351,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-02-19 08:42:00,349.0,10151,United Arab Emirates,1,-349.0
+C900248,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-3,2025-02-19 12:00:00,1599.0,10080,United Arab Emirates,1,-4797.0
+C900031,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,-4,2025-02-19 14:52:00,399.0,10152,United Arab Emirates,1,-1596.0
+C900211,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,-1,2025-02-19 20:53:00,599.0,11106,India,1,-599.0
+C900365,BS505,Sticky Note & Tab Combo,Books & Stationery,-2,2025-02-20 10:01:00,199.0,10083,India,1,-398.0
+C900315,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-02-20 10:37:00,499.0,10868,India,1,-499.0
+C900047,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-02-20 18:48:00,1499.0,10065,United Arab Emirates,1,-1499.0
+C900173,EL102,USB-C Fast Charging Cable,Electronics,-3,2025-02-20 22:42:00,349.0,10165,United Kingdom,1,-1047.0
+C900113,HL203,Cotton Bed Sheet Queen,Home & Living,-1,2025-02-21 12:51:00,1299.0,10013,United Kingdom,1,-1299.0
+C900350,EL105,Laptop Aluminum Stand,Electronics,-1,2025-02-21 13:27:00,1199.0,10019,India,1,-1199.0
+C900235,EL105,Laptop Aluminum Stand,Electronics,-1,2025-02-23 22:04:00,1199.0,10059,India,1,-1199.0
+C900157,HL208,Bamboo Desk Organizer,Home & Living,-3,2025-02-24 14:03:00,649.0,10175,United Kingdom,1,-1947.0
+C900045,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-4,2025-02-25 12:48:00,349.0,10153,India,1,-1396.0
+C900219,BP405,Electric Beard Trimmer,Beauty & Personal Care,-1,2025-02-26 17:52:00,1299.0,10119,India,1,-1299.0
+C900242,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-02-27 22:46:00,499.0,10993,India,1,-499.0
+C900337,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,-2,2025-02-28 22:40:00,599.0,10261,United Arab Emirates,1,-1198.0
+C900125,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-03-01 08:42:00,549.0,10173,India,1,-549.0
+C900194,BS502,Fine Liner Gel Pen Set,Books & Stationery,-1,2025-03-01 15:38:00,249.0,11157,India,1,-249.0
+C900105,FA304,Canvas Everyday Backpack,Fashion & Apparel,-1,2025-03-03 09:39:00,1349.0,10947,India,1,-1349.0
+C900154,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-4,2025-03-05 17:45:00,1599.0,10096,India,1,-6396.0
+C900074,HL202,Ceramic Coffee Mug Set,Home & Living,-4,2025-03-05 18:23:00,549.0,10377,United Kingdom,1,-2196.0
+C900061,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-4,2025-03-06 08:26:00,499.0,10140,Singapore,1,-1996.0
+C900257,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-03-06 20:45:00,399.0,10076,India,1,-399.0
+C900081,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-2,2025-03-07 08:26:00,399.0,10140,Singapore,1,-798.0
+C900357,FA308,Sports Ankle Socks Pack,Fashion & Apparel,-1,2025-03-07 22:04:00,349.0,10059,India,1,-349.0
+C900160,EL104,Ergonomic Wireless Mouse,Electronics,-1,2025-03-08 17:11:00,899.0,10103,India,1,-899.0
+C900140,EL103,Mechanical Gaming Keyboard,Electronics,-1,2025-03-10 09:03:00,2899.0,10351,United Arab Emirates,1,-2899.0
+C900260,BS502,Fine Liner Gel Pen Set,Books & Stationery,-2,2025-03-10 17:11:00,249.0,10103,India,1,-498.0
+C900182,BS504,Acrylic Desk Calendar,Books & Stationery,-1,2025-03-15 20:47:00,449.0,11104,India,1,-449.0
+C900149,HL201,Stainless Steel Insulated Flask,Home & Living,-1,2025-03-16 08:39:00,699.0,10116,United Kingdom,1,-699.0
+C900026,BS503,Data Analytics Handbook,Books & Stationery,-1,2025-03-16 17:41:00,799.0,10927,United Arab Emirates,1,-799.0
+C900345,HL203,Cotton Bed Sheet Queen,Home & Living,-1,2025-03-19 15:02:00,1299.0,10395,United Kingdom,1,-1299.0
+C900286,EL108,Smart LED Desk Lamp,Electronics,-1,2025-03-19 22:49:00,1099.0,10440,Singapore,1,-1099.0
+C900091,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-03-22 08:36:00,299.0,11100,India,1,-299.0
+C900119,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-03-23 11:36:00,1449.0,10332,India,1,-1449.0
+C900129,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-03-23 13:37:00,199.0,10115,United Arab Emirates,1,-199.0
+C900028,EL104,Ergonomic Wireless Mouse,Electronics,-2,2025-03-23 21:12:00,899.0,10163,India,1,-1798.0
+C900282,HL207,Non-Stick Frying Pan 26cm,Home & Living,-1,2025-03-27 09:02:00,1399.0,10067,United Kingdom,1,-1399.0
+C900049,FA305,Polarized UV Sunglasses,Fashion & Apparel,-1,2025-03-29 09:30:00,799.0,10293,India,1,-799.0
+C900223,HL208,Bamboo Desk Organizer,Home & Living,-4,2025-03-30 08:32:00,649.0,10036,Singapore,1,-2596.0
+C900210,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-3,2025-03-31 11:18:00,449.0,10066,India,1,-1347.0
+C900017,HL201,Stainless Steel Insulated Flask,Home & Living,-1,2025-04-01 09:35:00,699.0,10324,United Arab Emirates,1,-699.0
+C900166,BS502,Fine Liner Gel Pen Set,Books & Stationery,-2,2025-04-01 10:41:00,249.0,10143,India,1,-498.0
+C900233,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-04-02 13:25:00,899.0,10326,India,1,-899.0
+C900191,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-3,2025-04-02 14:23:00,299.0,10150,United Kingdom,1,-897.0
+C900353,HL208,Bamboo Desk Organizer,Home & Living,-5,2025-04-03 10:41:00,649.0,10143,India,1,-3245.0
+C900101,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-3,2025-04-06 09:24:00,399.0,10343,United Kingdom,1,-1197.0
+C900016,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-04-06 15:09:00,499.0,10149,Singapore,1,-499.0
+C900362,EL105,Laptop Aluminum Stand,Electronics,-4,2025-04-08 09:26:00,1199.0,10115,United Arab Emirates,1,-4796.0
+C900295,HL205,Memory Foam Neck Pillow,Home & Living,-1,2025-04-08 13:53:00,999.0,11074,India,1,-999.0
+C900343,BS505,Sticky Note & Tab Combo,Books & Stationery,-2,2025-04-10 17:39:00,199.0,11077,United Arab Emirates,1,-398.0
+C900135,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-04-11 13:38:00,699.0,10336,India,1,-699.0
+C900336,HL205,Memory Foam Neck Pillow,Home & Living,-1,2025-04-12 12:11:00,999.0,10028,United Arab Emirates,1,-999.0
+C900278,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-04-13 15:15:00,299.0,10164,India,1,-299.0
+C900271,FA303,Lightweight Running Sneakers,Fashion & Apparel,-1,2025-04-15 19:33:00,2499.0,10024,India,1,-2499.0
+C900079,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-04-15 21:20:00,549.0,11162,Singapore,1,-549.0
+C900053,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-04-17 09:30:00,399.0,10259,Singapore,1,-399.0
+C900046,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-1,2025-04-19 08:51:00,849.0,10958,India,1,-849.0
+C900006,EL108,Smart LED Desk Lamp,Electronics,-1,2025-04-20 10:28:00,1099.0,10976,India,1,-1099.0
+C900180,FA305,Polarized UV Sunglasses,Fashion & Apparel,-3,2025-04-21 19:38:00,799.0,10233,Germany,1,-2397.0
+C900236,EL104,Ergonomic Wireless Mouse,Electronics,-1,2025-04-23 10:06:00,899.0,10072,India,1,-899.0
+C900014,BS503,Data Analytics Handbook,Books & Stationery,-1,2025-04-23 13:56:00,799.0,10166,India,1,-799.0
+C900284,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-04-25 20:39:00,299.0,10420,United Arab Emirates,1,-299.0
+C900256,EL103,Mechanical Gaming Keyboard,Electronics,-1,2025-04-26 14:14:00,2899.0,11172,Singapore,1,-2899.0
+C900275,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-2,2025-04-27 16:33:00,499.0,10179,United Kingdom,1,-998.0
+C900094,FA303,Lightweight Running Sneakers,Fashion & Apparel,-3,2025-04-29 16:51:00,2499.0,10125,United Arab Emirates,1,-7497.0
+C900269,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-04-30 15:11:00,549.0,10055,United Arab Emirates,1,-549.0
+C900111,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-4,2025-05-01 10:37:00,399.0,10080,United Arab Emirates,1,-1596.0
+C900274,EL108,Smart LED Desk Lamp,Electronics,-2,2025-05-02 11:00:00,1099.0,10134,India,1,-2198.0
+C900152,EL102,USB-C Fast Charging Cable,Electronics,-4,2025-05-02 11:25:00,349.0,10100,India,1,-1396.0
+C900338,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-4,2025-05-03 09:54:00,349.0,10105,Singapore,1,-1396.0
+C900228,FA308,Sports Ankle Socks Pack,Fashion & Apparel,-1,2025-05-05 18:43:00,349.0,10906,India,1,-349.0
+C900003,BS505,Sticky Note & Tab Combo,Books & Stationery,-2,2025-05-09 08:05:00,199.0,11198,India,1,-398.0
+C900003,EL106,1080p Webcam HD Pro,Electronics,-3,2025-05-09 08:05:00,2199.0,11198,India,1,-6597.0
+C900202,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-05-09 09:24:00,1449.0,10408,India,1,-1449.0
+C900308,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-05-09 13:46:00,899.0,10406,United Kingdom,1,-899.0
+C900171,EL107,Portable Power Bank 20000mAh,Electronics,-1,2025-05-11 14:09:00,1699.0,11194,India,1,-1699.0
+C900361,FA308,Sports Ankle Socks Pack,Fashion & Apparel,-1,2025-05-11 15:26:00,349.0,10090,India,1,-349.0
+C900346,EL106,1080p Webcam HD Pro,Electronics,-2,2025-05-11 21:09:00,2199.0,10928,United Arab Emirates,1,-4398.0
+C900354,EL103,Mechanical Gaming Keyboard,Electronics,-2,2025-05-13 14:45:00,2899.0,10282,Germany,1,-5798.0
+C900148,EL104,Ergonomic Wireless Mouse,Electronics,-2,2025-05-16 09:24:00,899.0,10013,United Kingdom,1,-1798.0
+C900364,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-05-17 11:10:00,899.0,11164,United Arab Emirates,1,-899.0
+C900013,FA304,Canvas Everyday Backpack,Fashion & Apparel,-2,2025-05-18 08:53:00,1349.0,10043,India,1,-2698.0
+C900168,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-05-18 20:04:00,899.0,11131,India,1,-899.0
+C900306,EL105,Laptop Aluminum Stand,Electronics,-1,2025-05-19 17:22:00,1199.0,10184,United Arab Emirates,1,-1199.0
+C900058,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-05-20 16:41:00,699.0,10047,India,1,-699.0
+C900332,FA304,Canvas Everyday Backpack,Fashion & Apparel,-1,2025-05-21 08:07:00,1349.0,10437,India,1,-1349.0
+C900162,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-1,2025-05-22 22:59:00,449.0,10406,United Kingdom,1,-449.0
+C900100,EL105,Laptop Aluminum Stand,Electronics,-3,2025-05-24 17:45:00,1199.0,10170,India,1,-3597.0
+C900086,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,-1,2025-05-24 21:08:00,399.0,10005,United Kingdom,1,-399.0
+C900002,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-3,2025-05-27 12:16:00,449.0,11197,India,1,-1347.0
+C900002,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-05-27 12:16:00,549.0,11197,India,1,-549.0
+C900002,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-3,2025-05-27 12:16:00,849.0,11197,India,1,-2547.0
+C900034,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-05-27 22:22:00,899.0,10317,United Kingdom,1,-899.0
+C900163,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-05-30 21:23:00,1499.0,10328,United Arab Emirates,1,-1499.0
+C900001,EL107,Portable Power Bank 20000mAh,Electronics,-2,2025-05-31 15:01:00,1699.0,11196,India,1,-3398.0
+C900104,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-2,2025-06-01 19:58:00,1449.0,10155,India,1,-2898.0
+C900044,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-06-03 10:31:00,399.0,10388,United Arab Emirates,1,-399.0
+C900073,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-06-04 13:04:00,199.0,11053,India,1,-199.0
+C900355,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-06-06 10:01:00,299.0,10250,India,1,-299.0
+C900342,EL102,USB-C Fast Charging Cable,Electronics,-3,2025-06-06 10:23:00,349.0,10096,India,1,-1047.0
+C900195,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-06-07 08:13:00,1499.0,10904,India,1,-1499.0
+C900287,FA305,Polarized UV Sunglasses,Fashion & Apparel,-2,2025-06-08 09:12:00,799.0,10100,India,1,-1598.0
+C900303,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-06-08 13:12:00,499.0,10906,India,1,-499.0
+C900184,FA304,Canvas Everyday Backpack,Fashion & Apparel,-1,2025-06-11 10:11:00,1349.0,11102,India,1,-1349.0
+C900087,BS504,Acrylic Desk Calendar,Books & Stationery,-1,2025-06-15 18:47:00,449.0,11066,United Kingdom,1,-449.0
+C900032,BP405,Electric Beard Trimmer,Beauty & Personal Care,-2,2025-06-16 18:59:00,1299.0,10191,India,1,-2598.0
+C900229,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-06-17 11:02:00,1599.0,10332,India,1,-1599.0
+C900339,FA306,Leather Minimalist Wallet,Fashion & Apparel,-2,2025-06-18 10:55:00,899.0,10001,United Arab Emirates,1,-1798.0
+C900325,EL104,Ergonomic Wireless Mouse,Electronics,-3,2025-06-18 18:04:00,899.0,10089,India,1,-2697.0
+C900151,HL203,Cotton Bed Sheet Queen,Home & Living,-1,2025-06-20 14:54:00,1299.0,10199,India,1,-1299.0
+C900188,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-06-22 15:04:00,499.0,10179,United Kingdom,1,-499.0
+C900264,HL207,Non-Stick Frying Pan 26cm,Home & Living,-1,2025-06-23 19:18:00,1399.0,10130,India,1,-1399.0
+C900300,EL107,Portable Power Bank 20000mAh,Electronics,-1,2025-06-24 22:52:00,1699.0,10341,United Arab Emirates,1,-1699.0
+C900321,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-06-25 10:00:00,399.0,10225,India,1,-399.0
+C900277,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-06-27 12:20:00,1499.0,10394,India,1,-1499.0
+C900059,HL206,Glass Food Storage Containers,Home & Living,-1,2025-06-27 14:17:00,1149.0,10098,India,1,-1149.0
+C900340,FA305,Polarized UV Sunglasses,Fashion & Apparel,-1,2025-06-29 14:19:00,799.0,10092,India,1,-799.0
+C900022,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-06-29 18:59:00,699.0,10191,India,1,-699.0
+C900217,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-06-30 11:17:00,399.0,10170,India,1,-399.0
+C900116,HL208,Bamboo Desk Organizer,Home & Living,-3,2025-07-02 17:27:00,649.0,10336,India,1,-1947.0
+C900186,BS505,Sticky Note & Tab Combo,Books & Stationery,-3,2025-07-03 20:29:00,199.0,10448,India,1,-597.0
+C900190,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-4,2025-07-04 08:00:00,299.0,10151,United Arab Emirates,1,-1196.0
+C900243,HL202,Ceramic Coffee Mug Set,Home & Living,-2,2025-07-04 08:23:00,549.0,10112,Singapore,1,-1098.0
+C900069,EL106,1080p Webcam HD Pro,Electronics,-2,2025-07-04 11:48:00,2199.0,10153,India,1,-4398.0
+C900309,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-07-04 14:00:00,349.0,10342,United Kingdom,1,-349.0
+C900200,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-2,2025-07-08 20:18:00,399.0,10617,India,1,-798.0
+C900050,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-07-10 19:00:00,299.0,10109,Germany,1,-299.0
+C900042,EL108,Smart LED Desk Lamp,Electronics,-1,2025-07-11 08:08:00,1099.0,10317,United Kingdom,1,-1099.0
+C900103,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-3,2025-07-13 08:28:00,399.0,10052,India,1,-1197.0
+C900185,HL208,Bamboo Desk Organizer,Home & Living,-2,2025-07-13 11:28:00,649.0,10455,India,1,-1298.0
+C900299,FA304,Canvas Everyday Backpack,Fashion & Apparel,-1,2025-07-13 14:29:00,1349.0,10160,India,1,-1349.0
+C900192,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-07-14 08:58:00,1599.0,10496,India,1,-1599.0
+C900007,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-3,2025-07-15 12:29:00,299.0,10245,India,1,-897.0
+C900005,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,-3,2025-07-15 14:57:00,599.0,11200,United Arab Emirates,1,-1797.0
+C900005,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-2,2025-07-15 14:57:00,399.0,11200,United Arab Emirates,1,-798.0
+C900005,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-07-15 14:57:00,1599.0,11200,United Arab Emirates,1,-1599.0
+C900005,HL208,Bamboo Desk Organizer,Home & Living,-1,2025-07-15 14:57:00,649.0,11200,United Arab Emirates,1,-649.0
+C900138,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-07-16 19:21:00,1599.0,10070,Singapore,1,-1599.0
+C900036,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-4,2025-07-17 10:53:00,349.0,10014,India,1,-1396.0
+C900327,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-07-17 18:45:00,1499.0,10493,India,1,-1499.0
+C900270,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-2,2025-07-18 11:10:00,849.0,10174,India,1,-1698.0
+C900122,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-2,2025-07-20 19:35:00,849.0,10016,Singapore,1,-1698.0
+C900060,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-07-22 08:10:00,199.0,10263,India,1,-199.0
+C900076,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-2,2025-07-25 18:45:00,499.0,10493,India,1,-998.0
+C900316,BS504,Acrylic Desk Calendar,Books & Stationery,-1,2025-07-26 18:08:00,449.0,10550,India,1,-449.0
+C900090,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-07-29 13:43:00,549.0,10391,Germany,1,-549.0
+C900175,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-07-30 09:28:00,499.0,10032,United Arab Emirates,1,-499.0
+C900324,EL107,Portable Power Bank 20000mAh,Electronics,-4,2025-07-30 18:04:00,1699.0,10141,United Kingdom,1,-6796.0
+C900095,HL208,Bamboo Desk Organizer,Home & Living,-3,2025-08-01 14:47:00,649.0,10065,United Arab Emirates,1,-1947.0
+C900244,BS502,Fine Liner Gel Pen Set,Books & Stationery,-1,2025-08-02 14:41:00,249.0,10382,United Arab Emirates,1,-249.0
+C900280,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,-2,2025-08-02 15:04:00,599.0,10033,India,1,-1198.0
+C900102,HL206,Glass Food Storage Containers,Home & Living,-2,2025-08-03 11:21:00,1149.0,10253,Singapore,1,-2298.0
+C900127,BS504,Acrylic Desk Calendar,Books & Stationery,-3,2025-08-03 16:13:00,449.0,10062,India,1,-1347.0
+C900312,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-4,2025-08-07 14:57:00,449.0,10083,India,1,-1796.0
+C900030,BS506,Python & SQL Interview Guide,Books & Stationery,-2,2025-08-07 20:23:00,699.0,10096,India,1,-1398.0
+C900177,EL101,Wireless Bluetooth Earbuds,Electronics,-2,2025-08-09 22:21:00,1499.0,10497,India,1,-2998.0
+C900208,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-2,2025-08-12 08:23:00,399.0,10050,India,1,-798.0
+C900206,BS503,Data Analytics Handbook,Books & Stationery,-1,2025-08-12 18:35:00,799.0,10383,United Arab Emirates,1,-799.0
+C900359,EL103,Mechanical Gaming Keyboard,Electronics,-2,2025-08-12 19:02:00,2899.0,10236,India,1,-5798.0
+C900213,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-1,2025-08-13 22:44:00,449.0,10700,India,1,-449.0
+C900112,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-2,2025-08-14 15:26:00,399.0,10282,Germany,1,-798.0
+C900139,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-2,2025-08-15 12:31:00,849.0,10389,United Kingdom,1,-1698.0
+C900108,BP405,Electric Beard Trimmer,Beauty & Personal Care,-1,2025-08-15 21:41:00,1299.0,10327,India,1,-1299.0
+C900012,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-1,2025-08-17 14:31:00,849.0,10646,India,1,-849.0
+C900225,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-08-18 09:53:00,1599.0,10495,India,1,-1599.0
+C900080,EL108,Smart LED Desk Lamp,Electronics,-2,2025-08-20 20:54:00,1099.0,10470,United Kingdom,1,-2198.0
+C900143,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-08-25 11:30:00,899.0,10073,India,1,-899.0
+C900230,EL105,Laptop Aluminum Stand,Electronics,-4,2025-08-25 22:13:00,1199.0,10295,United Arab Emirates,1,-4796.0
+C900196,EL101,Wireless Bluetooth Earbuds,Electronics,-3,2025-08-26 18:50:00,1499.0,10014,India,1,-4497.0
+C900201,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-1,2025-08-27 16:35:00,849.0,10461,United Kingdom,1,-849.0
+C900294,HL206,Glass Food Storage Containers,Home & Living,-1,2025-08-27 17:49:00,1149.0,10346,India,1,-1149.0
+C900329,HL201,Stainless Steel Insulated Flask,Home & Living,-2,2025-08-29 18:43:00,699.0,10061,United Kingdom,1,-1398.0
+C900226,HL205,Memory Foam Neck Pillow,Home & Living,-1,2025-08-30 13:57:00,999.0,10002,United Arab Emirates,1,-999.0
+C900054,EL105,Laptop Aluminum Stand,Electronics,-5,2025-08-31 21:25:00,1199.0,10024,India,1,-5995.0
+C900189,FA305,Polarized UV Sunglasses,Fashion & Apparel,-2,2025-09-01 08:12:00,799.0,10119,India,1,-1598.0
+C900064,BS502,Fine Liner Gel Pen Set,Books & Stationery,-1,2025-09-01 15:17:00,249.0,10414,India,1,-249.0
+C900051,EL106,1080p Webcam HD Pro,Electronics,-1,2025-09-01 15:25:00,2199.0,10035,India,1,-2199.0
+C900123,FA305,Polarized UV Sunglasses,Fashion & Apparel,-3,2025-09-01 20:51:00,799.0,10164,India,1,-2397.0
+C900255,EL106,1080p Webcam HD Pro,Electronics,-3,2025-09-02 12:19:00,2199.0,10082,Singapore,1,-6597.0
+C900313,FA308,Sports Ankle Socks Pack,Fashion & Apparel,-1,2025-09-02 14:04:00,349.0,10442,United Kingdom,1,-349.0
+C900311,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-3,2025-09-03 09:38:00,299.0,10212,India,1,-897.0
+C900027,HL205,Memory Foam Neck Pillow,Home & Living,-5,2025-09-03 16:46:00,999.0,10131,India,1,-4995.0
+C900249,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-2,2025-09-07 10:53:00,349.0,10084,Germany,1,-698.0
+C900009,BS506,Python & SQL Interview Guide,Books & Stationery,-4,2025-09-08 17:47:00,699.0,10108,United Kingdom,1,-2796.0
+C900245,HL207,Non-Stick Frying Pan 26cm,Home & Living,-1,2025-09-08 22:44:00,1399.0,10304,India,1,-1399.0
+C900302,BS506,Python & SQL Interview Guide,Books & Stationery,-2,2025-09-09 13:10:00,699.0,10060,India,1,-1398.0
+C900263,HL208,Bamboo Desk Organizer,Home & Living,-1,2025-09-10 16:39:00,649.0,10682,India,1,-649.0
+C900041,BS502,Fine Liner Gel Pen Set,Books & Stationery,-1,2025-09-10 21:12:00,249.0,10699,India,1,-249.0
+C900114,HL202,Ceramic Coffee Mug Set,Home & Living,-4,2025-09-12 10:09:00,549.0,10058,United Kingdom,1,-2196.0
+C900328,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,-1,2025-09-12 12:10:00,399.0,10168,India,1,-399.0
+C900207,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-09-13 15:57:00,349.0,10573,United Arab Emirates,1,-349.0
+C900156,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,-1,2025-09-15 15:15:00,399.0,10399,India,1,-399.0
+C900147,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-09-17 14:26:00,699.0,10045,United Kingdom,1,-699.0
+C900268,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-09-17 21:11:00,349.0,10271,India,1,-349.0
+C900019,EL102,USB-C Fast Charging Cable,Electronics,-1,2025-09-18 13:49:00,349.0,10505,Singapore,1,-349.0
+C900124,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-09-19 10:23:00,1499.0,10241,United Arab Emirates,1,-1499.0
+C900137,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-09-19 18:26:00,699.0,10396,India,1,-699.0
+C900281,FA303,Lightweight Running Sneakers,Fashion & Apparel,-3,2025-09-20 18:59:00,2499.0,10357,United Kingdom,1,-7497.0
+C900204,EL103,Mechanical Gaming Keyboard,Electronics,-1,2025-09-22 13:26:00,2899.0,10681,India,1,-2899.0
+C900331,BP405,Electric Beard Trimmer,Beauty & Personal Care,-2,2025-09-23 08:14:00,1299.0,10068,India,1,-2598.0
+C900089,EL108,Smart LED Desk Lamp,Electronics,-3,2025-09-23 08:43:00,1099.0,10178,India,1,-3297.0
+C900314,EL107,Portable Power Bank 20000mAh,Electronics,-5,2025-09-23 14:45:00,1699.0,10114,India,1,-8495.0
+C900011,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-2,2025-09-24 10:08:00,449.0,10060,India,1,-898.0
+C900273,EL104,Ergonomic Wireless Mouse,Electronics,-2,2025-09-24 16:14:00,899.0,10109,Germany,1,-1798.0
+C900335,HL205,Memory Foam Neck Pillow,Home & Living,-1,2025-09-24 17:19:00,999.0,10122,India,1,-999.0
+C900142,HL207,Non-Stick Frying Pan 26cm,Home & Living,-4,2025-09-24 21:36:00,1399.0,10012,India,1,-5596.0
+C900133,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-1,2025-09-25 19:35:00,849.0,10237,United Arab Emirates,1,-849.0
+C900317,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-2,2025-09-26 20:27:00,1599.0,10421,United Arab Emirates,1,-3198.0
+C900055,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-1,2025-09-29 10:08:00,499.0,10060,India,1,-499.0
+C900121,HL208,Bamboo Desk Organizer,Home & Living,-2,2025-10-01 13:59:00,649.0,10634,United Kingdom,1,-1298.0
+C900318,FA304,Canvas Everyday Backpack,Fashion & Apparel,-2,2025-10-01 22:34:00,1349.0,10107,India,1,-2698.0
+C900292,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-10-02 12:43:00,1499.0,10024,India,1,-1499.0
+C900110,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-1,2025-10-02 13:03:00,449.0,10213,Singapore,1,-449.0
+C900178,EL104,Ergonomic Wireless Mouse,Electronics,-2,2025-10-04 13:34:00,899.0,10528,United Kingdom,1,-1798.0
+C900039,HL205,Memory Foam Neck Pillow,Home & Living,-1,2025-10-04 20:00:00,999.0,10555,India,1,-999.0
+C900215,EL102,USB-C Fast Charging Cable,Electronics,-1,2025-10-08 10:02:00,349.0,10508,India,1,-349.0
+C900004,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-2,2025-10-08 12:24:00,349.0,11199,Singapore,1,-698.0
+C900004,EL101,Wireless Bluetooth Earbuds,Electronics,-2,2025-10-08 12:24:00,1499.0,11199,Singapore,1,-2998.0
+C900004,HL208,Bamboo Desk Organizer,Home & Living,-1,2025-10-08 12:24:00,649.0,11199,Singapore,1,-649.0
+C900276,EL103,Mechanical Gaming Keyboard,Electronics,-4,2025-10-08 19:49:00,2899.0,10105,Singapore,1,-11596.0
+C900153,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-10-08 22:07:00,1599.0,10168,India,1,-1599.0
+C900341,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-10-09 09:01:00,1449.0,10520,India,1,-1449.0
+C900084,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-10-09 09:41:00,699.0,10190,United Kingdom,1,-699.0
+C900296,HL205,Memory Foam Neck Pillow,Home & Living,-2,2025-10-09 16:11:00,999.0,10102,United Kingdom,1,-1998.0
+C900165,EL107,Portable Power Bank 20000mAh,Electronics,-2,2025-10-09 16:23:00,1699.0,10160,India,1,-3398.0
+C900136,EL107,Portable Power Bank 20000mAh,Electronics,-2,2025-10-09 19:38:00,1699.0,10643,United Arab Emirates,1,-3398.0
+C900203,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-10-10 08:04:00,349.0,10367,Germany,1,-349.0
+C900107,HL207,Non-Stick Frying Pan 26cm,Home & Living,-1,2025-10-10 12:21:00,1399.0,10074,India,1,-1399.0
+C900348,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-10-12 10:50:00,299.0,10035,India,1,-299.0
+C900240,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-10-12 13:24:00,899.0,10681,India,1,-899.0
+C900239,EL103,Mechanical Gaming Keyboard,Electronics,-1,2025-10-14 18:42:00,2899.0,10390,Singapore,1,-2899.0
+C900098,EL108,Smart LED Desk Lamp,Electronics,-1,2025-10-14 20:01:00,1099.0,10471,India,1,-1099.0
+C900232,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-10-16 12:56:00,199.0,10052,India,1,-199.0
+C900261,FA303,Lightweight Running Sneakers,Fashion & Apparel,-1,2025-10-18 15:30:00,2499.0,10175,United Kingdom,1,-2499.0
+C900096,EL107,Portable Power Bank 20000mAh,Electronics,-1,2025-10-18 17:23:00,1699.0,10530,United Kingdom,1,-1699.0
+C900253,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-2,2025-10-19 09:37:00,1599.0,10105,Singapore,1,-3198.0
+C900304,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-2,2025-10-20 11:23:00,399.0,10507,India,1,-798.0
+C900241,HL206,Glass Food Storage Containers,Home & Living,-1,2025-10-20 11:42:00,1149.0,10592,United Kingdom,1,-1149.0
+C900266,BS504,Acrylic Desk Calendar,Books & Stationery,-4,2025-10-20 14:00:00,449.0,10005,United Kingdom,1,-1796.0
+C900358,HL207,Non-Stick Frying Pan 26cm,Home & Living,-1,2025-10-21 08:50:00,1399.0,10031,India,1,-1399.0
+C900320,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-10-21 09:39:00,399.0,10669,India,1,-399.0
+C900344,BP405,Electric Beard Trimmer,Beauty & Personal Care,-1,2025-10-22 16:44:00,1299.0,10322,India,1,-1299.0
+C900349,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-10-22 22:54:00,699.0,10316,United Kingdom,1,-699.0
+C900040,BP401,Vitamin C Face Serum 30ml,Beauty & Personal Care,-1,2025-10-24 16:13:00,599.0,10139,India,1,-599.0
+C900043,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,-4,2025-10-24 22:06:00,399.0,10214,India,1,-1596.0
+C900183,HL207,Non-Stick Frying Pan 26cm,Home & Living,-2,2025-10-24 22:15:00,1399.0,10293,India,1,-2798.0
+C900024,BS502,Fine Liner Gel Pen Set,Books & Stationery,-2,2025-10-25 15:02:00,249.0,10607,United Kingdom,1,-498.0
+C900319,EL108,Smart LED Desk Lamp,Electronics,-2,2025-10-25 19:28:00,1099.0,10596,India,1,-2198.0
+C900085,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,-1,2025-10-27 15:41:00,399.0,10295,United Arab Emirates,1,-399.0
+C900115,BS506,Python & SQL Interview Guide,Books & Stationery,-3,2025-10-28 09:09:00,699.0,10184,United Arab Emirates,1,-2097.0
+C900216,HL205,Memory Foam Neck Pillow,Home & Living,-1,2025-10-29 14:22:00,999.0,10284,India,1,-999.0
+C900231,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-1,2025-10-29 15:21:00,449.0,10459,India,1,-449.0
+C900352,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-10-29 21:37:00,349.0,10306,United Kingdom,1,-349.0
+C900174,EL105,Laptop Aluminum Stand,Electronics,-1,2025-10-31 15:02:00,1199.0,10653,India,1,-1199.0
+C900259,EL101,Wireless Bluetooth Earbuds,Electronics,-1,2025-11-01 20:32:00,1499.0,10721,India,1,-1499.0
+C900037,HL206,Glass Food Storage Containers,Home & Living,-3,2025-11-02 15:34:00,1149.0,10135,India,1,-3447.0
+C900109,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-11-02 20:32:00,199.0,10335,India,1,-199.0
+C900179,EL102,USB-C Fast Charging Cable,Electronics,-1,2025-11-05 13:45:00,349.0,10513,United Kingdom,1,-349.0
+C900297,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-11-06 11:18:00,1599.0,10009,India,1,-1599.0
+C900088,BS502,Fine Liner Gel Pen Set,Books & Stationery,-1,2025-11-09 19:19:00,249.0,10487,United Kingdom,1,-249.0
+C900145,FA305,Polarized UV Sunglasses,Fashion & Apparel,-3,2025-11-11 11:33:00,799.0,10077,United Arab Emirates,1,-2397.0
+C900010,FA303,Lightweight Running Sneakers,Fashion & Apparel,-2,2025-11-11 11:56:00,2499.0,10113,Germany,1,-4998.0
+C900141,FA303,Lightweight Running Sneakers,Fashion & Apparel,-1,2025-11-11 14:05:00,2499.0,10347,India,1,-2499.0
+C900310,HL202,Ceramic Coffee Mug Set,Home & Living,-2,2025-11-13 08:20:00,549.0,10032,United Arab Emirates,1,-1098.0
+C900214,HL206,Glass Food Storage Containers,Home & Living,-1,2025-11-13 16:13:00,1149.0,10211,India,1,-1149.0
+C900062,FA308,Sports Ankle Socks Pack,Fashion & Apparel,-1,2025-11-13 16:14:00,349.0,10606,Singapore,1,-349.0
+C900158,HL208,Bamboo Desk Organizer,Home & Living,-2,2025-11-16 12:55:00,649.0,10002,United Arab Emirates,1,-1298.0
+C900065,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-2,2025-11-16 17:40:00,1449.0,10055,United Arab Emirates,1,-2898.0
+C900169,EL107,Portable Power Bank 20000mAh,Electronics,-1,2025-11-19 11:16:00,1699.0,10110,India,1,-1699.0
+C900262,EL108,Smart LED Desk Lamp,Electronics,-4,2025-11-21 21:21:00,1099.0,10114,India,1,-4396.0
+C900167,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-11-22 12:23:00,399.0,10422,India,1,-399.0
+C900015,BS502,Fine Liner Gel Pen Set,Books & Stationery,-3,2025-11-22 16:13:00,249.0,10211,India,1,-747.0
+C900218,FA303,Lightweight Running Sneakers,Fashion & Apparel,-1,2025-11-22 20:13:00,2499.0,10642,United Arab Emirates,1,-2499.0
+C900106,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-1,2025-11-24 12:21:00,849.0,10378,United Kingdom,1,-849.0
+C900159,EL104,Ergonomic Wireless Mouse,Electronics,-1,2025-11-25 12:46:00,899.0,10058,United Kingdom,1,-899.0
+C900146,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-11-25 16:08:00,699.0,10182,United Kingdom,1,-699.0
+C900172,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-11-26 10:05:00,349.0,10372,India,1,-349.0
+C900333,EL108,Smart LED Desk Lamp,Electronics,-3,2025-11-26 15:57:00,1099.0,10106,India,1,-3297.0
+C900227,EL107,Portable Power Bank 20000mAh,Electronics,-1,2025-11-26 21:30:00,1699.0,10322,India,1,-1699.0
+C900093,EL101,Wireless Bluetooth Earbuds,Electronics,-3,2025-11-28 10:37:00,1499.0,10294,Germany,1,-4497.0
+C900128,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-11-28 13:43:00,1449.0,10666,India,1,-1449.0
+C900301,EL101,Wireless Bluetooth Earbuds,Electronics,-3,2025-11-29 09:11:00,1499.0,10119,India,1,-4497.0
+C900097,HL202,Ceramic Coffee Mug Set,Home & Living,-1,2025-11-29 13:31:00,549.0,10313,Singapore,1,-549.0
+C900029,FA303,Lightweight Running Sneakers,Fashion & Apparel,-1,2025-11-29 14:06:00,2499.0,10698,India,1,-2499.0
+C900224,FA303,Lightweight Running Sneakers,Fashion & Apparel,-1,2025-11-30 16:52:00,2499.0,10676,United Kingdom,1,-2499.0
+C900075,FA304,Canvas Everyday Backpack,Fashion & Apparel,-2,2025-12-01 10:44:00,1349.0,10072,India,1,-2698.0
+C900283,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-2,2025-12-01 21:19:00,1449.0,10270,India,1,-2898.0
+C900126,BS503,Data Analytics Handbook,Books & Stationery,-1,2025-12-02 18:32:00,799.0,10264,India,1,-799.0
+C900181,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-3,2025-12-03 09:12:00,299.0,10091,India,1,-897.0
+C900251,EL108,Smart LED Desk Lamp,Electronics,-1,2025-12-03 17:54:00,1099.0,10221,Singapore,1,-1099.0
+C900209,FA305,Polarized UV Sunglasses,Fashion & Apparel,-1,2025-12-03 19:33:00,799.0,10695,India,1,-799.0
+C900246,FA305,Polarized UV Sunglasses,Fashion & Apparel,-1,2025-12-04 17:26:00,799.0,10461,United Kingdom,1,-799.0
+C900291,BP404,Herbal Anti-Dandruff Shampoo,Beauty & Personal Care,-1,2025-12-05 08:38:00,399.0,10479,India,1,-399.0
+C900082,EL103,Mechanical Gaming Keyboard,Electronics,-1,2025-12-05 13:31:00,2899.0,10131,India,1,-2899.0
+C900078,BS506,Python & SQL Interview Guide,Books & Stationery,-3,2025-12-06 15:29:00,699.0,10063,Singapore,1,-2097.0
+C900197,HL204,Aroma Diffuser Essential Oil Set,Home & Living,-3,2025-12-06 17:58:00,849.0,10325,India,1,-2547.0
+C900258,EL108,Smart LED Desk Lamp,Electronics,-2,2025-12-07 19:48:00,1099.0,10536,Singapore,1,-2198.0
+C900198,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-1,2025-12-08 22:59:00,299.0,10623,Singapore,1,-299.0
+C900252,EL102,USB-C Fast Charging Cable,Electronics,-1,2025-12-09 15:14:00,349.0,10640,India,1,-349.0
+C900360,HL207,Non-Stick Frying Pan 26cm,Home & Living,-1,2025-12-11 11:58:00,1399.0,10074,India,1,-1399.0
+C900334,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-12-12 17:22:00,899.0,10021,India,1,-899.0
+C900018,EL101,Wireless Bluetooth Earbuds,Electronics,-2,2025-12-12 18:21:00,1499.0,10216,India,1,-2998.0
+C900120,EL103,Mechanical Gaming Keyboard,Electronics,-2,2025-12-15 20:17:00,2899.0,10278,India,1,-5798.0
+C900247,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-12-15 20:37:00,1449.0,10301,India,1,-1449.0
+C900130,HL202,Ceramic Coffee Mug Set,Home & Living,-2,2025-12-16 18:03:00,549.0,10428,United Kingdom,1,-1098.0
+C900099,BS503,Data Analytics Handbook,Books & Stationery,-3,2025-12-17 14:41:00,799.0,10329,India,1,-2397.0
+C900072,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-12-18 13:29:00,199.0,10604,India,1,-199.0
+C900077,HL202,Ceramic Coffee Mug Set,Home & Living,-2,2025-12-18 19:09:00,549.0,10340,India,1,-1098.0
+C900187,HL207,Non-Stick Frying Pan 26cm,Home & Living,-5,2025-12-19 08:02:00,1399.0,10015,United Kingdom,1,-6995.0
+C900199,EL107,Portable Power Bank 20000mAh,Electronics,-2,2025-12-19 11:21:00,1699.0,10101,United Kingdom,1,-3398.0
+C900023,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-12-19 15:38:00,1599.0,10166,India,1,-1599.0
+C900221,EL102,USB-C Fast Charging Cable,Electronics,-2,2025-12-20 08:25:00,349.0,10230,India,1,-698.0
+C900092,HL202,Ceramic Coffee Mug Set,Home & Living,-2,2025-12-20 13:11:00,549.0,10111,India,1,-1098.0
+C900021,BS504,Acrylic Desk Calendar,Books & Stationery,-1,2025-12-20 18:58:00,449.0,10426,United Kingdom,1,-449.0
+C900288,FA303,Lightweight Running Sneakers,Fashion & Apparel,-3,2025-12-21 11:50:00,2499.0,10308,India,1,-7497.0
+C900363,EL102,USB-C Fast Charging Cable,Electronics,-1,2025-12-21 18:18:00,349.0,10366,Singapore,1,-349.0
+C900356,EL104,Ergonomic Wireless Mouse,Electronics,-1,2025-12-21 19:32:00,899.0,10484,India,1,-899.0
+C900267,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-3,2025-12-22 09:21:00,299.0,10040,India,1,-897.0
+C900193,EL106,1080p Webcam HD Pro,Electronics,-1,2025-12-23 19:43:00,2199.0,10699,India,1,-2199.0
+C900038,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-4,2025-12-24 09:44:00,349.0,10124,India,1,-1396.0
+C900066,BS501,Hardcover Dotted Bullet Journal,Books & Stationery,-1,2025-12-24 14:54:00,399.0,10406,United Kingdom,1,-399.0
+C900298,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-2,2025-12-24 18:54:00,449.0,10006,India,1,-898.0
+C900176,EL103,Mechanical Gaming Keyboard,Electronics,-1,2025-12-24 19:43:00,2899.0,10225,India,1,-2899.0
+C900279,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-12-25 15:17:00,1449.0,10428,United Kingdom,1,-1449.0
+C900134,HL208,Bamboo Desk Organizer,Home & Living,-2,2025-12-26 15:44:00,649.0,10168,India,1,-1298.0
+C900067,EL102,USB-C Fast Charging Cable,Electronics,-2,2025-12-27 09:44:00,349.0,10124,India,1,-698.0
+C900068,HL203,Cotton Bed Sheet Queen,Home & Living,-1,2025-12-27 14:37:00,1299.0,10231,India,1,-1299.0
+C900234,BP403,Matte Sunscreen SPF 50,Beauty & Personal Care,-1,2025-12-27 15:02:00,449.0,10242,United Kingdom,1,-449.0
+C900033,BS504,Acrylic Desk Calendar,Books & Stationery,-2,2025-12-28 18:51:00,449.0,10358,Germany,1,-898.0
+C900161,HL208,Bamboo Desk Organizer,Home & Living,-1,2025-12-29 16:53:00,649.0,10342,United Kingdom,1,-649.0
+C900265,BP402,Hydrating Aloe Vera Gel,Beauty & Personal Care,-2,2025-12-29 16:54:00,299.0,10206,United Kingdom,1,-598.0
+C900083,HL202,Ceramic Coffee Mug Set,Home & Living,-2,2025-12-30 12:04:00,549.0,10450,India,1,-1098.0
+C900330,FA304,Canvas Everyday Backpack,Fashion & Apparel,-2,2025-12-30 13:12:00,1349.0,10114,India,1,-2698.0
+C900057,HL203,Cotton Bed Sheet Queen,Home & Living,-1,2025-12-31 00:00:00,1299.0,10010,India,1,-1299.0
+C900063,HL206,Glass Food Storage Containers,Home & Living,-1,2025-12-31 00:00:00,1149.0,10024,India,1,-1149.0
+C900117,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-1,2025-12-31 00:00:00,1449.0,10273,India,1,-1449.0
+C900118,FA302,Slim Fit Denim Jeans,Fashion & Apparel,-1,2025-12-31 00:00:00,1599.0,10268,United Arab Emirates,1,-1599.0
+C900131,EL102,USB-C Fast Charging Cable,Electronics,-3,2025-12-31 00:00:00,349.0,10064,United Kingdom,1,-1047.0
+C900132,FA306,Leather Minimalist Wallet,Fashion & Apparel,-1,2025-12-31 00:00:00,899.0,10563,India,1,-899.0
+C900144,EL104,Ergonomic Wireless Mouse,Electronics,-2,2025-12-31 00:00:00,899.0,10542,Singapore,1,-1798.0
+C900212,BS506,Python & SQL Interview Guide,Books & Stationery,-1,2025-12-31 00:00:00,699.0,10253,Singapore,1,-699.0
+C900220,FA301,Classic Cotton Crew T-Shirt,Fashion & Apparel,-2,2025-12-31 00:00:00,499.0,10068,India,1,-998.0
+C900237,FA306,Leather Minimalist Wallet,Fashion & Apparel,-3,2025-12-31 00:00:00,899.0,10031,India,1,-2697.0
+C900254,HL206,Glass Food Storage Containers,Home & Living,-3,2025-12-31 00:00:00,1149.0,10068,India,1,-3447.0
+C900272,FA307,Cotton Pullover Hoodie,Fashion & Apparel,-2,2025-12-31 00:00:00,1449.0,10150,United Kingdom,1,-2898.0
+C900289,BS504,Acrylic Desk Calendar,Books & Stationery,-1,2025-12-31 00:00:00,449.0,10172,Germany,1,-449.0
+C900293,HL207,Non-Stick Frying Pan 26cm,Home & Living,-1,2025-12-31 00:00:00,1399.0,10111,India,1,-1399.0
+C900305,BS505,Sticky Note & Tab Combo,Books & Stationery,-1,2025-12-31 00:00:00,199.0,10105,Singapore,1,-199.0
+C900322,BP406,Charcoal Peel-Off Face Mask,Beauty & Personal Care,-1,2025-12-31 00:00:00,349.0,10241,United Arab Emirates,1,-349.0

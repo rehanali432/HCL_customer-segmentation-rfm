@@ -1,0 +1,67 @@
+{
+  "total_raw_rows": 12325,
+  "clean_total_rows": 11685,
+  "clean_sales_rows": 11312,
+  "clean_refund_rows": 373,
+  "excluded_rows": 640,
+  "unique_clean_customers": 1200,
+  "gross_sales_inr": 34236061.0,
+  "refund_amount_inr": 606403.0,
+  "net_revenue_inr": 33629658.0,
+  "quality_log": [
+    {
+      "issue": "Exact duplicate transaction rows",
+      "rule_applied": "Drop exact duplicate rows (keep='first') and archive copies to excluded_records.csv.",
+      "rows_affected": 180,
+      "disposition": "Segregated to excluded_records.csv"
+    },
+    {
+      "issue": "Inconsistent whitespace and letter casing",
+      "rule_applied": "Trim whitespace, collapse internal spaces, standardize Category/Country/Description casing and map 'U.K.' to 'United Kingdom'.",
+      "rows_affected": 450,
+      "disposition": "Standardized in-place"
+    },
+    {
+      "issue": "Missing product Description",
+      "rule_applied": "Impute blank Description values using the canonical StockCode product name lookup.",
+      "rows_affected": 65,
+      "disposition": "Backfilled in-place"
+    },
+    {
+      "issue": "Missing CustomerID (guest checkouts)",
+      "rule_applied": "Isolate rows without CustomerID because customer-level RFM cannot be attributed anonymously.",
+      "rows_affected": 300,
+      "disposition": "Segregated to excluded_records.csv"
+    },
+    {
+      "issue": "Malformed or invalid CustomerID",
+      "rule_applied": "Isolate rows whose CustomerID fails 5-digit positive identifier pattern ^[1-9][0-9]{4}$.",
+      "rows_affected": 35,
+      "disposition": "Segregated to excluded_records.csv"
+    },
+    {
+      "issue": "Invalid or out-of-window InvoiceDate",
+      "rule_applied": "Isolate unparseable dates or dates outside the 2025-01-01 to 2025-12-31 analysis window.",
+      "rows_affected": 40,
+      "disposition": "Segregated to excluded_records.csv"
+    },
+    {
+      "issue": "Zero or negative UnitPrice",
+      "rule_applied": "Isolate rows with missing, zero, or negative UnitPrice (UnitPrice <= 0).",
+      "rows_affected": 55,
+      "disposition": "Segregated to excluded_records.csv"
+    },
+    {
+      "issue": "Corrupted Quantity inconsistent with invoice type",
+      "rule_applied": "Isolate non-refund invoices with Quantity <= 0 or 'C'-refund invoices with Quantity >= 0.",
+      "rows_affected": 30,
+      "disposition": "Segregated to excluded_records.csv"
+    },
+    {
+      "issue": "Legitimate refund/cancellation invoices ('C' prefix)",
+      "rule_applied": "Retain valid 'C' refunds (IsRefund=1) in clean_transactions.csv to net Monetary spend without inflating Frequency; also export to refunds.csv.",
+      "rows_affected": 373,
+      "disposition": "Retained with IsRefund=1"
+    }
+  ]
+}
