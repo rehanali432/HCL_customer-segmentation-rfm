@@ -1,0 +1,3 @@
+buyer_type,customer_count,customer_pct,total_net_revenue,revenue_pct,avg_recency,avg_monetary
+Repeat Buyer (F >= 2),852,71.0,32592081.0,96.91,73.73,38253.62
+Single-Order (F = 1),348,29.0,1037577.0,3.09,167.21,2981.54

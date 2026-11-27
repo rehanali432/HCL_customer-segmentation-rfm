@@ -1,0 +1,8 @@
+segment_name,customer_count,gross_sales_inr,refund_deductions_inr,net_revenue_inr,segment_refund_rate_pct
+Champions,315,20800528.0,378355.0,20422173.0,1.82
+Can't Lose Them,0,0.0,0.0,0.0,0.0
+Loyal Customers,384,11422962.0,161823.0,11261139.0,1.42
+Potential Loyalists,45,291123.0,14732.0,276391.0,5.06
+New Customers,71,78995.0,0.0,78995.0,0.0
+At Risk & Hibernating,380,1618429.0,27469.0,1590960.0,1.7
+Refunded / Zero-Spend,5,24024.0,24024.0,0.0,100.0

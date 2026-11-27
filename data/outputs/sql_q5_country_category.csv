@@ -1,0 +1,26 @@
+country,category,valid_orders,customers,gross_sales_inr,refund_inr,net_revenue_inr,refund_rate_pct
+Germany,Electronics,130,64,738022.0,12093.0,725929.0,1.64
+Germany,Fashion & Apparel,147,60,639798.0,7395.0,632403.0,1.16
+Germany,Home & Living,144,62,518608.0,4194.0,514414.0,0.81
+Germany,Beauty & Personal Care,106,45,228004.0,2144.0,225860.0,0.94
+Germany,Books & Stationery,112,51,202192.0,1347.0,200845.0,0.67
+India,Electronics,1128,493,6347045.0,127857.0,6219188.0,2.01
+India,Fashion & Apparel,1172,485,5266729.0,88676.0,5178053.0,1.68
+India,Home & Living,1162,474,4257228.0,63583.0,4193645.0,1.49
+India,Beauty & Personal Care,961,439,2026178.0,35625.0,1990553.0,1.76
+India,Books & Stationery,932,442,1556144.0,19801.0,1536343.0,1.27
+Singapore,Electronics,203,88,1157877.0,40478.0,1117399.0,3.5
+Singapore,Home & Living,196,80,732619.0,10136.0,722483.0,1.38
+Singapore,Fashion & Apparel,181,73,724581.0,8339.0,716242.0,1.15
+Singapore,Beauty & Personal Care,143,73,283897.0,4737.0,279160.0,1.67
+Singapore,Books & Stationery,152,69,265837.0,4192.0,261645.0,1.58
+United Arab Emirates,Electronics,230,102,1285905.0,27682.0,1258223.0,2.15
+United Arab Emirates,Fashion & Apparel,238,104,1034850.0,29680.0,1005170.0,2.87
+United Arab Emirates,Home & Living,237,103,843692.0,9087.0,834605.0,1.08
+United Arab Emirates,Beauty & Personal Care,191,90,359987.0,8330.0,351657.0,2.31
+United Arab Emirates,Books & Stationery,200,90,334756.0,6536.0,328220.0,1.95
+United Kingdom,Electronics,322,140,1905436.0,22128.0,1883308.0,1.16
+United Kingdom,Fashion & Apparel,307,128,1354246.0,21784.0,1332462.0,1.61
+United Kingdom,Home & Living,329,130,1238621.0,36011.0,1202610.0,2.91
+United Kingdom,Beauty & Personal Care,242,120,488994.0,4737.0,484257.0,0.97
+United Kingdom,Books & Stationery,254,126,444815.0,9831.0,434984.0,2.21

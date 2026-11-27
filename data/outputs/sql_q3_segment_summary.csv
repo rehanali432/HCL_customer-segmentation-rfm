@@ -1,0 +1,8 @@
+segment_id,segment_name,customer_count,customer_pct,total_revenue,revenue_pct,avg_recency,avg_frequency,avg_monetary
+1,Champions,315,26.25,20422173.0,60.73,13.39,7.59,64832.3
+2,Can't Lose Them,0,0.0,0.0,0.0,0.0,0.0,0.0
+3,Loyal Customers,384,32.0,11261139.0,33.49,88.55,4.02,29325.88
+4,Potential Loyalists,45,3.75,276391.0,0.82,29.04,2.31,6142.02
+5,New Customers,71,5.92,78995.0,0.23,14.7,1.0,1112.61
+6,At Risk & Hibernating,380,31.67,1590960.0,4.73,209.13,1.29,4186.74
+7,Refunded / Zero-Spend,5,0.42,0.0,0.0,193.2,1.0,0.0
