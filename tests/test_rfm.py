@@ -11,6 +11,7 @@ import json
 import re
 import sqlite3
 import sys
+import zipfile
 from pathlib import Path
 import openpyxl
 import pandas as pd
@@ -204,7 +205,24 @@ def test_tc13_excel_and_powerbi_source_reconciliation():
     assert len(pbi_rfm) == kpis["total_customers"] == 1200
     assert round(float(pbi_rfm["monetary_net"].sum()), 2) == kpis["total_net_revenue_inr"]
     assert round(float(pbi_tx["line_total"].sum()), 2) == kpis["total_net_revenue_inr"]
-    assert (ROOT / "powerbi/dashboard.pbix").exists()
+    pbix_path = ROOT / "powerbi/dashboard.pbix"
+    assert pbix_path.exists()
+    with zipfile.ZipFile(pbix_path) as zf:
+        names = zf.namelist()
+        page_files = [n for n in names if n.startswith("Report/definition/pages/") and n.endswith("/page.json")]
+        visual_files = [n for n in names if "/visuals/" in n and n.endswith("/visual.json")]
+        pages_meta = {json.loads(zf.read(p))["displayName"]: json.loads(zf.read(p)) for p in page_files}
+        assert set(pages_meta) == {
+            "Executive RFM Overview",
+            "Segment Deep-Dive",
+            "Transactions & Refunds",
+            "Customer Drill-Through",
+        }
+        drill = pages_meta["Customer Drill-Through"]
+        assert drill.get("type") == "Drillthrough"
+        assert drill.get("visibility") == "HiddenInViewMode"
+        assert drill.get("pageBinding", {}).get("type") == "Drillthrough"
+        assert len(visual_files) >= 42
 
     # Excel evaluated workbook reconciliation
     wb = openpyxl.load_workbook(ROOT / "excel/rfm_analysis.xlsx", read_only=True, data_only=True)

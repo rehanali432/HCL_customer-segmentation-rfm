@@ -23,7 +23,7 @@
 | **TC10** | 100% customer assignment across >=4 segments | Segmentation | **PASS** | All `1,200` unique valid customers assigned to exactly one of `6` populated segments (`>= 4` required). |
 | **TC11** | Segment revenue sum reconciliation | Reconciliation | **PASS** | `SUM(segment_summary)` == `SUM(rfm_customers)` == `SUM(clean_transactions)` == `INR 33,629,658.00`. |
 | **TC12** | Python vs. SQL & Star Schema integrity | Reconciliation | **PASS** | `1,200 / 1,200` exact customer match (`0` mismatches) between Python and SQLite `NTILE(5)`; `0` FK orphans or duplicate PKs. |
-| **TC13** | Excel & Power BI source reconciliation | Reconciliation | **PASS** | Evaluated `excel/rfm_analysis.xlsx` (`0` formula errors, `20 / 20 MATCH`), `powerbi/data/*.csv`, and `powerbi/dashboard.pbix` model all match `1,200` customers and `33,629,658.00` INR. |
+| **TC13** | Excel & Power BI source reconciliation | Reconciliation | **PASS** | Evaluated `excel/rfm_analysis.xlsx` (`0` formula errors, `20 / 20 MATCH`), `powerbi/data/*.csv`, and `powerbi/dashboard.pbix` (model totals + 4 pages / 42 visuals + Drill-Through) all match `1,200` customers and `33,629,658.00` INR. |
 | **TC14** | 20-Customer manual RFM verification | Manual Audit | **PASS** | All 20 hand-recomputed sample customers match program outputs (`20 / 20 MATCH`). |
 
 ---

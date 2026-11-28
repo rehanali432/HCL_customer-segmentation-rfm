@@ -83,7 +83,7 @@ HCL_customer-segmentation-rfm/
 │   └── customer_segmentation_rfm.ipynb  # Executed 19-section Jupyter Notebook
 │
 ├── powerbi/
-│   ├── dashboard.pbix              # Verified star-schema model, 15 DAX measures, Date Table
+│   ├── dashboard.pbix              # Verified star-schema model, 15 DAX measures, 4 pages (42 visuals)
 │   ├── dax_measures.dax            # 15 documented DAX measures
 │   ├── rfm_theme.json              # Custom executive colour theme
 │   ├── data/                       # 6 clean star-schema CSVs
@@ -171,7 +171,7 @@ AI assistance (Google Antigravity) was used to scaffold modular Python pipelines
 
 ## 7. Dashboard, Notebook & Presentation Links
 
-- **Power BI Dashboard:** [powerbi/dashboard.pbix](powerbi/dashboard.pbix) (star schema, Date Table, 15 DAX measures verified; 3-page layout & custom theme specs in [powerbi_report_guide.md](powerbi/documentation/powerbi_report_guide.md) & [rfm_theme.json](powerbi/rfm_theme.json))
+- **Power BI Dashboard:** [powerbi/dashboard.pbix](powerbi/dashboard.pbix) (verified star schema, Date Table, 15 DAX measures, custom [rfm_theme.json](powerbi/rfm_theme.json), and 4 report pages / 42 visuals including `Customer Drill-Through`; build spec in [powerbi_report_guide.md](powerbi/documentation/powerbi_report_guide.md))
 - **Jupyter Notebook:** [notebooks/customer_segmentation_rfm.ipynb](notebooks/customer_segmentation_rfm.ipynb)
 - **Excel Workbook:** [excel/rfm_analysis.xlsx](excel/rfm_analysis.xlsx)
 - **Presentation & PDF Reports:** [project_presentation.pptx](presentation/project_presentation.pptx) | [presentation.pdf](reports/presentation.pdf) | [final_report.pdf](reports/final_report.pdf) | [SRS.pdf](reports/SRS.pdf) | [code_documentation.pdf](reports/code_documentation.pdf)

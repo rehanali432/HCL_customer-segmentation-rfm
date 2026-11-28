@@ -61,7 +61,7 @@ Online retail businesses frequently treat all customers uniformly through generi
 - **Jupyter Notebook (`notebooks/customer_segmentation_rfm.ipynb`):** Complete 19-section executable analysis (`31` cells, `0` execution errors).
 - **SQL Layer (`sql/`):** Oracle SQL DDL, data-quality checks, `NTILE(5)` / `LAG()` analytical queries, and views (`vw_customer_rfm_profile`, `vw_segment_summary`), paired with executable SQLite equivalents.
 - **Excel Workbook (`excel/rfm_analysis.xlsx`):** 8 sheets (`KPI Summary`, `Segment Summary`, `Customer Segments`, `RFM Analysis`, `Validation`, `Data Quality`, `Cleaned Data`, `Raw Data`) verified via live Excel COM recalculation with `0` formula errors.
-- **Power BI (`powerbi/dashboard.pbix`):** Verified star schema with 5 active relationships, `dim_date` marked as Date Table, 15 formatted DAX measures in `_Measures`, plus custom theme JSON (`rfm_theme.json`) and 3-page + drill-through build specification (`powerbi_report_guide.md`).
+- **Power BI (`powerbi/dashboard.pbix`):** Verified star schema with 5 active relationships, `dim_date` marked as Date Table, 15 formatted DAX measures in `_Measures`, custom theme JSON (`rfm_theme.json`), and a complete 4-page / 42-visual report (`Executive RFM Overview`, `Segment Deep-Dive`, `Transactions & Refunds`, and hidden `Customer Drill-Through`).
 
 ---
 
@@ -110,7 +110,6 @@ Online retail businesses frequently treat all customers uniformly through generi
 
 1. **Synthetic Data Scope:** Transaction dynamics come from a deterministic seeded generator (`SEED = 42`) rather than proprietary live company logs.
 2. **Oracle Server Availability:** No local Oracle database instance was installed; Oracle SQL scripts are syntax-reviewed while runtime SQL testing executed on SQLite.
-3. **Power BI Report Visuals Pending Manual Layout:** `powerbi/dashboard.pbix` contains the verified star schema, Date Table, and 15 DAX measures; the 3-page visual canvas is specified in `powerbi/documentation/powerbi_report_guide.md` for final layout placement.
 
 ---
 

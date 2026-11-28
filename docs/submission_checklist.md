@@ -23,10 +23,10 @@
 | 11 | Refunds handled accurately | **PASS** | `373` `C`-refund lines net `Monetary` (`INR 606,403.00`) without inflating `Frequency`; `5` net-zero buyers in `Refunded / Zero-Spend` (`TC07`) |
 | 12 | Tied RFM scores handled deterministically | **PASS** | Exact `NTILE(5)` sort tie-breakers tested (`TC08`) with `0` mismatches |
 | 13 | Empty segments handled cleanly | **PASS** | `Can't Lose Them` (`0` count, `0.00` revenue) preserved across Python, SQL, Excel, and Power BI DAX (`TC09`) |
-| 14 | Segment size and revenue displayed | **PASS** | Shown in `reports/charts/04_segment_size_and_revenue.png`, `excel/rfm_analysis.xlsx`, and Power BI guides/DAX |
+| 14 | Segment size and revenue displayed | **PASS** | Shown in `reports/charts/04_segment_size_and_revenue.png`, `excel/rfm_analysis.xlsx`, and `powerbi/dashboard.pbix` (`Segment Deep-Dive` & `Executive RFM Overview`) |
 | 15 | SQL scripts documented & tested to extent possible | **PASS** | Oracle SQL scripts (`sql/schema.sql`, `data_quality.sql`, `analysis_queries.sql`) syntax-reviewed; SQLite mirror executed (`1,200/1,200` match, `0` orphans) |
 | 16 | Excel workbook completed | **PASS** | `excel/rfm_analysis.xlsx` (8 sheets, live formulas, charts, `0` errors via Excel COM full recalculation) |
-| 17 | Power BI `.pbix` completed / remaining manual steps noted | **MODEL VERIFIED / VISUALS PENDING USER** | `powerbi/dashboard.pbix` verified with 6 star-schema tables, Date Table, 5 relationships, and 15 formatted DAX measures; user is completing the 3-page report canvas separately per `powerbi_theme.json` & `powerbi_report_guide.md` |
+| 17 | Power BI `.pbix` completed with report visuals | **PASS** | `powerbi/dashboard.pbix` verified with 6 star-schema tables, Date Table, 5 active relationships, 15 formatted DAX measures, `rfm_theme.json`, and 4 report pages (`42` visuals including hidden `Customer Drill-Through`) validated via PBIR schemas & `PowerBIPackager` |
 | 18 | Python, SQL, Excel & Power BI data reconciled | **PASS** | `1,200` customers and `INR 33,629,658.00` net revenue verified identical across all 4 tools (`0.00` discrepancy) |
 | 19 | Data-quality report completed | **PASS** | `data/outputs/data_quality_log.csv` + `docs/data_quality_report.md` |
 | 20 | Test report completed | **PASS** | `reports/test_results.csv` + `docs/test_report.md` (`14/14 PASS`) |
@@ -41,7 +41,8 @@
 
 ---
 
-## 2. Evaluator Note on Remaining User Action
+## 2. Evaluator Submission Notes
 
-Before final academic submission:
-- Open `powerbi/dashboard.pbix` in Power BI Desktop, apply `powerbi/rfm_theme.json`, and build the 3 report pages + Customer Drill-Through page documented in `powerbi/documentation/powerbi_report_guide.md`, then save & push the updated `.pbix`. (The underlying data model, 5 relationships, Date Table, and all 15 DAX measures are already verified and reconciled.)
+- **All technical deliverables are complete and verified** on `main` (`README.md`, `src/`, `sql/`, `notebooks/`, `excel/rfm_analysis.xlsx`, `powerbi/dashboard.pbix`, `reports/*.pdf`, `presentation/project_presentation.pptx`, and `tests/test_rfm.py`).
+- **Oracle SQL Scope Note:** Oracle SQL scripts (`sql/schema.sql`, `sql/data_quality.sql`, `sql/analysis_queries.sql`) are syntax-reviewed while automated SQL runtime checks execute on the SQLite mirror (`src/sql_runner.py`).
+- **Demo Video Note:** Explicitly waived per project sponsor instruction (`Don't make the demo video`).
