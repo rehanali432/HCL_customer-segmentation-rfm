@@ -7,9 +7,10 @@ import sqlite3
 from pathlib import Path
 import pandas as pd
 
-DB_PATH = Path("rfm_analytics.db")
-PBI_DATA_DIR = Path("powerbi/data")
-KPIS_PATH = Path("reports/kpis.json")
+ROOT = Path(__file__).resolve().parent.parent
+DB_PATH = ROOT / "rfm_analytics.db"
+PBI_DATA_DIR = ROOT / "powerbi/data"
+KPIS_PATH = ROOT / "reports/kpis.json"
 
 TABLES = [
     "dim_customer",

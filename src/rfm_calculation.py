@@ -135,7 +135,7 @@ def compute_rfm_metrics(
 
 
 if __name__ == "__main__":
-    df_clean = pd.read_csv(Path("data/processed/clean_transactions.csv"), dtype={"CustomerID": str})
+    df_clean = pd.read_csv(Path(__file__).resolve().parent.parent / "data/processed/clean_transactions.csv", dtype={"CustomerID": str})
     rfm_out = compute_rfm_metrics(df_clean)
     print(f"Computed RFM for {len(rfm_out)} customers. Net Monetary total: {rfm_out['Monetary'].sum():,.2f}")
     print(rfm_out.head(5).to_string(index=False))

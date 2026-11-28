@@ -21,11 +21,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from rfm_calculation import compute_rfm_metrics
 from segmentation import assign_segments, summarize_segments
 
-CLEAN_PATH = Path("data/processed/clean_transactions.csv")
-SQL_RFM_PATH = Path("data/outputs/sql_rfm_customers.csv")
-OUTPUTS_DIR = Path("data/outputs")
-CHARTS_DIR = Path("reports/charts")
-KPIS_PATH = Path("reports/kpis.json")
+ROOT = Path(__file__).resolve().parent.parent
+CLEAN_PATH = ROOT / "data/processed/clean_transactions.csv"
+SQL_RFM_PATH = ROOT / "data/outputs/sql_rfm_customers.csv"
+OUTPUTS_DIR = ROOT / "data/outputs"
+CHARTS_DIR = ROOT / "reports/charts"
+KPIS_PATH = ROOT / "reports/kpis.json"
 
 PALETTE_PRIMARY = "#1E3A8A"
 PALETTE_TEAL = "#0F766E"

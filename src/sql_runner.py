@@ -25,9 +25,10 @@ import sqlite3
 from pathlib import Path
 import pandas as pd
 
-CLEAN_PATH = Path("data/processed/clean_transactions.csv")
-DB_PATH = Path("rfm_analytics.db")
-OUTPUTS_DIR = Path("data/outputs")
+ROOT = Path(__file__).resolve().parent.parent
+CLEAN_PATH = ROOT / "data/processed/clean_transactions.csv"
+DB_PATH = ROOT / "rfm_analytics.db"
+OUTPUTS_DIR = ROOT / "data/outputs"
 
 SEGMENT_DEFINITIONS = [
     (1, "Champions", "Recent, frequent, high-spending loyal customers", "Reward with VIP early access, referral perks, and exclusive bundles", 1),
@@ -231,7 +232,7 @@ def run_sql_pipeline(clean_path: Path = CLEAN_PATH, db_path: Path = DB_PATH) -> 
 
     with sqlite3.connect(db_path) as conn:
         conn.execute("PRAGMA foreign_keys = ON;")
-        conn.executescript(Path("sql/schema_sqlite.sql").read_text(encoding="utf-8"))
+        conn.executescript((ROOT / "sql/schema_sqlite.sql").read_text(encoding="utf-8"))
 
         dim_customer.to_sql("dim_customer", conn, if_exists="append", index=False)
         dim_product.to_sql("dim_product", conn, if_exists="append", index=False)
@@ -240,7 +241,7 @@ def run_sql_pipeline(clean_path: Path = CLEAN_PATH, db_path: Path = DB_PATH) -> 
         fact_tx.to_sql("fact_transactions", conn, if_exists="append", index=False)
 
         # Create views and materialize fact_customer_rfm from SQL NTILE(5) view
-        conn.executescript(Path("sql/analysis_queries_sqlite.sql").read_text(encoding="utf-8"))
+        conn.executescript((ROOT / "sql/analysis_queries_sqlite.sql").read_text(encoding="utf-8"))
         conn.execute(
             """
             INSERT INTO fact_customer_rfm (
@@ -291,7 +292,7 @@ def run_sql_pipeline(clean_path: Path = CLEAN_PATH, db_path: Path = DB_PATH) -> 
         # Run Data Quality SQL checks
         dq_blocks = [
             stmt.strip()
-            for stmt in Path("sql/data_quality_sqlite.sql").read_text(encoding="utf-8").split(";")
+            for stmt in (ROOT / "sql/data_quality_sqlite.sql").read_text(encoding="utf-8").split(";")
             if stmt.strip() and not all(line.strip().startswith("--") or not line.strip() for line in stmt.strip().splitlines())
         ]
         dq_results = [pd.read_sql_query(q, conn).to_dict(orient="records") for q in dq_blocks]

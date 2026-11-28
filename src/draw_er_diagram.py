@@ -30,7 +30,7 @@ def draw_table_box(ax, x, y, w, h, title, rows, header_color="#1F4E78", body_col
 
 
 def main() -> None:
-    out_dir = Path("docs/images")
+    out_dir = Path(__file__).resolve().parent.parent / "docs/images"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     fig, ax = plt.subplots(figsize=(14, 8.5), dpi=200)

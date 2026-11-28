@@ -20,9 +20,10 @@ import re
 from pathlib import Path
 import pandas as pd
 
-RAW_PATH = Path("data/raw/online_retail_transactions_raw.csv")
-PROCESSED_DIR = Path("data/processed")
-OUTPUTS_DIR = Path("data/outputs")
+ROOT = Path(__file__).resolve().parent.parent
+RAW_PATH = ROOT / "data/raw/online_retail_transactions_raw.csv"
+PROCESSED_DIR = ROOT / "data/processed"
+OUTPUTS_DIR = ROOT / "data/outputs"
 
 WINDOW_START = pd.Timestamp("2025-01-01 00:00:00")
 WINDOW_END = pd.Timestamp("2025-12-31 23:59:59")

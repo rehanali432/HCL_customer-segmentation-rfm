@@ -12,14 +12,15 @@ from pathlib import Path
 import pandas as pd
 import xlsxwriter
 
-RAW_PATH = Path("data/raw/online_retail_transactions_raw.csv")
-CLEAN_PATH = Path("data/processed/clean_transactions.csv")
-EXCLUDED_PATH = Path("data/processed/excluded_records.csv")
-DQ_LOG_PATH = Path("data/outputs/data_quality_log.csv")
-RFM_PATH = Path("data/outputs/rfm_customers.csv")
-SEG_PATH = Path("data/outputs/segment_summary.csv")
-KPIS_PATH = Path("reports/kpis.json")
-EXCEL_OUT = Path("excel/rfm_analysis.xlsx")
+ROOT = Path(__file__).resolve().parent.parent
+RAW_PATH = ROOT / "data/raw/online_retail_transactions_raw.csv"
+CLEAN_PATH = ROOT / "data/processed/clean_transactions.csv"
+EXCLUDED_PATH = ROOT / "data/processed/excluded_records.csv"
+DQ_LOG_PATH = ROOT / "data/outputs/data_quality_log.csv"
+RFM_PATH = ROOT / "data/outputs/rfm_customers.csv"
+SEG_PATH = ROOT / "data/outputs/segment_summary.csv"
+KPIS_PATH = ROOT / "reports/kpis.json"
+EXCEL_OUT = ROOT / "excel/rfm_analysis.xlsx"
 
 
 def select_20_sample_customers(rfm_df: pd.DataFrame) -> pd.DataFrame:

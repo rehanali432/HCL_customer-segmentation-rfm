@@ -31,11 +31,11 @@
     "exact_match": true
   },
   "charts_generated": [
-    "reports\\charts\\01_monthly_revenue_trend.png",
-    "reports\\charts\\02_revenue_by_country.png",
-    "reports\\charts\\03_revenue_by_category.png",
-    "reports\\charts\\04_segment_size_and_revenue.png",
-    "reports\\charts\\05_problem_area_churn_and_retention.png"
+    "C:\\Users\\rehan\\OneDrive\\Desktop\\HCL project\\reports\\charts\\01_monthly_revenue_trend.png",
+    "C:\\Users\\rehan\\OneDrive\\Desktop\\HCL project\\reports\\charts\\02_revenue_by_country.png",
+    "C:\\Users\\rehan\\OneDrive\\Desktop\\HCL project\\reports\\charts\\03_revenue_by_category.png",
+    "C:\\Users\\rehan\\OneDrive\\Desktop\\HCL project\\reports\\charts\\04_segment_size_and_revenue.png",
+    "C:\\Users\\rehan\\OneDrive\\Desktop\\HCL project\\reports\\charts\\05_problem_area_churn_and_retention.png"
   ],
   "segment_summary": [
     {

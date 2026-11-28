@@ -303,7 +303,7 @@ def build_raw_transactions(seed: int = SEED) -> tuple[pd.DataFrame, dict]:
 
 
 def main() -> None:
-    raw_dir = Path("data/raw")
+    raw_dir = Path(__file__).resolve().parent.parent / "data/raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
 
     df_raw, manifest = build_raw_transactions(SEED)
