@@ -222,6 +222,8 @@ def test_tc13_excel_and_powerbi_source_reconciliation():
         assert drill.get("type") == "Drillthrough"
         assert drill.get("visibility") == "HiddenInViewMode"
         assert drill.get("pageBinding", {}).get("type") == "Drillthrough"
+        assert zf.getinfo("DataModel").compress_type == zipfile.ZIP_STORED
+        assert "Report/Layout" not in names
         assert len(visual_files) >= 42
 
     # Excel evaluated workbook reconciliation
