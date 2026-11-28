@@ -48,6 +48,7 @@ Online retail businesses frequently treat all customers uniformly through generi
 ```text
 HCL_customer-segmentation-rfm/
 ├── .gitignore
+├── Customer Segmentation using RFM_Rehan Ali_2500320100907.pdf  # Final Submission Report PDF
 ├── README.md
 ├── requirements.txt
 │
@@ -174,5 +175,6 @@ AI assistance (Google Antigravity) was used to scaffold modular Python pipelines
 - **Power BI Dashboard:** [powerbi/dashboard.pbix](powerbi/dashboard.pbix) (verified star schema, Date Table, 15 DAX measures, custom [rfm_theme.json](powerbi/rfm_theme.json), and 4 report pages / 42 visuals including `Customer Drill-Through`; build spec in [powerbi_report_guide.md](powerbi/documentation/powerbi_report_guide.md))
 - **Jupyter Notebook:** [notebooks/customer_segmentation_rfm.ipynb](notebooks/customer_segmentation_rfm.ipynb)
 - **Excel Workbook:** [excel/rfm_analysis.xlsx](excel/rfm_analysis.xlsx)
+- **Final Submission PDF (Named Copy):** [Customer Segmentation using RFM_Rehan Ali_2500320100907.pdf](Customer%20Segmentation%20using%20RFM_Rehan%20Ali_2500320100907.pdf)
 - **Presentation & PDF Reports:** [project_presentation.pptx](presentation/project_presentation.pptx) | [presentation.pdf](reports/presentation.pdf) | [final_report.pdf](reports/final_report.pdf) | [SRS.pdf](reports/SRS.pdf) | [code_documentation.pdf](reports/code_documentation.pdf)
 - **Demo Video:** Waived per project sponsor instruction (`demo video` not required).

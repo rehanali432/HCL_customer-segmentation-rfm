@@ -1,6 +1,7 @@
 # Final Project Report: Customer Segmentation Using RFM Analysis
 
 **Project No.:** 2 (HCL Tech B.Tech 2nd-Year Data Analytics Project)  
+**Submitted By:** Rehan Ali (`2500320100907`)  
 **Domain:** Retail and E-Commerce  
 **GitHub Repository:** https://github.com/rehanali432/HCL_customer-segmentation-rfm  
 

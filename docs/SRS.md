@@ -3,6 +3,7 @@
 
 **Project No.:** 2  
 **Program:** HCL Tech B.Tech 2nd-Year Data Analytics Project  
+**Submitted By:** Rehan Ali (`2500320100907`)  
 **Version:** 1.0  
 **GitHub Repository:** https://github.com/rehanali432/HCL_customer-segmentation-rfm  
 
@@ -59,13 +60,13 @@ Online retail businesses frequently treat all customers uniformly through generi
 | **Project Evaluators (HCL / ABES Faculty)** | Evaluates code quality, reproducibility, SQL accuracy, dashboard UX, 20-customer hand verification, and GitHub commit history. |
 
 ### 5.2 Assumptions
-1. All dates and monetary amounts in the generated dataset represent a single retail currency (`INR` or `GBP` as documented in the data dictionary) and consistent timezone.
+1. All dates and monetary amounts in the generated dataset represent a single retail currency (`INR`) and consistent timezone.
 2. Customers with missing `CustomerID` cannot be assigned to an individual RFM profile and must be documented and isolated rather than silently deleted.
 3. Cancelled/refund transactions (`InvoiceNo` starting with `C` or negative quantity) represent valid reversals against customer monetary spend and must not count as positive purchase frequency.
 
 ### 5.3 Constraints
 1. **Local Database Constraint:** No local Oracle Database server (`sqlplus`/XE) is installed in the development environment; therefore, Oracle SQL scripts are syntax-reviewed while full query execution and reconciliation run against a SQLite mirror.
-2. **Power BI Build Gate:** Power BI Desktop is scheduled for user installation at Stage P12 to compile and verify the final `.pbix` file from the prepared star-schema CSVs and DAX script.
+2. **Power BI Implementation:** Compiled and verified in Microsoft Power BI Desktop (`powerbi/dashboard.pbix`) containing 6 star-schema tables, Date Table, 5 active relationships, 15 DAX measures, custom theme (`powerbi/rfm_theme.json`), and 4 report pages (`42` visuals including `Customer Drill-Through`).
 3. **Academic Clarity:** All code and documentation must remain readable and defensible by a 2nd-year B.Tech student while meeting industry-grade QA standards.
 
 ---
@@ -113,7 +114,7 @@ Online retail businesses frequently treat all customers uniformly through generi
 - **Operating System:** Windows 10 / Windows 11 (64-bit)
 - **Python:** Python 3.10+ (environment running Python 3.14.7) with `pandas`, `numpy`, `matplotlib`, `seaborn`, `xlsxwriter`, `openpyxl`, `pytest`, `nbformat`, `ipykernel`, `nbconvert`, `python-pptx`, `fpdf2`
 - **Database:** Oracle SQL (target scripts) and SQLite 3 (`sqlite3` built into Python for local execution)
-- **Spreadsheet & BI:** Microsoft Excel (Office 16 installed), Microsoft Power BI Desktop (to be installed at P12), Microsoft PowerPoint (installed)
+- **Spreadsheet & BI:** Microsoft Excel (Office 16 installed), Microsoft Power BI Desktop (installed & verified), Microsoft PowerPoint (installed)
 - **Version Control:** Git 2.x+ and GitHub repository hosting
 
 ---
@@ -224,10 +225,11 @@ The Power BI dashboard (`powerbi/dashboard.pbix`) must include:
 - Python vs. SQL reconciliation
 - **20-Customer Manual Verification:** Hand-calculated `Last Purchase Date`, `Recency`, `Frequency`, `Monetary`, `R/F/M` scores, and `Final Segment` matching programmatic output for 20 out of 20 sampled customers.
 
-### 15.2 Official Acceptance Criteria (Project No. 2)
-1. Every valid customer assigned to exactly one of at least **4 segments**.
-2. Hand-check of **20 sample customers** matches automated outputs 100%.
+### 15.2 Official Acceptance Criteria & Deliverables Mapping (Project No. 2)
+1. Every valid customer assigned to exactly one of at least **4 segments** (`6` populated + `1` preserved empty tier).
+2. Hand-check of **20 sample customers** matches automated outputs 100% (`20 / 20 MATCH`).
 3. Segment size and revenue clearly displayed in the Power BI dashboard and Excel workbook.
+4. All official columns (`Core Focus`, `Data Source & Verification`, `Key Test Cases`, `Acceptance Criteria`, `Industry-Grade Deliverables`) satisfied across Python (`.ipynb`, `src/`), SQL (`sql/`), Power BI (`.pbix`), Excel (`.xlsx`), QA report, README, SRS, PPTX, and GitHub (with the optional demo video explicitly waived by project sponsor).
 
 ---
 
