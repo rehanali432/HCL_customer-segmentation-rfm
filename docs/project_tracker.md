@@ -17,7 +17,7 @@
 | **P10** | Executed Jupyter Notebook | `Completed` | `notebooks/customer_segmentation_rfm.ipynb` | `P10: Create and execute end-to-end RFM Jupyter notebook` |
 | **P11** | Streamlit Decision (Excluded) | `Completed` | `docs/p11_scope_decision.md` | `P11: Document Streamlit exclusion per project guidelines` |
 | **P12** | Power BI Model & DAX (Verified `.pbix`) | `Completed` | `src/export_powerbi_data.py`, `powerbi/data/*`, `powerbi/dax_measures.dax`, `powerbi/documentation/powerbi_model_guide.md`, `powerbi/dashboard.pbix` | `P12: Verify and commit Power BI model (.pbix) with 15 DAX measures` |
-| **P13** | Power BI Report UX & `.pbix` | `Pending` | `powerbi/rfm_theme.json`, `powerbi/documentation/powerbi_report_guide.md`, `powerbi/dashboard.pbix` | — |
+| **P13** | Power BI Report UX & `.pbix` | `Completed (Guide & Theme Ready)` | `powerbi/rfm_theme.json`, `powerbi/documentation/powerbi_report_guide.md`, `powerbi/dashboard.pbix` | `P13: Add Power BI 3-page report layout, theme JSON, and UX guide` |
 | **P14** | Excel Analysis Workbook | `Pending` | `excel/rfm_analysis.xlsx`, `docs/excel_guide.md` | — |
 | **P15** | QA Test Suite & 20-Customer Verification | `Pending` | `tests/test_rfm.py`, `reports/test_results.csv`, `docs/test_report.md` | — |
 | **P16** | Project README | `Pending` | `README.md` | — |
