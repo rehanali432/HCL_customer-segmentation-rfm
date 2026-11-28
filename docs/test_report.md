@@ -3,7 +3,7 @@
 **Test Suite:** `tests/test_rfm.py`  
 **Machine-Readable Results:** `reports/test_results.csv`  
 **20-Customer Audit CSV:** `data/outputs/manual_20_customer_verification.csv`  
-**Execution Status:** **`14 / 14 PASS`** (`pytest -v`: `14 passed in 4.43s`)
+**Execution Status:** **`14 / 14 PASS`** (`pytest -v tests/test_rfm.py`)
 
 ---
 

@@ -101,7 +101,7 @@ Online retail businesses frequently treat all customers uniformly through generi
 
 ## 8. Testing
 
-- **Automated Test Suite (`tests/test_rfm.py`):** **`14 / 14 PASS`** (`pytest -v` in `4.43s`), explicitly validating missing values, duplicates, invalid dates, negative monetary/quantity, malformed IDs, `F = 1` single-order customers, refunds, score ties, empty segments, 100% assignment, and revenue totals.
+- **Automated Test Suite (`tests/test_rfm.py`):** **`14 / 14 PASS`** (`pytest -v tests/test_rfm.py`), explicitly validating missing values, duplicates, invalid dates, negative monetary/quantity, malformed IDs, `F = 1` single-order customers, refunds, score ties, empty segments, 100% assignment, and revenue totals.
 - **Cross-Tool Reconciliation:** `1,200 / 1,200` exact match (`0` mismatches) across Python, SQLite `NTILE(5)`, Excel evaluated formulas (`0` formula errors), and Power BI `.pbix` VertiPaq tables (`INR 33,629,658.00`).
 - **20-Customer Manual Verification:** **`20 / 20 MATCH`** recorded in `data/outputs/manual_20_customer_verification.csv` and `excel/rfm_analysis.xlsx` (`Validation` sheet).
 

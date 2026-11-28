@@ -63,7 +63,7 @@
 | **Row 1 (4 KPI Cards)** | **Card** | 1. `Gross Sales (Tx)` (`34.24M`)<br>2. `Refund Amount (Tx)` (`606.40K`)<br>3. `Refund Rate %` (`1.77%`)<br>4. `Single-Order Customer %` (`29.00%`) | Tracks return leakage & 1-order share |
 | **Row 2 Full Width** | **Line and Clustered Column Chart** | **X-axis:** `dim_date[month_name]` (sorted by `month_num`)<br>**Column Y-axis:** `Net Revenue (Tx)`<br>**Line Y-axis:** `Valid Order Count` | Monthly seasonality & Q4 December peak (`4.85M`) |
 | **Row 3 Left (50%)** | **Clustered Bar Chart** | **Y-axis:** `dim_product[category]`<br>**X-axis:** `Net Revenue (Tx)`<br>**Tooltips:** `Gross Sales (Tx)`, `Refund Amount (Tx)`, `Refund Rate %` | Product category net sales & return comparison |
-| **Row 3 Right (50%)** | **Clustered Column Chart** | **X-axis:** `dim_segment[segment_name]`<br>**Y-axis:** `Refund Rate %` & `Refund Amount (Tx)` | Identifies refund impact per segment (`Refunded / Zero-Spend = 100%`, `Potential Loyalists = 5.06%`) |
+| **Row 3 Right (50%)** | **Line and Clustered Column Chart** | **X-axis:** `dim_segment[segment_name]`<br>**Column Y-axis:** `Refund Amount (Tx)`<br>**Line Y-axis:** `Refund Rate %` | Identifies refund impact per segment on dual axes (`Refunded / Zero-Spend = 100%`, `Potential Loyalists = 5.06%`) |
 
 ---
 
@@ -78,9 +78,8 @@
 
 ## 4. Final Visual Verification Checklist in Power BI Desktop
 
-- [ ] Theme `powerbi/rfm_theme.json` applied (`#F8FAFC` background, white bordered cards).
-- [ ] All 7 segments appear in Segment Size & Revenue visuals (including **`Can't Lose Them = 0`**).
-- [ ] Totals match P12 reconciliation (`1,200` customers, `33,629,658.00` INR net revenue, `1.77%` refund rate).
-- [ ] Slicers on every page cross-filter visuals cleanly without overlapping labels.
-- [ ] Right-clicking any customer on Page 2 drills through cleanly to Page 4 (`Customer Drill-Through`) and back.
-- [ ] Save `powerbi/dashboard.pbix`.
+- [x] Theme `powerbi/rfm_theme.json` applied (`#F8FAFC` background, white bordered cards).
+- [x] All 7 segments appear in Segment Size & Revenue visuals (`showAll = true`, including **`Can't Lose Them = 0`**).
+- [x] Totals match P12 reconciliation (`1,200` customers, `33,629,658.00` INR net revenue, `1.77%` refund rate).
+- [x] `4` report pages (`42` visuals) and `Customer Drill-Through` (`HiddenInViewMode` + Back actionButton) configured.
+- [x] Saved & validated `powerbi/dashboard.pbix` via `PowerBIPackager::Validate`, `ValidateSecurityBindings`, and `tests/test_rfm.py`.

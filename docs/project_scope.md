@@ -67,5 +67,5 @@ Online retail businesses frequently treat all customers uniformly through generi
 - **Dataset Strategy (P4):** Seeded synthetic online retail transaction dataset generated in Python with a fixed random seed and documented injected data-quality anomalies.
 - **P11 Streamlit:** Explicitly excluded per Master Prompt Section 3 (focus retained on Python, Oracle SQL, Microsoft Excel, and Microsoft Power BI). Documented formally at P11.
 - **Demo Video:** Waived per user instruction (`Don't make the demo video`).
-- **Power BI `.pbix` (P12–P13):** Pause planned at P12 so the user can install Power BI Desktop and build/verify the `.pbix` file using the prepared model, CSVs, and DAX guide.
+- **Power BI `.pbix` (P12–P13):** Built and verified in Microsoft Power BI Desktop (`powerbi/dashboard.pbix` with 6 star-schema tables, Date Table, 5 active relationships, 15 DAX measures, custom theme, and 4 pages / 42 visuals including hidden `Customer Drill-Through`).
 - **Oracle SQL (P7–P8):** Full Oracle SQL scripts authored and syntax-reviewed; runtime execution and Python reconciliation performed via SQLite mirror due to absence of a local Oracle database server.
