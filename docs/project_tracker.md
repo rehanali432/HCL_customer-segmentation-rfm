@@ -24,4 +24,4 @@
 | **P17** | Final Report, SRS PDF & Presentation | `Completed` | `docs/final_report.md`, `reports/SRS.pdf`, `reports/final_report.pdf`, `presentation/project_presentation.pptx`, `reports/presentation.pdf` | `P17: Generate SRS PDF, final report, and presentation deck` |
 | **P18** | Code Documentation PDF & Viva Prep | `Completed` | `reports/code_documentation.pdf`, `docs/viva_qa.md` | `P18: Add code documentation PDF and viva preparation guide` |
 | **P19** | Reproducibility Audit & Troubleshooting | `Completed` | `src/*.py` (root-anchored paths), `docs/troubleshooting_log.md` | `P19: Verify clean reproducibility and add troubleshooting log` |
-| **P20** | Strict Final Review & Checklist | `Pending` | `docs/submission_checklist.md` | — |
+| **P20** | Strict Final Review & Checklist | `Completed` | `README.md` (synced), `docs/submission_checklist.md`, `docs/project_tracker.md` | `P20: Complete strict final review and submission checklist` |

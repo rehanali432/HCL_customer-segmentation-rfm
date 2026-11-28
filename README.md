@@ -70,6 +70,10 @@ HCL_customer-segmentation-rfm/
 │   ├── p11_scope_decision.md       # P11 Streamlit exclusion rationale
 │   ├── excel_guide.md              # P14 Excel Power Query & Pivot guide
 │   ├── test_report.md              # P15 QA results & 20-customer audit
+│   ├── final_report.md             # P17 markdown source for final project report
+│   ├── viva_qa.md                  # P18 demo walkthrough & viva Q&As
+│   ├── troubleshooting_log.md      # P19 reproducibility audit & bug-fix log
+│   ├── submission_checklist.md     # P20 strict evaluator acceptance checklist
 │   └── project_tracker.md          # P1–P20 progress & commit log
 │
 ├── excel/
@@ -85,8 +89,15 @@ HCL_customer-segmentation-rfm/
 │   ├── data/                       # 6 clean star-schema CSVs
 │   └── documentation/              # powerbi_model_guide.md & powerbi_report_guide.md
 │
+├── presentation/
+│   └── project_presentation.pptx   # P17 14-slide evaluation presentation
+│
 ├── reports/
 │   ├── charts/                     # 5 analytical PNG charts (monthly, country, category, RFM)
+│   ├── SRS.pdf                     # P17 Software Requirements Specification PDF
+│   ├── final_report.pdf            # P17 Final Project Report PDF
+│   ├── presentation.pdf            # P17 Exported PowerPoint presentation PDF
+│   ├── code_documentation.pdf      # P18 Code documentation & execution guide PDF
 │   ├── kpis.json                   # Verified KPI metrics & Python-SQL reconciliation
 │   └── test_results.csv            # 14 QA test-case results
 │
@@ -163,4 +174,5 @@ AI assistance (Google Antigravity) was used to scaffold modular Python pipelines
 - **Power BI Dashboard:** [powerbi/dashboard.pbix](powerbi/dashboard.pbix) (star schema, Date Table, 15 DAX measures verified; 3-page layout & custom theme specs in [powerbi_report_guide.md](powerbi/documentation/powerbi_report_guide.md) & [rfm_theme.json](powerbi/rfm_theme.json))
 - **Jupyter Notebook:** [notebooks/customer_segmentation_rfm.ipynb](notebooks/customer_segmentation_rfm.ipynb)
 - **Excel Workbook:** [excel/rfm_analysis.xlsx](excel/rfm_analysis.xlsx)
+- **Presentation & PDF Reports:** [project_presentation.pptx](presentation/project_presentation.pptx) | [presentation.pdf](reports/presentation.pdf) | [final_report.pdf](reports/final_report.pdf) | [SRS.pdf](reports/SRS.pdf) | [code_documentation.pdf](reports/code_documentation.pdf)
 - **Demo Video:** Waived per project sponsor instruction (`demo video` not required).
