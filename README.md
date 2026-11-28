@@ -81,7 +81,8 @@ HCL_customer-segmentation-rfm/
 │   └── rfm_analysis.xlsx           # 8-sheet workbook with live formulas & 20-customer check
 │
 ├── notebooks/
-│   └── customer_segmentation_rfm.ipynb  # Executed 19-section Jupyter Notebook
+│   ├── customer_segmentation_rfm.ipynb  # Executed 19-section Jupyter Notebook
+│   └── customer_segmentation_rfm.pdf    # PDF export of executed Python Notebook
 │
 ├── powerbi/
 │   ├── dashboard.pbix              # Verified star-schema model, 15 DAX measures, 4 pages (42 visuals)
@@ -173,7 +174,7 @@ AI assistance (Google Antigravity) was used to scaffold modular Python pipelines
 ## 7. Dashboard, Notebook & Presentation Links
 
 - **Power BI Dashboard:** [powerbi/dashboard.pbix](powerbi/dashboard.pbix) (verified star schema, Date Table, 15 DAX measures, custom [rfm_theme.json](powerbi/rfm_theme.json), and 4 report pages / 42 visuals including `Customer Drill-Through`; build spec in [powerbi_report_guide.md](powerbi/documentation/powerbi_report_guide.md))
-- **Jupyter Notebook:** [notebooks/customer_segmentation_rfm.ipynb](notebooks/customer_segmentation_rfm.ipynb)
+- **Jupyter Notebook & PDF:** [customer_segmentation_rfm.ipynb](notebooks/customer_segmentation_rfm.ipynb) | [customer_segmentation_rfm.pdf](notebooks/customer_segmentation_rfm.pdf)
 - **Excel Workbook:** [excel/rfm_analysis.xlsx](excel/rfm_analysis.xlsx)
 - **Final Submission PDF (Named Copy):** [Customer Segmentation using RFM_Rehan Ali_2500320100907.pdf](Customer%20Segmentation%20using%20RFM_Rehan%20Ali_2500320100907.pdf)
 - **Presentation & PDF Reports:** [project_presentation.pptx](presentation/project_presentation.pptx) | [presentation.pdf](reports/presentation.pdf) | [final_report.pdf](reports/final_report.pdf) | [SRS.pdf](reports/SRS.pdf) | [code_documentation.pdf](reports/code_documentation.pdf)
