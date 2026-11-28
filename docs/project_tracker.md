@@ -19,7 +19,7 @@
 | **P12** | Power BI Model & DAX (Verified `.pbix`) | `Completed` | `src/export_powerbi_data.py`, `powerbi/data/*`, `powerbi/dax_measures.dax`, `powerbi/documentation/powerbi_model_guide.md`, `powerbi/dashboard.pbix` | `P12: Verify and commit Power BI model (.pbix) with 15 DAX measures` |
 | **P13** | Power BI Report UX & `.pbix` | `Completed (Guide & Theme Ready)` | `powerbi/rfm_theme.json`, `powerbi/documentation/powerbi_report_guide.md`, `powerbi/dashboard.pbix` | `P13: Add Power BI 3-page report layout, theme JSON, and UX guide` |
 | **P14** | Excel Analysis Workbook | `Completed` | `src/build_excel_workbook.py`, `excel/rfm_analysis.xlsx`, `docs/excel_guide.md` | `P14: Build multi-sheet Excel RFM workbook and verification` |
-| **P15** | QA Test Suite & 20-Customer Verification | `Pending` | `tests/test_rfm.py`, `reports/test_results.csv`, `docs/test_report.md` | — |
+| **P15** | QA Test Suite & 20-Customer Verification | `Completed` | `tests/test_rfm.py`, `reports/test_results.csv`, `data/outputs/manual_20_customer_verification.csv`, `docs/test_report.md` | `P15: Add 14-case QA test suite and 20-customer manual audit` |
 | **P16** | Project README | `Pending` | `README.md` | — |
 | **P17** | Final Report, SRS PDF & Presentation | `Pending` | `reports/SRS.pdf`, `reports/final_report.pdf`, `presentation/project_presentation.pptx`, `reports/presentation.pdf` | — |
 | **P18** | Code Documentation PDF & Viva Prep | `Pending` | `reports/code_documentation.pdf`, `docs/viva_qa.md` | — |

@@ -1,0 +1,15 @@
+test_id,test_name,category,status,details
+TC01,Missing values handled & logged,Data Quality,PASS,Assertion checks passed
+TC02,Duplicate rows quarantined & row conservation,Data Quality,PASS,Assertion checks passed
+TC03,Invalid & out-of-window dates quarantined,Data Quality,PASS,Assertion checks passed
+TC04,Invalid/negative price & quantity quarantined,Data Quality,PASS,Assertion checks passed
+TC05,Incorrect CustomerID formats quarantined,Data Quality,PASS,Assertion checks passed
+TC06,Customers with one order (F = 1),RFM Edge Case,PASS,Assertion checks passed
+TC07,Refund transactions & net-zero spend,RFM Edge Case,PASS,Assertion checks passed
+TC08,Tied RFM scores deterministic handling,RFM Edge Case,PASS,Assertion checks passed
+TC09,Empty customer segments preserved,RFM Edge Case,PASS,Assertion checks passed
+TC10,100% customer assignment across >=4 segments,Segmentation,PASS,Assertion checks passed
+TC11,Segment revenue sum reconciliation,Reconciliation,PASS,Assertion checks passed
+TC12,Python vs SQL & Star Schema integrity,Reconciliation,PASS,Assertion checks passed
+TC13,Excel & Power BI source reconciliation,Reconciliation,PASS,Assertion checks passed
+TC14,20-Customer manual RFM verification,Manual Audit,PASS,Assertion checks passed
