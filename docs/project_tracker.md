@@ -22,6 +22,6 @@
 | **P15** | QA Test Suite & 20-Customer Verification | `Completed` | `tests/test_rfm.py`, `reports/test_results.csv`, `data/outputs/manual_20_customer_verification.csv`, `docs/test_report.md` | `P15: Add 14-case QA test suite and 20-customer manual audit` |
 | **P16** | Project README | `Completed` | `README.md` | `P16: Write verified project README.md` |
 | **P17** | Final Report, SRS PDF & Presentation | `Completed` | `docs/final_report.md`, `reports/SRS.pdf`, `reports/final_report.pdf`, `presentation/project_presentation.pptx`, `reports/presentation.pdf` | `P17: Generate SRS PDF, final report, and presentation deck` |
-| **P18** | Code Documentation PDF & Viva Prep | `Pending` | `reports/code_documentation.pdf`, `docs/viva_qa.md` | — |
+| **P18** | Code Documentation PDF & Viva Prep | `Completed` | `reports/code_documentation.pdf`, `docs/viva_qa.md` | `P18: Add code documentation PDF and viva preparation guide` |
 | **P19** | Reproducibility Audit & Troubleshooting | `Pending` | `docs/troubleshooting_log.md` | — |
 | **P20** | Strict Final Review & Checklist | `Pending` | `docs/submission_checklist.md` | — |
